@@ -1,0 +1,664 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator flirts with the salesperson, insisting his boss agreed to it.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief threatens to give the business a bad review on its social media channel.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Needing time to investigate the car, Imitator cheekily asks for some refreshments.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief pulls out an RF detector and scans the car for wireless trackers.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief gets into the car to perform a more thorough search.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler 1\nHustler 2",
+      "story": "Hustler #1 and Hustler #2 ask for the other, more informed rep to join them.",
+      "roles": [
+        "Hustler1",
+        "Hustler2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Locating the tracker once more, Car Thief tries to remove it delicately.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler 1",
+      "story": "Hustler #1 tells the salesperson the deal is going south, requesting his help.",
+      "roles": [
+        "Hustler1"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 2600,
+      "y": 500
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief accelerates then hits the brakes, hoping to lose the unwanted passenger.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 2900,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief shifts into reverse, driving fast to finally throw the salesperson off.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 3172,
+      "y": 735
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The rest of the team bolts while the salesperson checks on his stricken colleague.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 64,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 58,
+          "max": 71
+        },
+        "items": {
+          "Weston Marlin 177": {
+            "id": 517,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 3
+          },
+          "Veloria LFA": {
+            "id": 522,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 6
+          },
+          "Lambrini Torobravo": {
+            "id": 521,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 4
+          }
+        },
+        "itemsType": "singleRandom"
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator tries her luck with another salesperson, hoping for a better response.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Strolling over in a sultry fashion, Imitator turns on the charm.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Leaning in to take a look, Imitator tries to dislodge the tracker herself.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 2000,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator shows the guard the key fob, insisting they've just bought the vehicle.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B3S2",
+    "point": {
+      "x": 1972,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "Car Thief saves the mission by accelerating away, leaving his teammate behind.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 49,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 44,
+          "max": 54
+        },
+        "items": {
+          "Weston Marlin 177": {
+            "id": 517,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 23
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief confronts the salesperson, telling him he's being unprofessional.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 2272,
+      "y": 760
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "As soon as the guard turns his back, Car Thief floors the gas, accelerating away.",
+      "outcome": "A tricky tracking device couldn't prevent the team from escaping with the supercar. Posing as influencers, Car Thief and Imitator gained access to the car while Hustler 1 and Hustler 2 distracted the staff with a fake sales meeting. The vehicle's tracker was located and removed, but a guard was drawn over by the sound of the engine starting. Using their stolen key fob, Imitator convinced him they'd bought the car and they quickly sped off before he could stop them.",
+      "rewards": {
+        "money": 0,
+        "respect": 56,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 48,
+          "max": 62
+        },
+        "items": {
+          "Lambrini Torobravo": {
+            "id": 521,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 42
+          },
+          "Veloria LFA": {
+            "id": 522,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 1
+          }
+        },
+        "itemsType": "singleRandom"
+      }
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2872,
+      "y": 435
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "With the salesperson drawn to the cries of his colleague, the rest of the team slips away.",
+      "outcome": "Despite a last-minute hiccup, the crew acquired a high-end sports car. Car Thief and Imitator convinced the salesperson they had a photoshoot booked. When Hustler 1 and Hustler 2 posed as buyers, they split the sales team, giving the others time to remove the car's tracker. As Car Thief and Imitator made off with the vehicle, an employee leaped on the hood to try and stop them, but Car Thief accelerated to shake him off, allowing the team to escape with its prize.",
+      "rewards": {
+        "money": 0,
+        "respect": 71,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 60,
+          "max": 80
+        },
+        "items": {
+          "Veloria LFA": {
+            "id": 522,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 10
+          },
+          "Weston Marlin 177": {
+            "id": 517,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 6
+          },
+          "Lambrini Torobravo": {
+            "id": 521,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 12
+          }
+        },
+        "itemsType": "singleRandom"
+      }
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler 2",
+      "story": "Hustler #2 insists they will only do the deal through the other salesperson.",
+      "roles": [
+        "Hustler2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler 2",
+      "story": "Hustler #2 storms out, threatening to sue the salesperson for this libelous claim.",
+      "roles": [
+        "Hustler2"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler 1",
+      "story": "Feigning insult, Hustler #1 asks the salesperson if he has somewhere better to be.",
+      "roles": [
+        "Hustler1"
+      ]
+    }
+  },
+  {
+    "id": "B2-C2",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler 2",
+      "story": "In desperation, Hustler #2 starts rolling on the ground, faking an asthma attack.",
+      "roles": [
+        "Hustler2"
+      ]
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 1372,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Seeing the commotion from the window, the rest of the team departs in a hurry.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "CarThief",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2572,
+      "y": 135
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team slips out of the showroom before anyone notices the car has been taken.",
+      "outcome": "The art of distraction was on display as the team made off with the sports car. Posing as influencers, Car Thief and Imitator convinced the salespeople to give them unmonitored access to the vehicle. Car Thief couldn't find the GPS before the employees returned, but Hustler 1 and Hustler 2 soon arrived to keep them busy. Once the tracker was located and removed, the car was driven away, with Hustler 1 playing the salespeople off each other while the theft was completed.",
+      "rewards": {
+        "money": 0,
+        "respect": 78,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 58,
+          "max": 89
+        },
+        "items": {
+          "Weston Marlin 177": {
+            "id": 517,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 11
+          },
+          "Lambrini Torobravo": {
+            "id": 521,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 17
+          },
+          "Veloria LFA": {
+            "id": 522,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 17
+          }
+        },
+        "itemsType": "singleRandom"
+      }
+    }
+  },
+  {
+    "id": "C1F",
+    "point": {
+      "x": 1672,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "When the tracker is found in Car Thief's pocket, the cops are swiftly called.",
+      "outcome": "Car Thief was caught red-handed as the brakes were slammed on the team's attempted car heist. Using a photoshoot as cover, Car Thief and Imitator tried to remove the tracker while the others distracted the salespeople. Imitator eventually succeeded, but his clumsy attempt triggered the car's alarm. Car Thief quickly hid the tracker in his pocket. The guard found it and reported the theft, arresting Car Thief and Imitator while the others escaped.",
+      "rewards": {
+        "jail": [
+          "CarThief",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The rest of the team leaves soon after, blaming the unprofessionalism of the salespeople.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 2872,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Hustler 1 and Hustler 2 flee, leaving the others to face the consequences.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "CarThief",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Car Thief and Imitator are apprehended by security and arrested.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "CarThief",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Car Thief and Imitator refuse to pay and walk off, abandoning the theft.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Imitator gives herself up as the heist comes to a disappointing conclusion.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "CarThief",
+          "Imitator",
+          "Hustler1",
+          "Hustler2"
+        ]
+      }
+    }
+  }
+]

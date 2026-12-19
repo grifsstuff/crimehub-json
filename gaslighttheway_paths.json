@@ -1,0 +1,835 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Impersonate your way into the lavish penthouse and clean out the owners' valuables.",
+        "instances": 67
+      },
+      {
+        "id": "A1",
+        "text": "Posing as a maintenance technician, Imitator #1 knocks on the penthouse door.",
+        "instances": 67
+      },
+      {
+        "id": "A1.1",
+        "text": "Imitator #1 asks the owner if she's noticed a strange smell recently.",
+        "instances": 67
+      },
+      {
+        "id": "A1.2",
+        "text": "Pretending to be Imitator #1's colleague, Looter #1 approaches.",
+        "instances": 67
+      },
+      {
+        "id": "A1.2 Cont",
+        "text": "Looter #1 claims the neighbors are concerned about a gas-like odor on this floor.",
+        "instances": 67
+      },
+      {
+        "id": "A1.3",
+        "text": "The owner asks the team to wait while she speaks to her husband.",
+        "instances": 67
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The owner gives in and allows Imitator #1 and Looter #1 to enter.",
+        "instances": 46
+      },
+      {
+        "id": "A2",
+        "text": "Her husband shows up to see what all the fuss is about.",
+        "instances": 66
+      },
+      {
+        "id": "A2.1",
+        "text": "Imitator #1 repeats the story while Looter #1 investigates the property.",
+        "instances": 66
+      },
+      {
+        "id": "A2.2",
+        "text": "Looter #1 says there's evidence that the gas supply has been tampered with.",
+        "instances": 66
+      },
+      {
+        "id": "A2.3",
+        "text": "As the couple protests, Looter #1 says he's going to get the building manager.",
+        "instances": 66
+      },
+      {
+        "id": "A2.4",
+        "text": "Imitator #2 arrives looking serious with an ID badge dangling around his neck.",
+        "instances": 66
+      },
+      {
+        "id": "A2.5",
+        "text": "Imitator #2 grills them about the leak, hinting it’s time to come clean.",
+        "instances": 66
+      },
+      {
+        "id": "A2.5 Cont",
+        "text": "The owners become irate and passionately deny the crew's accusations.",
+        "instances": 66
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Without resistance, the owners give in and start packing their things.",
+        "instances": 54
+      },
+      {
+        "id": "A3",
+        "text": "Realizing they may be taking valuables with them, Imitator #2 insists they leave now.",
+        "instances": 64
+      },
+      {
+        "id": "A3.1",
+        "text": "The couple refuses to rush, insisting they must collect their belongings first.",
+        "instances": 64
+      },
+      {
+        "id": "A3.2",
+        "text": "Disguised as engineers, the rest of the team arrives.",
+        "instances": 64
+      },
+      {
+        "id": "A3.3",
+        "text": "Noticing Imitator #3's shifty demeanor, the husband demands to see some identifcation.",
+        "instances": 64
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The owner backs down while reiterating their innocence.",
+        "instances": 54
+      },
+      {
+        "id": "A4",
+        "text": "Looter #3 directs Imitator #2 to remove the couple from the premises.",
+        "instances": 54
+      },
+      {
+        "id": "A4.1",
+        "text": "The owners are escorted outside by Imitator #2 for further questioning.",
+        "instances": 54
+      },
+      {
+        "id": "A4.2",
+        "text": "With the penthouse to themselves, the team scours it for valuables.",
+        "instances": 54
+      },
+      {
+        "id": "A4-R2",
+        "text": "Looter #3 explores the kitchen, randomly opening cabinets as he goes.",
+        "instances": 33
+      },
+      {
+        "id": "A4.4",
+        "text": "Inside a cabinet, Looter #3 finds a stash of pixie sticks!",
+        "instances": 54
+      },
+      {
+        "id": "A4.5",
+        "text": "Looter #3 crouches down and spots a keypad-locked refrigeration unit under the worktop.",
+        "instances": 54
+      },
+      {
+        "id": "A4.6",
+        "text": "Looter #3 sees that the unit requires a four-digit code to unlock it.",
+        "instances": 54
+      },
+      {
+        "id": "A4.7",
+        "text": "Some of the buttons on the keypad are faded, hinting at the combination.",
+        "instances": 54
+      },
+      {
+        "id": "A4-R1",
+        "text": "Imitator #3 discovers a walk-in closet tucked away in the corner.",
+        "instances": 21
+      },
+      {
+        "id": "A4.3",
+        "text": "The closet contains a pack of pixie sticks hidden beneath a jacket.",
+        "instances": 21
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The code fails and the fridge stays shut.",
+        "instances": 14
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "A satisfying beep indicates that Looter #3 has finally guessed the passcode.",
+        "instances": 12
+      },
+      {
+        "id": "A4-R5",
+        "text": "The fridge unlocks with a click, revealing three chilled cans of Goose Juice.",
+        "instances": 8
+      },
+      {
+        "id": "A5",
+        "text": "Meanwhile, Looter #2 stumbles upon a hidden door behind a bookshelf.",
+        "instances": 54
+      },
+      {
+        "id": "A5.1",
+        "text": "Looter #2 calls the team over, excited by this discovery.",
+        "instances": 54
+      },
+      {
+        "id": "A4-R4",
+        "text": "As the fridge door pops open, an ice cold can of Crocozade is revealed.",
+        "instances": 25
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Looter #2's shoulder barge activates a hidden mechanism and the door slides open.",
+        "instances": 41
+      },
+      {
+        "id": "A6",
+        "text": "A crude distillery sits in the room's corner, rigged together with pipes and plastic tubs.",
+        "instances": 41
+      },
+      {
+        "id": "A6-R2",
+        "text": "Rooting through the setup, Looter #3 finds a single bottle of moonshine ready to go.",
+        "instances": 23
+      },
+      {
+        "id": "A7",
+        "text": "Imitator #2 bursts into the penthouse, panting heavily and clearly agitated.",
+        "instances": 41
+      },
+      {
+        "id": "A7.1",
+        "text": "Catching his breath, Imitator #2 reveals the owners escaped and called the cops.",
+        "instances": 41
+      },
+      {
+        "id": "A7.2",
+        "text": "The team rushes to the elevator, eager to make tracks.",
+        "instances": 41
+      },
+      {
+        "id": "A7.3",
+        "text": "A cop shows up, catching Imitator #2 before he can enter the elevator.",
+        "instances": 41
+      },
+      {
+        "id": "A6-R1",
+        "text": "Looter #3 grabs two bottles of moonshine to toast their success.",
+        "instances": 18
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The fool believes Imitator #2 and chases an imaginary team of criminals.",
+        "instances": 26
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The owners refuse to cooperate, insisting the accusation is preposterous.",
+        "instances": 12
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The implied threat of violence convinces the couple to start packing their things.",
+        "instances": 10
+      },
+      {
+        "id": "A3",
+        "text": "Realizing they may be taking valuables with them, Imitator #2 insists they leave now.",
+        "instances": 64
+      },
+      {
+        "id": "A3.1",
+        "text": "The couple refuses to rush, insisting they must collect their belongings first.",
+        "instances": 64
+      },
+      {
+        "id": "A3.2",
+        "text": "Disguised as engineers, the rest of the team arrives.",
+        "instances": 64
+      },
+      {
+        "id": "A3.3",
+        "text": "Noticing Imitator #3's shifty demeanor, the husband demands to see some identifcation.",
+        "instances": 64
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Thanks to intuition and luck, Looter #3 eventually finds the right combination.",
+        "instances": 40
+      },
+      {
+        "id": "A5",
+        "text": "Meanwhile, Looter #2 stumbles upon a hidden door behind a bookshelf.",
+        "instances": 54
+      },
+      {
+        "id": "A5.1",
+        "text": "Looter #2 calls the team over, excited by this discovery.",
+        "instances": 54
+      },
+      {
+        "id": "A4-R4",
+        "text": "As the fridge door pops open, an ice cold can of Crocozade is revealed.",
+        "instances": 25
+      },
+      {
+        "id": "A4-R3",
+        "text": "The refrigerator door opens, revealing two frosty cans of Damp Valley!",
+        "instances": 19
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The owner refuses, insisting they're making things up.",
+        "instances": 21
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Wary of damage to her property, the owner allows the team to enter.",
+        "instances": 14
+      },
+      {
+        "id": "A2",
+        "text": "Her husband shows up to see what all the fuss is about.",
+        "instances": 66
+      },
+      {
+        "id": "A2.1",
+        "text": "Imitator #1 repeats the story while Looter #1 investigates the property.",
+        "instances": 66
+      },
+      {
+        "id": "A2.2",
+        "text": "Looter #1 says there's evidence that the gas supply has been tampered with.",
+        "instances": 66
+      },
+      {
+        "id": "A2.3",
+        "text": "As the couple protests, Looter #1 says he's going to get the building manager.",
+        "instances": 66
+      },
+      {
+        "id": "A2.4",
+        "text": "Imitator #2 arrives looking serious with an ID badge dangling around his neck.",
+        "instances": 66
+      },
+      {
+        "id": "A2.5",
+        "text": "Imitator #2 grills them about the leak, hinting it’s time to come clean.",
+        "instances": 66
+      },
+      {
+        "id": "A2.5 Cont",
+        "text": "The owners become irate and passionately deny the crew's accusations.",
+        "instances": 66
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The husband becomes furious and pulls a gun on Imitator #2.",
+        "instances": 2
+      },
+      {
+        "id": "A2.6",
+        "text": "In the struggle, the gun discharges, a bullet striking Imitator #1 in the neck.",
+        "instances": 2
+      },
+      {
+        "id": "A2.7",
+        "text": "With blood oozing from Imitator #1's wound, everyone is stunned into silence.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The owner isn't convinced and demands a police presence before he'll leave.",
+        "instances": 10
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Fearing arrest, the owners give in and prepare to leave.",
+        "instances": 8
+      },
+      {
+        "id": "B8",
+        "text": "Looter #3 demands the property is searched from top to bottom.",
+        "instances": 8
+      },
+      {
+        "id": "B8.1",
+        "text": "Imitator #2 escorts the owners outside to keep them out of the way.",
+        "instances": 8
+      },
+      {
+        "id": "B8.2",
+        "text": "With the penthouse clear, the team starts searching for valuable items.",
+        "instances": 8
+      },
+      {
+        "id": "B8.3",
+        "text": "Under the kitchen worktop, Looter #3 finds a keypad protected refrigeration unit.",
+        "instances": 8
+      },
+      {
+        "id": "B8.3 Cont",
+        "text": "Some numbers on the keypad are faded, hinting at the combination.",
+        "instances": 8
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B8-C1"
+  },
+  {
+    "id": "B8-C1P",
+    "origin": "B8-C1",
+    "stories": [
+      {
+        "id": "B8-C1P",
+        "text": "After a couple of attempts, Looter #3 manages to guess the code correctly!",
+        "instances": 7
+      },
+      {
+        "id": "B8-R1",
+        "text": "The fridge door swings open to reveal four crisp cans of Crocozade.",
+        "instances": 3
+      },
+      {
+        "id": "B9",
+        "text": "Suddenly, Imitator #2 runs in to report that the owners have fled and called the cops.",
+        "instances": 7
+      },
+      {
+        "id": "B9.1",
+        "text": "The crew curses Imitator #2's ineptitude as they rush to leave the penthouse.",
+        "instances": 7
+      },
+      {
+        "id": "B8-R2",
+        "text": "With the fridge open, the team discovers a six-pack of ice cold Damp Valley.",
+        "instances": 4
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B9S"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The husband pretends to comply, before punching Imitator #3 and making a run for it.",
+        "instances": 2
+      },
+      {
+        "id": "A3.4",
+        "text": "Despite the drama, the crew stays calm, knowing the couple can't escape.",
+        "instances": 2
+      },
+      {
+        "id": "A3.5",
+        "text": "As they move toward him, the husband warns that he's got a gun and starts firing.",
+        "instances": 2
+      },
+      {
+        "id": "A3.6",
+        "text": "Looter #3 takes a shot to the abdomen and collapses in the hallway.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Looter #2 charges at the door but it doesn’t budge an inch.",
+        "instances": 13
+      },
+      {
+        "id": "B7",
+        "text": "Imitator #2 rushes in, concern etched on his face.",
+        "instances": 13
+      },
+      {
+        "id": "B7.1",
+        "text": "Imitator #2 alerts the team that the owners have escaped and called the police.",
+        "instances": 13
+      },
+      {
+        "id": "B7.2",
+        "text": "The team heads out, resisting the temptation to see what lies behind the locked door.",
+        "instances": 13
+      },
+      {
+        "id": "B7.3",
+        "text": "Imitator #2 lags to shut the door and is unexpectedly confronted by a police officer.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "The deception succeeds and the officer hurries inside to investigate.",
+        "instances": 11
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The cop doesn't fall for Imitator #2's ruse and detains him for questioning.",
+        "instances": 15
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The owner maintains she's smelled nothing untoward and closes the door.",
+        "instances": 7
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The owner finally relents, granting them entry to end the disturbance.",
+        "instances": 6
+      },
+      {
+        "id": "A2",
+        "text": "Her husband shows up to see what all the fuss is about.",
+        "instances": 66
+      },
+      {
+        "id": "A2.1",
+        "text": "Imitator #1 repeats the story while Looter #1 investigates the property.",
+        "instances": 66
+      },
+      {
+        "id": "A2.2",
+        "text": "Looter #1 says there's evidence that the gas supply has been tampered with.",
+        "instances": 66
+      },
+      {
+        "id": "A2.3",
+        "text": "As the couple protests, Looter #1 says he's going to get the building manager.",
+        "instances": 66
+      },
+      {
+        "id": "A2.4",
+        "text": "Imitator #2 arrives looking serious with an ID badge dangling around his neck.",
+        "instances": 66
+      },
+      {
+        "id": "A2.5",
+        "text": "Imitator #2 grills them about the leak, hinting it’s time to come clean.",
+        "instances": 66
+      },
+      {
+        "id": "A2.5 Cont",
+        "text": "The owners become irate and passionately deny the crew's accusations.",
+        "instances": 66
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "Imitator #2's performance is unconvincing and the cop grabs him to make an arrest.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B7S2"
+  },
+  {
+    "id": "B8-C1F",
+    "origin": "B8-C1",
+    "stories": [
+      {
+        "id": "B8-C1F",
+        "text": "The keypad flashes red and the unit stays locked.",
+        "instances": 1
+      },
+      {
+        "id": "B8.4",
+        "text": "Imitator #3 suggests she could look for a hammer to smash the fridge open.",
+        "instances": 1
+      },
+      {
+        "id": "B8.5",
+        "text": "Imitator #2 bursts in, interrupting to reveal that the owners have escaped.",
+        "instances": 1
+      },
+      {
+        "id": "B8.6",
+        "text": "The team rushes to the elevator, but Imitator #3 and Looter #3 stop to look for loot.",
+        "instances": 1
+      },
+      {
+        "id": "B8.7",
+        "text": "As the rest of the crew escapes, a brace of cops shows up.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B8F"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Looter #3 fails again and the passcode interface is disabled.",
+        "instances": 2
+      },
+      {
+        "id": "A5",
+        "text": "Meanwhile, Looter #2 stumbles upon a hidden door behind a bookshelf.",
+        "instances": 54
+      },
+      {
+        "id": "A5.1",
+        "text": "Looter #2 calls the team over, excited by this discovery.",
+        "instances": 54
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "A4-C2N"
+  },
+  {
+    "id": "A4-C2X",
+    "origin": "A4-C2N",
+    "stories": [
+      {
+        "id": "Note",
+        "text": "You straight up lose the cans from the final reward. You'll still get Pixie Sticks regardless of the ending you get, but you won't get anything from the cans pool."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Through the door, the woman can be heard calling the building's security team.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

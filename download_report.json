@@ -1,0 +1,15 @@
+{
+  "total_crimes": 32,
+  "successful_crimes": 31,
+  "total_files_downloaded": 62,
+  "missing": [
+    {
+      "crime": "First Aid and Abet",
+      "slug": "firstaidandabet",
+      "missing": [
+        "paths",
+        "checks"
+      ]
+    }
+  ]
+}

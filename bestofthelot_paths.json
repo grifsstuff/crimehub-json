@@ -1,0 +1,783 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Access the impound lot and steal the sheikh's luxury vehicle."
+      },
+      {
+        "id": "A1",
+        "text": "Having accessed the impound lot, Car Thief spots the sheikh's supercar."
+      },
+      {
+        "id": "A1.1",
+        "text": "The high-value cars sit in a fenced area, a shipping container blocking the entrance."
+      },
+      {
+        "id": "A1.2",
+        "text": "The forklift can handle it but the team needs to acquire the car’s key fob first."
+      },
+      {
+        "id": "A1.3",
+        "text": "Peeking into the impound office, Car Thief spots the key cabinet on the far wall."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Picklock picks the lock, granting entry to the office."
+      },
+      {
+        "id": "A2",
+        "text": "Car Thief presses the key fob and the supercar lights up with a beep."
+      },
+      {
+        "id": "A2.1",
+        "text": "The noise alerts a guard, forcing the team to hide in the office."
+      },
+      {
+        "id": "A2.2",
+        "text": "Sensing danger, Imitator steps out to delay the guard."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The guard bypasses Imitator, telling him he saw trespassers in the office."
+      },
+      {
+        "id": "A2.3",
+        "text": "Imitator pretends to look outside while the guard searches the room."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The guard heads out and Imitator intercepts him, claiming there's nobody there."
+      },
+      {
+        "id": "A2.6",
+        "text": "Imitator's delaying tactics allow the team to escape the office."
+      },
+      {
+        "id": "A3",
+        "text": "Imitator requests access to a nearby truck, citing a development in an open case."
+      },
+      {
+        "id": "A3.3",
+        "text": "With the guards occupied, the team sets about moving the shipping container."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Car Thief guides the forks into the lift pockets, moving the container clear."
+      },
+      {
+        "id": "A4",
+        "text": "The gate is found to be secured with a hefty padlock."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Picklock's skill is evident as she makes quick work of the padlock."
+      },
+      {
+        "id": "A5",
+        "text": "Entering the fenced area, it's clear that the target car is boxed in by another vehicle."
+      },
+      {
+        "id": "A5.1",
+        "text": "Lifting from the front, the team shifts the car backward one step at a time."
+      },
+      {
+        "id": "A5.2",
+        "text": "The car is accidentally shunted into a neighboring vehicle, triggering its alarm."
+      },
+      {
+        "id": "A5.3",
+        "text": "Recognizing their blunder, the team scatters and hides as the guards approach."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Muscle finds his path blocked and is discovered by security."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The guard resists and starts an argument, before radioing for his colleague."
+      },
+      {
+        "id": "A5.5",
+        "text": "Muscle and Imitator provoke the guards, drawing them out of the pen."
+      },
+      {
+        "id": "A5.6",
+        "text": "As their teammates brawl, Picklock and Car Thief rush to the car."
+      },
+      {
+        "id": "A8-R1",
+        "text": "Car Thief tries to leave but there's no one there to pull the gate aside."
+      },
+      {
+        "id": "A8-R2",
+        "text": "Car Thief tries to leave but there's no one there to pull the gate aside."
+      },
+      {
+        "id": "A8-R3",
+        "text": "Car Thief tries to leave but there's no one there to pull the gate aside."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Picklock fails to open the lock and spits on the ground in frustration."
+      },
+      {
+        "id": "A1.4",
+        "text": "Tired of Picklock's clumsiness, Muscle pushes him aside to take over."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The door gives way after a few swift kicks, allowing the team to enter."
+      },
+      {
+        "id": "A2",
+        "text": "Car Thief presses the key fob and the supercar lights up with a beep."
+      },
+      {
+        "id": "A2.1",
+        "text": "The noise alerts a guard, forcing the team to hide in the office."
+      },
+      {
+        "id": "A2.2",
+        "text": "Sensing danger, Imitator steps out to delay the guard."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The guard buys Imitator's story, allowing the others to continue their mission."
+      },
+      {
+        "id": "A3",
+        "text": "Imitator requests access to a nearby truck, citing a development in an open case."
+      },
+      {
+        "id": "A3.3",
+        "text": "With the guards occupied, the team sets about moving the shipping container."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Picklock fails to crack the padlock, wedging a pick in the mechanism."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Car Thief wiggles the pick free, reinserts it, and is able to remove the padlock."
+      },
+      {
+        "id": "A4.4",
+        "text": "Car Thief assesses the situation and realizes there's a car blocking the exit route."
+      },
+      {
+        "id": "B1",
+        "text": "She concludes they'll have to move the offending vehicle by hand."
+      },
+      {
+        "id": "B1.1",
+        "text": "They try to heft the vehicle backward but the handbrake makes it difficult."
+      },
+      {
+        "id": "B1.2",
+        "text": "Muscle uses a pipe to break through the window, triggering the car's alarm."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "The guards realize something is amock and rush toward the luxury vehicle pen."
+      },
+      {
+        "id": "B1.3",
+        "text": "Seeing the guards approach, Picklock slams the gate and holds it shut."
+      },
+      {
+        "id": "B1.4",
+        "text": "Muscle reaches through the car's broken window and releases the handbrake."
+      },
+      {
+        "id": "B1.5",
+        "text": "The team shifts the vehicle just as the guards barge through."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C2"
+  },
+  {
+    "id": "B1-C2P",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2P",
+        "text": "As her teammates brawl with the guards, Car Thief starts the car's engine."
+      },
+      {
+        "id": "B3",
+        "text": "Car Thief turns on the car's high beams, blinding everyone in the vicinity."
+      },
+      {
+        "id": "B3.1",
+        "text": "As they all flail about, Picklock downs one guard but is knocked out brawling with the other."
+      },
+      {
+        "id": "B3.2",
+        "text": "Spotting an opening, Car Thief plows the car into the guard, crushing him."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3S"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The guard doesn't notice the noise and continues searching inside the office."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "The guard bows to the demand and reluctantly leaves the office."
+      },
+      {
+        "id": "A3",
+        "text": "Imitator requests access to a nearby truck, citing a development in an open case."
+      },
+      {
+        "id": "A3.3",
+        "text": "With the guards occupied, the team sets about moving the shipping container."
+      },
+      {
+        "id": "A2.7",
+        "text": "With the coast clear, Picklock and Car Thief are finally able to escape."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "Imitator holds the guards up long enough for the team to move the car."
+      },
+      {
+        "id": "B2",
+        "text": "With the guards approaching, Muscle runs out screaming to delay them further."
+      },
+      {
+        "id": "B2.1",
+        "text": "When the car crashes through the gate, Muscle is flung aside by the impact."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2S"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Car Thief fails to guide the forklift accurately, crashing into the container."
+      },
+      {
+        "id": "A3.4",
+        "text": "The teammates quickly conceal themselves as the guards rush to the source of the noise."
+      },
+      {
+        "id": "A3.5",
+        "text": "Imitator tells the guards to hold back while he calls for backup."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Muscle's poor handling sees him crash into another container."
+      },
+      {
+        "id": "A3.6",
+        "text": "The team scatters once more, certain the guards will investigate the noise."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "One guard admits to being inebriated and begs Imitator not to tell his boss."
+      },
+      {
+        "id": "A3.8",
+        "text": "Imitator promises to keep quiet so long as they help him search the truck."
+      },
+      {
+        "id": "A3.8 Cont",
+        "text": "With the guards now occupied, the team is safe to resume its work."
+      },
+      {
+        "id": "A3.9",
+        "text": "Picklock examines the newly uncovered gate, discovering it to be padlocked."
+      },
+      {
+        "id": "A4.1",
+        "text": "Tired of waiting, Muscle enters the forklift and tells his teammates to move."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "The forklift veers sharply to the right, slamming into Picklock."
+      },
+      {
+        "id": "A4.2",
+        "text": "The team rushes to aid Picklock, finding the side of his head caved in."
+      },
+      {
+        "id": "A4.3",
+        "text": "Distracted by the gory scene, they are surprised by the advancing security guards."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Muscle slides the forks into the container's lift pockets and moves it clear."
+      },
+      {
+        "id": "A4.1",
+        "text": "Tired of waiting, Muscle enters the forklift and tells his teammates to move."
+      },
+      {
+        "id": "A3.7",
+        "text": "Upon inspecting the newly accessible gate, Picklock finds it padlocked."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "Regaining control, Muscle rams the gate open."
+      },
+      {
+        "id": "B1",
+        "text": "She concludes they'll have to move the offending vehicle by hand."
+      },
+      {
+        "id": "B1.1",
+        "text": "They try to heft the vehicle backward but the handbrake makes it difficult."
+      },
+      {
+        "id": "B1.2",
+        "text": "Muscle uses a pipe to break through the window, triggering the car's alarm."
+      },
+      {
+        "id": "A4.5",
+        "text": "The guards are alerted by the noise, forcing Imitator to feign surprise."
+      },
+      {
+        "id": "A4.5 Cont",
+        "text": "Meanwhile, the others find a vehicle blocking their way out of the fenced area."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B1-C1"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "Provoked by this spurious accusation, the guards gang up on Imitator."
+      },
+      {
+        "id": "A3.10",
+        "text": "As the argument turns physical, the crew steps in to defend their teammate."
+      },
+      {
+        "id": "A3.11",
+        "text": "Realizing they're outnumbered, the guards retreat and call for help."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "B1-C2F",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2F",
+        "text": "The guards make light work of the team, knocking them down in seconds."
+      },
+      {
+        "id": "B1.6",
+        "text": "Car Thief is dragged from the vehicle, his face slammed into the dirt."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Car Thief fails to open the lock, leaving the team frustrated."
+      },
+      {
+        "id": "A4.1",
+        "text": "Tired of waiting, Muscle enters the forklift and tells his teammates to move."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "The guard, now suspicious, ignores the demand and finds the crew hiding in the office."
+      },
+      {
+        "id": "A2.4",
+        "text": "The team is forced to fight its way out past the infuriated security guard."
+      },
+      {
+        "id": "A2.4 Cont",
+        "text": "Muscle tackles the guard from behind, smashing his head on the ground."
+      },
+      {
+        "id": "A2.5",
+        "text": "The team tries to continue the mission but the guard's cries alert his colleagues."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "With his back turned, Muscle smashes the guard in the head with a wrench."
+      },
+      {
+        "id": "A7",
+        "text": "Muscle and Imitator haul the stunned guard out of the way."
+      },
+      {
+        "id": "A7.1",
+        "text": "Using all their might, the team hefts the vehicle aside, ignoring the blaring alarm."
+      },
+      {
+        "id": "A7.2",
+        "text": "Another guard arrives to investigate, drawn over by the cacophony of noise."
+      },
+      {
+        "id": "A7.3",
+        "text": "The guard spots his downed partner and scrambles into the forklift to cut the team off."
+      },
+      {
+        "id": "A7-R2",
+        "text": "Imitator steps out to block his path but is flattened by the container."
+      },
+      {
+        "id": "A7.4",
+        "text": "The guard sits frozen in shock as the team drives the supercar out of the pen."
+      },
+      {
+        "id": "A7-R1",
+        "text": "Imitator steps out to block his path but is flattened by the container."
+      },
+      {
+        "id": "A7-R3",
+        "text": "Imitator steps out to block his path but is flattened by the container."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Muscle creeps behind a guard and sucker-punches him in the back of the head."
+      },
+      {
+        "id": "A6",
+        "text": "Car Thief and Muscle drag the unconscious guard out of the way."
+      },
+      {
+        "id": "A6-R3",
+        "text": "They finish moving the obstructing vehicle, undeterred by the blaring alarm."
+      },
+      {
+        "id": "A6-R1",
+        "text": "They finish moving the obstructing vehicle, undeterred by the blaring alarm."
+      },
+      {
+        "id": "A6-R2",
+        "text": "They finish moving the obstructing vehicle, undeterred by the blaring alarm."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Muscle fails to breach the office, forcing the team to rethink its approach."
+      },
+      {
+        "id": "A1.5",
+        "text": "They agree to try the side entrance, ignoring the obvious risk."
+      },
+      {
+        "id": "A1.6",
+        "text": "Imitator attempts a diversion by walking over and flashing his badge."
+      },
+      {
+        "id": "A1.7",
+        "text": "Despite Imitator's effort, one of the guards sees the crew entering the office."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Amid the fight, one guard breaks away and stops Picklock from escaping."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F1"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "They engage the guards in a brawl, allowing the others to flee."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A1F2"
+  }
+]

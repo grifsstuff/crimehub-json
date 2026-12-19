@@ -1,0 +1,518 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter #1 reminds the others to stay calm and pretend they haven't noticed.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2",
+      "story": "Seeing an opening, Looter #2 starts shoving his way through the horde.",
+      "roles": [
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 4",
+      "story": "Looter #4 starts elbowing people in the ribs to force them to move.",
+      "roles": [
+        "Looter4"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2\nLooter 3",
+      "story": "Looter #2 and Looter #3 try to tip the cabinet over to smash it open.",
+      "roles": [
+        "Looter2",
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 3",
+      "story": "Looter #3 pulls out a concealed Jemmy and tries to pry the door open.",
+      "roles": [
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 4",
+      "story": "Looter #4 grabs a potted plant and uses it to smash the lock on the door.",
+      "roles": [
+        "Looter4"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter #1 pulls out his Jemmy and takes aim at the display window.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A3-C4",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2",
+      "story": "Looter #2 jabs the Jemmy's claw into the window, hoping to carve out an opening.",
+      "roles": [
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "D1-C1",
+    "point": {
+      "x": 1100,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 3",
+      "story": "Wielding the Jemmy, Looter #3 charges into the store and threatens the owner.",
+      "roles": [
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "D3S",
+    "point": {
+      "x": 1272,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "Throwing their loot into the trunk, the team gets in the car and speeds off.",
+      "notes": "The path that led here will affect the final reward.\nA3-C3P > A3-C4P > A3-C4F.",
+      "outcome": "",
+      "rewards": {
+        "money": 829625,
+        "respect": 29,
+        "moneyRange": {
+          "min": 512000,
+          "max": 965000
+        },
+        "respectRange": {
+          "min": 26,
+          "max": 39
+        }
+      }
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2",
+      "story": "Looter #2 kicks the door like an unhinged lunatic, eager to break in.",
+      "roles": [
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter #1 smears the door with hand sanitizer and sets it on fire.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The team wraps Looter #4 in their jackets to quell the fire, exiting the scene.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Looter4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 4",
+      "story": "Looter 4 attempts to wind the guard with a gut-punch to the diaphragm.",
+      "roles": [
+        "Looter4"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter 1 twists the guard's arm as the others pepper his body with punches.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 2272,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Looter 3 puts her foot on the gas and drives the team away to safety.",
+      "outcome": "",
+      "rewards": {
+        "money": 1261826,
+        "respect": 44,
+        "moneyRange": {
+          "min": 936000,
+          "max": 1324000
+        },
+        "respectRange": {
+          "min": 39,
+          "max": 49
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2",
+      "story": "Amid the frenzy, Looter 2 tries to shoulder-barge the store door discreetly.",
+      "roles": [
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 3",
+      "story": "Looter 3 pulls out his Jemmy and tries to pry the door open.",
+      "roles": [
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2",
+      "story": "Looter 2 launches a punch at the guard to get her to back off.",
+      "roles": [
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team drives off with their haul of stolen goods.",
+      "outcome": "The crew's propensity for violence helped it secure a large haul of loot from the mall. Using the flash mob as cover, they broke into a watch store, with Looter 2's aggressive behavior frightening the staff into hiding. When a guard was encountered on their way out, more violence ensued as Looter 4 delivered a brutal gut-punch. Another guard was floored outside by Looter 2, and the team piled into the getaway car, speeding off with its rewards.",
+      "rewards": {
+        "money": 1371357,
+        "respect": 47,
+        "moneyRange": {
+          "min": 1045000,
+          "max": 1439000
+        },
+        "respectRange": {
+          "min": 43,
+          "max": 52
+        }
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1972,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The two guards dominate the fight and the whole crew ends up in handcuffs.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Looter1",
+          "Looter2",
+          "Looter3",
+          "Looter4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "D2F",
+    "point": {
+      "x": 872,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The crew makes it to the getaway car and drives Looter 3 to hospital.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Looter3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 4",
+      "story": "Looter 4 picks up a metal display cabinet and launches it at the window.",
+      "roles": [
+        "Looter4"
+      ]
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 1472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Charred and down on their luck, the team retreats to the safety of their getaway car.",
+      "outcome": "",
+      "rewards": {
+        "money": 1045428,
+        "respect": 33,
+        "moneyRange": {
+          "min": 1001000,
+          "max": 1071000
+        },
+        "respectRange": {
+          "min": 30,
+          "max": 42
+        }
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "With nowhere to run, the entire team is cornered, cuffed, and booked.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Looter1",
+          "Looter2",
+          "Looter3",
+          "Looter4"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B2S",
+    "point": {
+      "x": 1872,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Looter 2 puts the key in the ignition and burns rubber.",
+      "outcome": "",
+      "rewards": {
+        "money": 1112153,
+        "respect": 38,
+        "moneyRange": {
+          "min": 861000,
+          "max": 1195000
+        },
+        "respectRange": {
+          "min": 34,
+          "max": 48
+        }
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "A brace of guards arrives and the whole team is arrested.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Looter1",
+          "Looter2",
+          "Looter3",
+          "Looter4"
+        ]
+      }
+    }
+  }
+]

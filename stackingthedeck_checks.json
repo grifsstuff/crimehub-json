@@ -1,0 +1,429 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar",
+      "story": "Cat Burglar drags a crate into place, climbs on top, and tries to jimmy open the vent.",
+      "roles": [
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar\nImpersonator",
+      "story": "Seeing Cat Burglar struggle, Imitator tries to help.",
+      "roles": [
+        "CatBurglar",
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver says he saw sparks and that opening the hood would be dangerous.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver asks the guard to keep watch so he can check something under the vehicle.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar",
+      "story": "Finding a sticky note in the drawer beneath, Cat Burglar tries the password HamArea1995.",
+      "roles": [
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker attempts to breach the HR database and inject a stealth virus.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker begins a brute force attack on the database's outer security layer.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "When challenged, Imitator tells him she is performing a high-level security audit.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1700,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to intimidate the technician into backing down.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B4S",
+    "point": {
+      "x": 1672,
+      "y": 1022
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "The team piles into the vehicle and makes a hasty getaway before their plot is uncovered.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Ace in the Hole"
+      }
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator asks the guard to call the IT department to confirm the booking.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B3-C2",
+    "point": {
+      "x": 1400,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker scrambles to block the call before the supervisor picks up.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 1372,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With no sign of their teammates, the others agree to abandon the mission.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to spoof the vault's sensor data to trigger an alert.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator tries to convince the guard that an authorized test is underway.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Hearing the alert, Driver drives off, realizing the mission is a bust.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 800,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator insists the issue cannot wait and walks through the barrier.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 772,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The rest of the crew abandons the mission before they too are arrested.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5S",
+    "point": {
+      "x": 2000,
+      "y": 822
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "They rejoin the others and speed off in the van, the first phase of the heist complete.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Ace in the Hole"
+      }
+    }
+  },
+  {
+    "id": "B2-C2",
+    "point": {
+      "x": 1100,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "He asks Imitator to temporarily disconnect a network cable on his command.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 1072,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With nowhere to run, Hacker and Imitator are forced to surrender.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 1672,
+      "y": 422
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The team regroups at their vehicle, having narrowly avoided discovery.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Ace in the Hole"
+      }
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator tries to bluff his way out of it using technical jargon.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2000,
+      "y": 222
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Intel acquired, the team withdraws from the casino fully prepared for the main event.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Ace in the Hole"
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Under cover of smoke, the team escapes to the van and vanishes from the scene.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

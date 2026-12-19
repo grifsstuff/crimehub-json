@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Infiltrate the private members' club and rob the patrons of their riches."
+      },
+      {
+        "id": "A1",
+        "text": "The crew pulls in at the gambling den, where Franky stands ready to lead them inside."
+      },
+      {
+        "id": "A1.1",
+        "text": "The guard stops the team with a raised hand, insisting that guests must be vetted by management."
+      },
+      {
+        "id": "A1.2",
+        "text": "Franky introduces Hustler as a VIP croupier and the others as his assistants."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Hustler flicks a high-value chip across his knuckles and palms it to the guard."
+      },
+      {
+        "id": "A2",
+        "text": "The guard nods, allowing the team to enter under his colleague's supervision."
+      },
+      {
+        "id": "A2.1",
+        "text": "At the cashier's cage, Franky requests a fresh float for the upcoming poker game."
+      },
+      {
+        "id": "A2.2",
+        "text": "Muscle asks to use the bathroom, and the guard escorts him to the facilities."
+      },
+      {
+        "id": "A2.3",
+        "text": "Muscle enters the stall, removes the tank lid, and finds Franky's concealed knife."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The guard bursts out laughing when Hustler drops the chip by his feet."
+      },
+      {
+        "id": "A1.3",
+        "text": "Franky plays the incident off as a prank before hurrying the team away."
+      },
+      {
+        "id": "C2",
+        "text": "Franky leads the team around to the restaurant to try a new approach."
+      },
+      {
+        "id": "C2.1",
+        "text": "The crew is greeted by a hostess, who guides Robber #1 and Robber #2 to a table."
+      },
+      {
+        "id": "C2.2",
+        "text": "Hustler and Muscle follow Franky as they slip through to the poker room."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Before he can react, Muscle slits the guard's throat from behind."
+      },
+      {
+        "id": "A3",
+        "text": "Muscle drags him into the stall and leaves him bleeding out over the toilet."
+      },
+      {
+        "id": "A3.1",
+        "text": "After stealing the guard's sidearm, Muscle returns to the others."
+      },
+      {
+        "id": "A3.2",
+        "text": "The gun is discreetly handed to Robber #1."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The guard reacts faster than Muscle and yanks the knife from her hand."
+      },
+      {
+        "id": "A2.4",
+        "text": "As the pair grapple on the floor, the blade is kicked out of reach."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Scared for his life, the cashier backs against the wall and starts sobbing."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The cashier unlocks the cash cage and collapses nervously in the corner."
+      },
+      {
+        "id": "A4",
+        "text": "Robber #1 cracks the cashier in the temple with the gun, knocking him out cold."
+      },
+      {
+        "id": "A4-R3",
+        "text": "Robber #1 and Robber #2 loot the cash drawers, finding less money than they expected."
+      },
+      {
+        "id": "A4.1",
+        "text": "With the cash secured, Franky calls the guard in from outside."
+      },
+      {
+        "id": "A4.2",
+        "text": "Robber #1 puts the gun to his head and tells him to be quiet."
+      },
+      {
+        "id": "A4.3",
+        "text": "The guard complies, allowing Robber #2 to take his sidearm."
+      },
+      {
+        "id": "A4.4",
+        "text": "Robber #2 marches the guard into the VIP room at gunpoint."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Faced with violence, the players throw their belongings onto the table."
+      },
+      {
+        "id": "A5-R2",
+        "text": "The team secures several wads of cash from the high rollers."
+      },
+      {
+        "id": "A5",
+        "text": "Robber #2 and Robber #1 stand guard as the cashier is brought in to join the others."
+      },
+      {
+        "id": "A5.1",
+        "text": "Muscle hands his knife to Robber #1 before heading to the poker den with Franky."
+      },
+      {
+        "id": "A5.2",
+        "text": "Spotting the high rollers, Franky introduces Hustler as the table's new dealer."
+      },
+      {
+        "id": "A5.3",
+        "text": "The dealer walks off to complain to her manager as Hustler takes her place."
+      },
+      {
+        "id": "A5.4",
+        "text": "Muscle joins the game, with Franky acting as the shill."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The gamblers refuse, daring the robbers to do their worst."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Robber #2 grabs one of the gamblers and rams his gun down his throat."
+      },
+      {
+        "id": "A4.8",
+        "text": "The VIPs back down and toss their wallets, but one holds out, unnoticed by the team."
+      },
+      {
+        "id": "A5-R2",
+        "text": "The team secures several wads of cash from the high rollers."
+      },
+      {
+        "id": "A5",
+        "text": "Robber #2 and Robber #1 stand guard as the cashier is brought in to join the others."
+      },
+      {
+        "id": "A5.1",
+        "text": "Muscle hands his knife to Robber #1 before heading to the poker den with Franky."
+      },
+      {
+        "id": "A5.2",
+        "text": "Spotting the high rollers, Franky introduces Hustler as the table's new dealer."
+      },
+      {
+        "id": "A5.3",
+        "text": "The dealer walks off to complain to her manager as Hustler takes her place."
+      },
+      {
+        "id": "A5.4",
+        "text": "Muscle joins the game, with Franky acting as the shill."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The defiant gambler refuses to back down, and the guard spins to snatch Robber #2's gun."
+      },
+      {
+        "id": "A4.5",
+        "text": "Robber #1 wounds the guard with a snapshot but takes a bullet to the head in return."
+      },
+      {
+        "id": "A4.7",
+        "text": "With a gun pointed her way, Robber #2 surrenders, but is shot in the face anyway."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4F"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Muscle enjoys a suspicious winning streak due to Hustler's poor technique."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Hustler hustles the table, allowing Franky to take a hit before Muscle wins big."
+      },
+      {
+        "id": "A6-R1",
+        "text": "A top pair with a kicker helps Muscle earn a healthy payout."
+      },
+      {
+        "id": "A6",
+        "text": "One of the gamblers gets frustrated and demands a chance to win his money back."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The gambler sits back down, seemingly intimidated by Muscle's aura."
+      },
+      {
+        "id": "A7",
+        "text": "Franky jokes about his ever-increasing debt and uses this as an excuse to leave."
+      },
+      {
+        "id": "A7.1",
+        "text": "Franky waits by the cashier's cage while Muscle fetches the others."
+      },
+      {
+        "id": "A7.2",
+        "text": "Hustler goes to leave, but is intercepted by the dealer, the manager, and a guard."
+      },
+      {
+        "id": "A7.3",
+        "text": "Hustler makes a run for it, alerting the crew to the threat."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The gambler becomes even more irate and starts cursing at Muscle."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The guards are dispatched as the manager cowers behind his employees."
+      },
+      {
+        "id": "A8",
+        "text": "With more heat incoming, Franky and the crew rush to their vehicle."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Robber #1 and Robber #2 are both wounded as the guards are held off."
+      },
+      {
+        "id": "A8.1",
+        "text": "The injured are dragged to safety, but Franky takes a headshot in return for his courage."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A8S2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Muscle presses her forearm to the guard’s throat, choking him out in seconds."
+      },
+      {
+        "id": "A2.6",
+        "text": "The guard's body is left slumped over the toilet as Muscle retrieves the knife."
+      },
+      {
+        "id": "A3.1",
+        "text": "After stealing the guard's sidearm, Muscle returns to the others."
+      },
+      {
+        "id": "A3.2",
+        "text": "The gun is discreetly handed to Robber #1."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The guard bests Muscle, driving his head hard into the tiled floor."
+      },
+      {
+        "id": "A2.5",
+        "text": "Realizing this was a robbery attempt, the guard calls in the rest of his team."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "C2-C1P",
+    "origin": "C2-C1",
+    "stories": [
+      {
+        "id": "C2-C1P",
+        "text": "Muscle grips the guard's throat hard and smashes his head against the wall."
+      },
+      {
+        "id": "C3",
+        "text": "The man's body is dragged into the bathroom and left slumped inside a stall."
+      },
+      {
+        "id": "C3.1",
+        "text": "With the threat averted, Franky leads the team into the poker room."
+      },
+      {
+        "id": "C3.2",
+        "text": "Franky introduces Hustler as a guest croupier, causing the dealer to storm off."
+      },
+      {
+        "id": "C3.3",
+        "text": "Muscle joins the game as the shill, with Franky set up to win big."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C3-C1"
+  },
+  {
+    "id": "C2-C1F",
+    "origin": "C2-C1",
+    "stories": [
+      {
+        "id": "C2-C1F",
+        "text": "Muscle telegraphs his movements, and the guard drags him into a grapple."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C2-C2"
+  },
+  {
+    "id": "C3-C1F",
+    "origin": "C3-C1",
+    "stories": [
+      {
+        "id": "C3-C1F",
+        "text": "The cards fall in Franky's favor, but Hustler's dealing draws suspicion."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C3-C2"
+  },
+  {
+    "id": "C3-C1P",
+    "origin": "C3-C1",
+    "stories": [
+      {
+        "id": "C3-C1P",
+        "text": "The game unfolds naturally, with Hustler absorbing losses as Franky takes charge."
+      },
+      {
+        "id": "C4-R1",
+        "text": "Franky wins big, with a generous flop giving him a full house."
+      },
+      {
+        "id": "C4",
+        "text": "As Franky rises to leave, the player next to him grabs his arm and demands a rematch."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C4-C1"
+  },
+  {
+    "id": "C4-C1F",
+    "origin": "C4-C1",
+    "stories": [
+      {
+        "id": "C4-C1F",
+        "text": "Another gambler chimes in, accusing Muscle of being a shill."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C4-C2"
+  },
+  {
+    "id": "C4-C1P",
+    "origin": "C4-C1",
+    "stories": [
+      {
+        "id": "C4-C1P",
+        "text": "The cold steel in Muscle's eyes forces the gambler to back down."
+      },
+      {
+        "id": "C5",
+        "text": "With the door guards certain to recognize them, Muscle and Franky exit via the restaurant."
+      },
+      {
+        "id": "C5.1",
+        "text": "Hustler declares he's taking a bathroom break and follows them out."
+      },
+      {
+        "id": "C5.2",
+        "text": "Seeing the others passing, Robber #1 and Robber #2 decide to make a dramatic exit."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C5-C1"
+  },
+  {
+    "id": "C4-C2F",
+    "origin": "C4-C2",
+    "stories": [
+      {
+        "id": "C4-C2F",
+        "text": "The guards overhear this threat and order the trio out of the room."
+      },
+      {
+        "id": "C4.1",
+        "text": "Accused of cheating, Hustler, Muscle, and Franky are taken into the kitchen."
+      },
+      {
+        "id": "C4.2",
+        "text": "Hands held behind their backs, each has their face pressed against the scalding hot grill."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C4F"
+  },
+  {
+    "id": "C4-C2P",
+    "origin": "C4-C2",
+    "stories": [
+      {
+        "id": "C4-C2P",
+        "text": "The threat of violence compels the gamblers to pipe down and accept their defeat."
+      },
+      {
+        "id": "C5",
+        "text": "With the door guards certain to recognize them, Muscle and Franky exit via the restaurant."
+      },
+      {
+        "id": "C5.1",
+        "text": "Hustler declares he's taking a bathroom break and follows them out."
+      },
+      {
+        "id": "C5.2",
+        "text": "Seeing the others passing, Robber #1 and Robber #2 decide to make a dramatic exit."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C5-C1"
+  },
+  {
+    "id": "C5-C1F",
+    "origin": "C5-C1",
+    "stories": [
+      {
+        "id": "C5-C1F",
+        "text": "The patrons laugh off the attempt and the cashier asks if they know who they're trying to rob."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C5-C2"
+  },
+  {
+    "id": "C5-C1P",
+    "origin": "C5-C1",
+    "stories": [
+      {
+        "id": "C5-C1P",
+        "text": "The customers throw their wallets as the server pops the register."
+      },
+      {
+        "id": "C6-R1",
+        "text": "A significant amount of cash is taken from the restaurant and its patrons."
+      },
+      {
+        "id": "C6",
+        "text": "With the club's guards incoming, the crew races back to the truck."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C6S"
+  },
+  {
+    "id": "C5-C2F",
+    "origin": "C5-C2",
+    "stories": [
+      {
+        "id": "C5-C2F",
+        "text": "A customer stabs Muscle in the thigh with a fork, causing him to collapse."
+      },
+      {
+        "id": "C5.3",
+        "text": "Robber #1 and Robber #2 are surprised from behind and beaten by the kitchen staff."
+      },
+      {
+        "id": "C5.4",
+        "text": "When Hustler makes a run for it, she's chased down and tackled in the street."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C5F"
+  },
+  {
+    "id": "C5-C2P",
+    "origin": "C5-C2",
+    "stories": [
+      {
+        "id": "C5-C2P",
+        "text": "Muscle blinds a customer with a butter knife, and people start tossing their wallets."
+      },
+      {
+        "id": "C6-R2",
+        "text": "The crew bags a reasonable amount of cash from the register and several customers."
+      },
+      {
+        "id": "C6",
+        "text": "With the club's guards incoming, the crew races back to the truck."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C6S"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "His mouth bigger than his balls, the gambler slumps back into his seat."
+      },
+      {
+        "id": "A7",
+        "text": "Franky jokes about his ever-increasing debt and uses this as an excuse to leave."
+      },
+      {
+        "id": "A7.1",
+        "text": "Franky waits by the cashier's cage while Muscle fetches the others."
+      },
+      {
+        "id": "A7.2",
+        "text": "Hustler goes to leave, but is intercepted by the dealer, the manager, and a guard."
+      },
+      {
+        "id": "A7.3",
+        "text": "Hustler makes a run for it, alerting the crew to the threat."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The gambler insists on settling it now and floors Muscle with a punch to the jaw."
+      },
+      {
+        "id": "A6.1",
+        "text": "After hearing what's happened, the guards drag Hustler away for a good beating."
+      },
+      {
+        "id": "B6",
+        "text": "Hearing the ruckus, Robber #1 and Robber #2 decide to vamoose with the cash."
+      },
+      {
+        "id": "B6.1",
+        "text": "The guards intercept them and open fire upon the crew."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C1"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The cashier remains unresponsive and starts shaking violently out of panic."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "The cashier calms down and opens the cash cage, retreating as they enter."
+      },
+      {
+        "id": "A4",
+        "text": "Robber #1 cracks the cashier in the temple with the gun, knocking him out cold."
+      },
+      {
+        "id": "A4-R3",
+        "text": "Robber #1 and Robber #2 loot the cash drawers, finding less money than they expected."
+      },
+      {
+        "id": "A4.1",
+        "text": "With the cash secured, Franky calls the guard in from outside."
+      },
+      {
+        "id": "A4.2",
+        "text": "Robber #1 puts the gun to his head and tells him to be quiet."
+      },
+      {
+        "id": "A4.3",
+        "text": "The guard complies, allowing Robber #2 to take his sidearm."
+      },
+      {
+        "id": "A4.4",
+        "text": "Robber #2 marches the guard into the VIP room at gunpoint."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The game unfolds naturally, with Franky losing big and Muscle emerging victorious."
+      },
+      {
+        "id": "A6-R2",
+        "text": "Having been handed two tens, Muscle wins big with three of a kind."
+      },
+      {
+        "id": "A6",
+        "text": "One of the gamblers gets frustrated and demands a chance to win his money back."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Hustler's antics are questioned by the players, and an argument breaks out."
+      },
+      {
+        "id": "A5.5",
+        "text": "The guards approach and start brawling with the crew, beating them senseless."
+      },
+      {
+        "id": "B6",
+        "text": "Hearing the ruckus, Robber #1 and Robber #2 decide to vamoose with the cash."
+      },
+      {
+        "id": "B6.1",
+        "text": "The guards intercept them and open fire upon the crew."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C1"
+  },
+  {
+    "id": "C2-C2F",
+    "origin": "C2-C2",
+    "stories": [
+      {
+        "id": "C2-C2F",
+        "text": "Muscle tries to twist free, but the guard wrenches her arm until something pops."
+      },
+      {
+        "id": "C2.3",
+        "text": "Muscle cries out in pain, and the team flees as guards rush in to investigate."
+      },
+      {
+        "id": "C2.4",
+        "text": "Seeing their teammates bolt through the restaurant, Robber #1 and Robber #2 follow suit."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C2F"
+  },
+  {
+    "id": "C2-C2P",
+    "origin": "C2-C2",
+    "stories": [
+      {
+        "id": "C2-C2P",
+        "text": "Muscle hooks the guard’s leg and twists, slamming his head into the ground."
+      },
+      {
+        "id": "C3",
+        "text": "The man's body is dragged into the bathroom and left slumped inside a stall."
+      },
+      {
+        "id": "C3.1",
+        "text": "With the threat averted, Franky leads the team into the poker room."
+      },
+      {
+        "id": "C3.2",
+        "text": "Franky introduces Hustler as a guest croupier, causing the dealer to storm off."
+      },
+      {
+        "id": "C3.3",
+        "text": "Muscle joins the game as the shill, with Franky set up to win big."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C3-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "One of the guards is downed as the team rushes to the exit."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "The team is unable to escape as the guards hold firm."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "When the last guard emerges, he is welcomed by a hail of bullets."
+      },
+      {
+        "id": "B8",
+        "text": "Robber #1 and Robber #2 leap into the vehicle with their bagged cash."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "The guard is wise to the ambush and makes a play for Robber #1's gun."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7-C2"
+  },
+  {
+    "id": "B7-C2P",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2P",
+        "text": "Robber #1 elbows the guard in the jaw, allowing Robber #2 to blow his brains out."
+      },
+      {
+        "id": "B8",
+        "text": "Robber #1 and Robber #2 leap into the vehicle with their bagged cash."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S"
+  },
+  {
+    "id": "B7-C2F",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2F",
+        "text": "The guard takes Robber #1's gun and turns it on Robber #2."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7F"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "The cashier is wise to their plan and refuses to play ball."
+      },
+      {
+        "id": "A3.3",
+        "text": "When Robber #2 raises his voice, the door guard comes running in."
+      },
+      {
+        "id": "A3.4",
+        "text": "Muscle lunges forward with the knife and is shot before Hustler drops the guard."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3F"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "The cashier agrees to hand over the money without opening the cage."
+      },
+      {
+        "id": "A3.5",
+        "text": "As he pushes the cash through, Robber #2 grabs the cashier's hand and pulls him close."
+      },
+      {
+        "id": "A3.6",
+        "text": "The cashier presses the door release button and collapses in the corner as the crew marches in."
+      },
+      {
+        "id": "A4",
+        "text": "Robber #1 cracks the cashier in the temple with the gun, knocking him out cold."
+      },
+      {
+        "id": "A4-R3",
+        "text": "Robber #1 and Robber #2 loot the cash drawers, finding less money than they expected."
+      },
+      {
+        "id": "A4.1",
+        "text": "With the cash secured, Franky calls the guard in from outside."
+      },
+      {
+        "id": "A4.2",
+        "text": "Robber #1 puts the gun to his head and tells him to be quiet."
+      },
+      {
+        "id": "A4.3",
+        "text": "The guard complies, allowing Robber #2 to take his sidearm."
+      },
+      {
+        "id": "A4.4",
+        "text": "Robber #2 marches the guard into the VIP room at gunpoint."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "One of the guards is picked off, forcing the second to retreat and let the team leave."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Both crewmates are gunned down, their risky tactics having failed."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6F"
+  },
+  {
+    "id": "C3-C2P",
+    "origin": "C3-C2",
+    "stories": [
+      {
+        "id": "C3-C2P",
+        "text": "Hustler manipulates the gamblers with good hands, screwing them repeatedly on the flop."
+      },
+      {
+        "id": "C4-R3",
+        "text": "Holding suited cards, Muscle pulls a flush and drags a fine payout across the table."
+      },
+      {
+        "id": "C4",
+        "text": "As Franky rises to leave, the player next to him grabs his arm and demands a rematch."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C4-C1"
+  },
+  {
+    "id": "C3-C2F",
+    "origin": "C3-C2",
+    "stories": [
+      {
+        "id": "C3-C2F",
+        "text": "Clumsy dealing sees Franky and Muscle emerge as winners, angering the table."
+      },
+      {
+        "id": "C3.4",
+        "text": "The players become suspicious and call in the club's manager for assistance."
+      },
+      {
+        "id": "C3.5",
+        "text": "The trio are marched out of the poker room and taken to the kitchen for punishment."
+      },
+      {
+        "id": "C3.6",
+        "text": "One by one, their right hands are plunged into a pot of boiling hot fat."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C3F"
+  }
+]

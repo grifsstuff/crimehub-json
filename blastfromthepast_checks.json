@@ -1,0 +1,545 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle discreetly points a gun at the guard as his teammates loom menacingly.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker accesses the terminal and installs a virus onto the security system.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 1",
+      "story": "Picklock 1 approaches the entrance and tries to pick the lock by hand.",
+      "roles": [
+        "Picklock1"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 1",
+      "story": "Picklock 1 cries for help, claiming Hacker is having a heart attack.",
+      "roles": [
+        "Picklock1"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle approaches the nervous guard with zip ties at the ready.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Losing patience, Muscle pulls out his gun and demands compliance.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer sets up the Core Drill and bores a hole for the explosive charge.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber",
+      "story": "Bomber steps forward, carefully placing a Shaped Charge into the cavity.",
+      "roles": [
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 2",
+      "story": "Picklock 2 approaches the center safe, manipulating the dial with careful precision.",
+      "roles": [
+        "Picklock2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nPicklock 2",
+      "story": "Engineer joins in to help, following Picklock 2's precise instructions.",
+      "roles": [
+        "Engineer",
+        "Picklock2"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 1",
+      "story": "Plumping for the last safe on the right, Picklock 1 gets to work.",
+      "roles": [
+        "Picklock1"
+      ]
+    }
+  },
+  {
+    "id": "A8-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to hack into the security system to buy the team more time.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A10S",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "With one fewer crewmate to share the loot, the team enters the van and tears away.",
+      "outcome": "Picklock 2 was abandoned as the team made off with the mobster's money. Disguised as a guard, Hacker opened the main gate to infiltrate the property. Muscle took care of the patrolling guards, allowing Engineer and Bomber to drill and detonate their way into the vault. The safes inside were cracked and emptied, but a lockdown was triggered on their way out. Hacker couldn't disable the timer, with Picklock 2 left trapped as the others escaped.",
+      "rewards": {
+        "money": 150108424,
+        "respect": 311,
+        "moneyRange": {
+          "min": 143314000,
+          "max": 157957000
+        },
+        "respectRange": {
+          "min": 281,
+          "max": 344
+        },
+        "jail": [
+          "Picklock2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 1\nPicklock 2",
+      "story": "Picklock 1 and Picklock 2 bolt out of the van, chasing down the guard.",
+      "roles": [
+        "Picklock1",
+        "Picklock2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker breaks into the system, attempting to flag the alert as a routine drill.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle\nEngineer",
+      "story": "Muscle works with Engineer to pry the drill bit free.",
+      "roles": [
+        "Muscle",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nBomber",
+      "story": "Engineer and Bomber inspect the wiring to look for flaws.",
+      "roles": [
+        "Engineer",
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "With half the team maimed, the mission is abandoned in favor of a trip to the hospital.",
+      "outcome": "The team's plan to rob the vault blew up in their faces, their only reward being a trip to the hospital. The guards proved no issue and were dispatched using trickery and brute force. Reaching the vault, Engineer drilled the door while Bomber set an explosive charge. When the detonation failed, Engineer and Bomber checked the wiring and tried again, receiving the same result. Investigating a second time, the charge exploded, maiming half of the crew.",
+      "rewards": {
+        "hospital": [
+          "Engineer",
+          "Bomber",
+          "Picklock1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 2",
+      "story": "In a mocking tone, Picklock 2 offers to help do her job for her.",
+      "roles": [
+        "Picklock2"
+      ]
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 1900,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 1",
+      "story": "Picklock 1 turns the dials, coaxing the safe to reveal its secrets.",
+      "roles": [
+        "Picklock1"
+      ]
+    }
+  },
+  {
+    "id": "B8-C1",
+    "point": {
+      "x": 2100,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker deploys a hack to bypass the lockdown protocol and free his teammates.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B8S2",
+    "point": {
+      "x": 2072,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With no other options, the remaining members grab their share of the loot and depart.",
+      "notes": "Failing B6-C1 and/or B7-C1 will each lower the final reward by 5%.",
+      "outcome": "Half the crew failed to escape when a last-minute lockdown caught them unawares. After neutralizing the guards, Bomber and Engineer breached the vault. Picklock 1 and Picklock 2 began cracking the safes, but some proved difficult, delaying their exit. Monitoring from the guard post, Hacker noticed a lockdown was about to take place. With time running out, he tried to bypass the protocol but failed, leaving Picklock 1, Engineer, and Picklock 2 trapped while the others got away.",
+      "rewards": {
+        "money": 99931212,
+        "respect": 248,
+        "moneyRange": {
+          "min": 96196000,
+          "max": 104097000
+        },
+        "respectRange": {
+          "min": 220,
+          "max": 268
+        },
+        "jail": [
+          "Engineer",
+          "Picklock1",
+          "Picklock2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "With seconds to spare, the team escapes, hearts racing as they vanish with their loot.",
+      "outcome": "The antique vault was breached as the crew secured a large reward. After subduing the perimeter guard, Hacker took over the security cabin and opened the front gate. Muscle overpowered two more patrolling guards en route to the vault. Using a core drill and an explosive, they opened the vault for Picklock 1 and Picklock 2 to start cracking safes. A lockdown threatened to trap the team, but Hacker overrode it and they fled the mobster's property with his riches.",
+      "rewards": {
+        "money": 167566309,
+        "respect": 348,
+        "moneyRange": {
+          "min": 158787000,
+          "max": 175768000
+        },
+        "respectRange": {
+          "min": 313,
+          "max": 382
+        }
+      }
+    }
+  },
+  {
+    "id": "B8S1",
+    "point": {
+      "x": 2400,
+      "y": 997
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Reunited outside the building, the team loads the loot into the van and drives off.",
+      "notes": "Failing B6-C1 and/or B7-C1 will each lower the final reward by 5%.",
+      "outcome": "The vault heist succeeded, with Hacker's hacking skills saving the team from being trapped with its loot. Having battled through to the vault, Bomber and Engineer worked together to blow it open. Inside, Picklock 1 and Picklock 2 cracked the safes, some proving harder than others. From the guard post, Hacker noticed an imminent vibration-triggered lockdown. Deploying a hack, he bypassed the protocol to release his teammates and allow the whole crew to escape.",
+      "rewards": {
+        "money": 118217940,
+        "respect": 281,
+        "moneyRange": {
+          "min": 112814000,
+          "max": 122974000
+        },
+        "respectRange": {
+          "min": 250,
+          "max": 306
+        }
+      }
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock 2",
+      "story": "Picklock 2 leans in and twists the dial slowly, his hearing now clear.",
+      "roles": [
+        "Picklock2"
+      ]
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With nothing to be gained from staying, the team packs up and leaves empty-handed.",
+      "notes": "Shaped Charge is kept when getting this ending.",
+      "outcome": "An equipment failure forced the crew to abandon its quest to break into the mobster's vault. Disguised as a guard, Hacker opened the front gate from the security post, giving the team access to the premises. Muscle neutralized two guards on their way to the vault. While drilling a hole for the shaped charge, Engineer's poor technique caused the core driller to jam. Unable to free the tool, the team gave up, leaving behind its equipment and dreams of riches.",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Faced with execution, the team wisely chooses to surrender to the mobster's guards.",
+      "notes": "Core Drill and Shaped Charge are kept when getting this ending.",
+      "outcome": "Failure to subdue the mobster's guards led to the team's arrest as the vault heist went kaput. Muscle knocked out the perimeter guard before Hacker opened the main gate. Entering the premises, the crew encountered two more guards. Muscle tried to bind one of them but failed, and when he fled, Muscle shot him in the back. Meanwhile, the other guard secretly called for backup. Reinforcements soon swarmed the property, forcing the team to surrender.",
+      "rewards": {
+        "jail": [
+          "Picklock1",
+          "Picklock2",
+          "Muscle",
+          "Engineer",
+          "Bomber"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Picklock 1 is mercilessly beaten as the others race away to avoid the same fate.",
+      "notes": "Core Drill, Shaped Charge and Zip Ties are kept when getting this ending.",
+      "outcome": "Picklock 1 was beaten half to death while his teammates fled the failed vault operation. The first guard was knocked out by Muscle and dumped in the van. Hacker donned her uniform and tried using a virus to bypass security and unlock the main entrance. When this failed, Picklock 1 attempted to pick the gate lock open. drawing a security guard out. Picklock 1's cover story of a medical emergency was ignored and he was beaten to a pulp as the others bolted.",
+      "rewards": {
+        "hospital": [
+          "Picklock1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Unsure of how many guards are coming, the team decides to cut its losses and flee.",
+      "notes": "No materials are lost when getting this ending.",
+      "outcome": "Panic overcame the crew members as they abandoned the mission due to fear of mob reprisals. Arriving at the property, the team staged an argument to lure the guard over. Muscle then produced a gun, but the guard slapped it away. A brawl broke out, but despite outnumbering her, Picklock 1 and Picklock 2 couldn't stop the guard from reaching her security post and sounding an alarm. Hacker also failed to flag the alarm as a routine drill, forcing the team to flee.",
+      "rewards": {}
+    }
+  }
+]

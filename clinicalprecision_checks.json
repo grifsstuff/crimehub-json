@@ -1,0 +1,667 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar",
+      "story": "With the floor likely crawling with cops, Cat Burglar attempts to scale a drainpipe.",
+      "roles": [
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Alone with the nurse, Assassin tries to dispatch him quietly with chloroform.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cleaner",
+      "story": "Before leaving, Cleaner tries to hide the nurse's body to clear the crime scene.",
+      "roles": [
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cleaner",
+      "story": "Cleaner approaches the nurse's station with a made-up complaint.",
+      "roles": [
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar",
+      "story": "Cat Burglar tries to obtain the anesthetic supplies without being detected.",
+      "roles": [
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator tries to talk the cops into letting him and Assassin through.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "C5-C1",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cleaner",
+      "story": "Cleaner sneaks into the office to find the circuit breaker.",
+      "roles": [
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "C5-C2",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar\nCleaner",
+      "story": "Cat Burglar joins Cleaner to hunt for the elusive breaker box.",
+      "roles": [
+        "CatBurglar",
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "C6-C1",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator can't find the senator's IV in the dark, so he decides to improvise.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "C7S",
+    "point": {
+      "x": 1972,
+      "y": 597
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "When power is restored, the senator’s death is revealed, his eyes fixed and unblinking.",
+      "outcome": "",
+      "rewards": {
+        "money": 86187142,
+        "respect": 209,
+        "moneyRange": {
+          "min": 81441000,
+          "max": 90023000
+        },
+        "respectRange": {
+          "min": 193,
+          "max": 230
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nCat Burglar",
+      "story": "Assassin gives Cat Burglar a boost to help him make a second attempt.",
+      "roles": [
+        "Assassin",
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin goes to inject the senator with a slow-acting, lethal dose of sedative.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 2300,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Realizing he misjudged the dose, Assassin loads a second shot into the syringe.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2600,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nCleaner",
+      "story": "Assassin and Cleaner exchange a glance, knowing something must be done.",
+      "roles": [
+        "Assassin",
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2872,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Sirens wail as the crew leaves the scene, the senator having just taken his final breath.",
+      "outcome": "",
+      "rewards": {
+        "money": 117161350,
+        "respect": 294,
+        "moneyRange": {
+          "min": 110695000,
+          "max": 121893000
+        },
+        "respectRange": {
+          "min": 274,
+          "max": 322
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cleaner",
+      "story": "Cleaner looks desperately for another way to hide the nurse's body.",
+      "roles": [
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar\nCleaner",
+      "story": "Cat Burglar dusts off her clothes and asks Cleaner to help.",
+      "roles": [
+        "CatBurglar",
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "With two teammates badly hurt, the crew ends up in the hospital for all the wrong reasons.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "CatBurglar",
+          "Cleaner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator calmly informs him that his appointment is canceled.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Sensing an opportunity, Imitator urges the radiographer to begin the scan immediately.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Imitator blows his cover and is arrested as the others flee, the senator left unharmed.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "A struggle ensues, and Assassin tries desperately to choke the nurse out.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "C5F",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Imitator is wrestled away and arrested, the assassination attempt ending in chaos.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "CatBurglar",
+          "Cleaner",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1400,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nCleaner",
+      "story": "Cleaner and Assassin try to get the senator through with his tags hidden.",
+      "roles": [
+        "Assassin",
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "B6S",
+    "point": {
+      "x": 1672,
+      "y": 997
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "With the senator slain in brutal fashion, the crew vanishes before the cops move in.",
+      "outcome": "",
+      "rewards": {
+        "money": 74929714,
+        "respect": 179,
+        "moneyRange": {
+          "min": 71868000,
+          "max": 80858000
+        },
+        "respectRange": {
+          "min": 166,
+          "max": 195
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 2300,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator grabs the defibrillator, dials the charge down, and shocks the senator’s chest.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 2272,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "The senator's heartbeat is restored, the nurse hailed a hero, and Assassin is detained.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 2572,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "They flee without Cleaner, with the mission complete and the senator bound for a body bag.",
+      "outcome": "",
+      "rewards": {
+        "money": 104995714,
+        "respect": 272,
+        "moneyRange": {
+          "min": 100825000,
+          "max": 109085000
+        },
+        "respectRange": {
+          "min": 252,
+          "max": 294
+        },
+        "items": {},
+        "hospital": [
+          "Cleaner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Cops flood the ward as the crew flees, the hit job a failure and Imitator facing jail.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 2572,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The crew escapes, Assassin kept for questioning as the senator lies dead beside him.",
+      "outcome": "",
+      "rewards": {
+        "money": 93833666,
+        "respect": 241,
+        "moneyRange": {
+          "min": 91091000,
+          "max": 96698000
+        },
+        "respectRange": {
+          "min": 218,
+          "max": 265
+        },
+        "items": {},
+        "jail": [
+          "Assassin"
+        ],
+        "hospital": [
+          "Cleaner"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With the police now on high alert, the team pulls out and calls off the assassination.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "CatBurglar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B3-C2",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nCleaner",
+      "story": "Assassin and Cleaner conspire to eliminate the stubborn young man.",
+      "roles": [
+        "Assassin",
+        "Cleaner"
+      ]
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The noise draws cops from the hallway, who take no chances and arrest everyone in the room.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "Cleaner",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5S",
+    "point": {
+      "x": 1372,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "With the senator killed in excruciating fashion, the three crewmates are arrested for murder.",
+      "outcome": "",
+      "rewards": {
+        "money": 66239666,
+        "respect": 154,
+        "moneyRange": {
+          "min": 63096000,
+          "max": 69992000
+        },
+        "respectRange": {
+          "min": 145,
+          "max": 164
+        },
+        "items": {},
+        "jail": [
+          "Assassin",
+          "Cleaner",
+          "Imitator"
+        ]
+      }
+    }
+  }
+]

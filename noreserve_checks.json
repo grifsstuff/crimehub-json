@@ -1,0 +1,527 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Held aloft, Techie takes out the spray can and tries to obscure the camera's view.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie scolds Engineer and tells him to hold steady.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Observing the guard, Techie signals the team to move on her command.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "As the guard bears down, Techie notices Car Thief's leg is sticking out.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "With a battery secured, Techie returns to the Humvee to install it.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer examines the battery housing, double-checking each connection.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief goes to fetch a second battery, presuming the first to be a dud.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer grabs the bolt cutters and tries to cut through the shank of the lock.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Silently, Car Thief picks up the bolt cutters and circles behind to ambush the guard.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "B8-C1",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie tackles the guard into the cabin and tries to restrain her.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "B8-C2",
+    "point": {
+      "x": 2000,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief\nEngineer",
+      "story": "Car Thief and Engineer close in from both sides, approaching in a pincer movement.",
+      "roles": [
+        "CarThief",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B8F",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "With the whole team bleeding in the dirt, the mission ends in defeat.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Techie",
+          "Engineer",
+          "CarThief"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Car Thief becomes angry and takes Techie's place.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief",
+      "story": "Bolt cutters in hand, Car Thief tries to remove the padlock.",
+      "roles": [
+        "CarThief"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer tries to creep up behind the guard without him noticing.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Moving stealthily, Techie bangs on the glass to draw out the guard.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "B9S",
+    "point": {
+      "x": 2272,
+      "y": 422
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The team exits the facility in a military-grade assault vehicle, ready to wreak havoc.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Bidding War"
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Caught off balance on the oil-slicked ground, the crew is taken down at gunpoint.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Techie",
+          "Engineer",
+          "CarThief"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie charges at the guard and tries to snatch his firearm.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1700,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Car Thief\nEngineer",
+      "story": "Engineer emerges to distract her as Car Thief approaches from behind.",
+      "roles": [
+        "CarThief",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 1972,
+      "y": 997
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "A third guard shows up, forcing the crew to abandon Techie to ensure their escape.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Bidding War",
+        "jail": [
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B8S",
+    "point": {
+      "x": 2272,
+      "y": 597
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Engine roaring, Car Thief guns the Humvee through the gate before backup arrives.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Bidding War",
+        "hospital": [
+          "Techie",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer tosses a rock to distract the guard.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1700,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Her attention drawn elsewhere, Techie tries to get the jump on the guard.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Car Thief and Engineer surrender as the guard calls for backup.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Techie"
+        ],
+        "jail": [
+          "Engineer",
+          "CarThief"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2272,
+      "y": 222
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Climbing aboard the Humvee, the crew escape the repair base with their shiny new toy.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Bidding War"
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With his weapon drawn, the guard detains the team and calls for backup.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Techie",
+          "Engineer",
+          "CarThief"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1672,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Car Thief is the only survivor as the team's Humvee heist ends in defeat.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Techie",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The guard raises the alarm, forcing the team to abandon the mission.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "With the guard on their tail, the team makes a narrow escape through the fencing.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

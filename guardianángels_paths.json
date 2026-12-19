@@ -1,0 +1,1041 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Escort the cartel's team and help them retrieve their cash from the seized plane.",
+        "instances": 111
+      },
+      {
+        "id": "A1",
+        "text": "The team pulls up outside the hangar and exits the vehicle casually.",
+        "instances": 111
+      },
+      {
+        "id": "A1.1",
+        "text": "The guard comes out to greet them with a surly demeanor, insisting this hangar is restricted.",
+        "instances": 111
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Hustler confidently tells the guard to call his boss to verify, and he steps aside.",
+        "instances": 59
+      },
+      {
+        "id": "A2",
+        "text": "Disguised as cleaners, the cartel couriers step out and follow the team inside.",
+        "instances": 110
+      },
+      {
+        "id": "A2.1",
+        "text": "Hustler watches the guard while the others move the maintenance stairs into position.",
+        "instances": 110
+      },
+      {
+        "id": "A2.2",
+        "text": "Engineer unlocks the cabin door, allowing the couriers to enter.",
+        "instances": 110
+      },
+      {
+        "id": "A2.3",
+        "text": "Hustler notices the guard is starting to sweat—he's hiding something.",
+        "instances": 110
+      },
+      {
+        "id": "A2.4",
+        "text": "The couriers struggle to find the cash and ask Engineer for help.",
+        "instances": 110
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Engineer finds most of the cash stored under the floor panels of the avionics bay.",
+        "instances": 60
+      },
+      {
+        "id": "A3",
+        "text": "Engineer removes the panels using the drill and passes the money to the couriers.",
+        "instances": 73
+      },
+      {
+        "id": "A3.1",
+        "text": "Another large deposit is found stored in a bulkhead insulation cavity.",
+        "instances": 73
+      },
+      {
+        "id": "A3.2",
+        "text": "After a thorough search of the aircraft, one stash remains elusive.",
+        "instances": 108
+      },
+      {
+        "id": "A3.3",
+        "text": "The couriers ask Enforcer to interrogate the security guard to see if he knows anything.",
+        "instances": 108
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "After an intense interrogation, the guard admits he took some of the smuggled cash.",
+        "instances": 65
+      },
+      {
+        "id": "A4",
+        "text": "He claims he only found one bag and swears he didn't know it belonged to the cartel.",
+        "instances": 97
+      },
+      {
+        "id": "A4.1",
+        "text": "Enforcer asks the guard if he told anyone else about the money.",
+        "instances": 97
+      },
+      {
+        "id": "A4.2",
+        "text": "Weeping, he admits he told his friends in the T.C.P.D., and they're on their way.",
+        "instances": 97
+      },
+      {
+        "id": "A4.2 Cont",
+        "text": "Enforcer rushes back to warn the others that the cops are coming.",
+        "instances": 97
+      },
+      {
+        "id": "A4.3",
+        "text": "Improvising a plan, Engineer tells the crew to pile up some junk near the right engine.",
+        "instances": 97
+      },
+      {
+        "id": "A4.4",
+        "text": "Meanwhile, Engineer enters the cockpit and tries to figure out the controls.",
+        "instances": 97
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Engineer accidentally starts both engines, draining the last reserves of fuel.",
+        "instances": 33
+      },
+      {
+        "id": "A4.5",
+        "text": "Having failed with Plan A, Engineer exits the plane to look for another solution.",
+        "instances": 33
+      },
+      {
+        "id": "A4.6",
+        "text": "The crew members start arming themselves with whatever tools they can find.",
+        "instances": 33
+      },
+      {
+        "id": "B4.1",
+        "text": "Enforcer sloshes kerosene around the inside of the aircraft, setting a trap.",
+        "instances": 44
+      },
+      {
+        "id": "B4.2",
+        "text": "Enforcer hides with Engineer, instructing him to light the flare on her mark.",
+        "instances": 44
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Engineer tosses the flare into the cabin, setting the cops alight.",
+        "instances": 27
+      },
+      {
+        "id": "B5",
+        "text": "With the interruption dealt with, the team's focus turns to the cash.",
+        "instances": 40
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "Hustler manages to convince the couriers to give them a higher cut.",
+        "instances": 25
+      },
+      {
+        "id": "B6",
+        "text": "The couriers count out their share and hand over the rest to the team.",
+        "instances": 25
+      },
+      {
+        "id": "B6.1",
+        "text": "Engineer asks about the missing money, and the couriers confront the guard.",
+        "instances": 25
+      },
+      {
+        "id": "B6.2",
+        "text": "He screams as they torture him, and Enforcer decides it's time to bail.",
+        "instances": 25
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6S"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Engineer cuts open seats and pries off panels but finds nothing.",
+        "instances": 50
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Enforcer and Engineer discover a cash deposit within the bulkhead insulation.",
+        "instances": 35
+      },
+      {
+        "id": "A3.2",
+        "text": "After a thorough search of the aircraft, one stash remains elusive.",
+        "instances": 108
+      },
+      {
+        "id": "A3.3",
+        "text": "The couriers ask Enforcer to interrogate the security guard to see if he knows anything.",
+        "instances": 108
+      },
+      {
+        "id": "A2.9",
+        "text": "Another stash of cash is discovered beneath the avionics bay and accessed with a drill.",
+        "instances": 35
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Despite Enforcer's threats, the guard claims ignorance.",
+        "instances": 43
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Hustler tells the guard he’s been ratted on, and the truth about the cash spills out.",
+        "instances": 32
+      },
+      {
+        "id": "A4",
+        "text": "He claims he only found one bag and swears he didn't know it belonged to the cartel.",
+        "instances": 97
+      },
+      {
+        "id": "A4.1",
+        "text": "Enforcer asks the guard if he told anyone else about the money.",
+        "instances": 97
+      },
+      {
+        "id": "A4.2",
+        "text": "Weeping, he admits he told his friends in the T.C.P.D., and they're on their way.",
+        "instances": 97
+      },
+      {
+        "id": "A4.2 Cont",
+        "text": "Enforcer rushes back to warn the others that the cops are coming.",
+        "instances": 97
+      },
+      {
+        "id": "A4.3",
+        "text": "Improvising a plan, Engineer tells the crew to pile up some junk near the right engine.",
+        "instances": 97
+      },
+      {
+        "id": "A4.4",
+        "text": "Meanwhile, Engineer enters the cockpit and tries to figure out the controls.",
+        "instances": 97
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The engine whirs to life, flinging dust across the hangar floor.",
+        "instances": 64
+      },
+      {
+        "id": "A5",
+        "text": "As the cops enter, Enforcer and Hustler throw items into the jet stream.",
+        "instances": 64
+      },
+      {
+        "id": "A5.1",
+        "text": "A wrench makes contact with one cop, caving in his face.",
+        "instances": 64
+      },
+      {
+        "id": "A5.2",
+        "text": "Enforcer unleashes a canister of kerosene over the officers.",
+        "instances": 64
+      },
+      {
+        "id": "A5.3",
+        "text": "The cops panic as they are drenched with flammable fuel.",
+        "instances": 64
+      },
+      {
+        "id": "A5.4",
+        "text": "Engineer cuts the engine and the couriers move in on the cops.",
+        "instances": 64
+      },
+      {
+        "id": "A5.5",
+        "text": "Brandishing a lighter, one courier threatens to start a barbecue and light the pigs up.",
+        "instances": 64
+      },
+      {
+        "id": "A5.6",
+        "text": "Undeterred, the cops draw their weapons and refuse to back down.",
+        "instances": 64
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The cops agree to let the crew leave for a 50% share.",
+        "instances": 33
+      },
+      {
+        "id": "A6",
+        "text": "The couriers bring the cash to the office, the situation becoming tense.",
+        "instances": 33
+      },
+      {
+        "id": "A6.1",
+        "text": "As the cash is counted and divided up, the crew exchanges knowing looks.",
+        "instances": 33
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Enforcer fires a nail into the cop's leg, and the pigs finally give up their claim.",
+        "instances": 14
+      },
+      {
+        "id": "A7",
+        "text": "The couriers and crew pack the cash into the car.",
+        "instances": 14
+      },
+      {
+        "id": "A7.1",
+        "text": "Enforcer demands the last stash of cash from the guard.",
+        "instances": 14
+      },
+      {
+        "id": "A7.2",
+        "text": "The guard fetches the cash from his locker and hands it to Engineer.",
+        "instances": 14
+      },
+      {
+        "id": "A7.3",
+        "text": "Outside, Enforcer blasts another nail into the cop, dumps him, and jumps in the car.",
+        "instances": 14
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "The couriers accuse Hustler of being greedy, and an argument erupts.",
+        "instances": 15
+      },
+      {
+        "id": "B5.1",
+        "text": "When Hustler uses a slur, he's kneecapped by one of the cartel members.",
+        "instances": 15
+      },
+      {
+        "id": "B5.2",
+        "text": "Enforcer calms things down and apologizes for Hustler's offensive behavior.",
+        "instances": 15
+      },
+      {
+        "id": "B5.3",
+        "text": "Having insulted the cartel, the couriers insist the crew's share has been forfeited.",
+        "instances": 15
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5F"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The cops turn down Hustler's offer, believing it to be a trick.",
+        "instances": 31
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "At the last minute, the cops agree to negotiate, accepting a 50% share to back down.",
+        "instances": 22
+      },
+      {
+        "id": "A5.9",
+        "text": "The cash is counted and divided in the hangar as the crew watches on.",
+        "instances": 28
+      },
+      {
+        "id": "A5.10",
+        "text": "One of the couriers discreetly pockets an extra share, angering the cops.",
+        "instances": 28
+      },
+      {
+        "id": "A5.11",
+        "text": "Enforcer steps forward and tries to calm things down.",
+        "instances": 28
+      },
+      {
+        "id": "A5.12",
+        "text": "One cop draws his gun and blasts a hole through Enforcer's leg.",
+        "instances": 28
+      },
+      {
+        "id": "A5.13",
+        "text": "Engineer grabs a nail gun and tries to fend off the angry police officers.",
+        "instances": 28
+      },
+      {
+        "id": "A5.14",
+        "text": "The cops barricade themselves in the office, trapping the crew in the hangar.",
+        "instances": 28
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Engineer's failure to open the gate draws laughter from the cops.",
+        "instances": 20
+      },
+      {
+        "id": "A6.4",
+        "text": "Hustler grabs a canister of kerosene and stands over the cash bags.",
+        "instances": 20
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "Greed wins out, and the cops accept a 50-50 share.",
+        "instances": 14
+      },
+      {
+        "id": "A9",
+        "text": "Hustler's clever sleight of hand sees her screw the cops out of an extra 10%.",
+        "instances": 14
+      },
+      {
+        "id": "A9.1",
+        "text": "The cops open the gate and allow the crew to leave at gunpoint.",
+        "instances": 14
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A9S"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The courier refuses to play along, negotiating with the cops directly.",
+        "instances": 9
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "The couriers relent, and a deal is struck between all three parties.",
+        "instances": 6
+      },
+      {
+        "id": "A5.9",
+        "text": "The cash is counted and divided in the hangar as the crew watches on.",
+        "instances": 28
+      },
+      {
+        "id": "A5.10",
+        "text": "One of the couriers discreetly pockets an extra share, angering the cops.",
+        "instances": 28
+      },
+      {
+        "id": "A5.11",
+        "text": "Enforcer steps forward and tries to calm things down.",
+        "instances": 28
+      },
+      {
+        "id": "A5.12",
+        "text": "One cop draws his gun and blasts a hole through Enforcer's leg.",
+        "instances": 28
+      },
+      {
+        "id": "A5.13",
+        "text": "Engineer grabs a nail gun and tries to fend off the angry police officers.",
+        "instances": 28
+      },
+      {
+        "id": "A5.14",
+        "text": "The cops barricade themselves in the office, trapping the crew in the hangar.",
+        "instances": 28
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The gate slides open, allowing Hustler to rush to the vehicle.",
+        "instances": 27
+      },
+      {
+        "id": "A8",
+        "text": "The cops fire on the car as Hustler reverses to fetch the others.",
+        "instances": 27
+      },
+      {
+        "id": "A8.1",
+        "text": "Enforcer and the loot are loaded into the vehicle by the couriers.",
+        "instances": 27
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The guard stops the crew and insists he's heard nothing about this.",
+        "instances": 52
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The threat of \"unpleasant complications\" pressures the guard into stepping aside.",
+        "instances": 34
+      },
+      {
+        "id": "A2",
+        "text": "Disguised as cleaners, the cartel couriers step out and follow the team inside.",
+        "instances": 110
+      },
+      {
+        "id": "A2.1",
+        "text": "Hustler watches the guard while the others move the maintenance stairs into position.",
+        "instances": 110
+      },
+      {
+        "id": "A2.2",
+        "text": "Engineer unlocks the cabin door, allowing the couriers to enter.",
+        "instances": 110
+      },
+      {
+        "id": "A2.3",
+        "text": "Hustler notices the guard is starting to sweat—he's hiding something.",
+        "instances": 110
+      },
+      {
+        "id": "A2.4",
+        "text": "The couriers struggle to find the cash and ask Engineer for help.",
+        "instances": 110
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "After searching high and low, the crew comes up short yet again.",
+        "instances": 15
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "Finally, Engineer discovers some cash stored beneath the avionics bay.",
+        "instances": 13
+      },
+      {
+        "id": "A3",
+        "text": "Engineer removes the panels using the drill and passes the money to the couriers.",
+        "instances": 73
+      },
+      {
+        "id": "A3.1",
+        "text": "Another large deposit is found stored in a bulkhead insulation cavity.",
+        "instances": 73
+      },
+      {
+        "id": "A3.2",
+        "text": "After a thorough search of the aircraft, one stash remains elusive.",
+        "instances": 108
+      },
+      {
+        "id": "A3.3",
+        "text": "The couriers ask Enforcer to interrogate the security guard to see if he knows anything.",
+        "instances": 108
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "Engineer reacts too late, giving the cops time to exit the plane.",
+        "instances": 17
+      }
+    ],
+    "output": "left",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "Through a combo of knockouts and nail guns, the crew manages to take the corrupt cops down.",
+        "instances": 13
+      },
+      {
+        "id": "B5",
+        "text": "With the interruption dealt with, the team's focus turns to the cash.",
+        "instances": 40
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The guard sees Enforcer coming and kneecaps him.",
+        "instances": 19
+      },
+      {
+        "id": "A6.2",
+        "text": "Engineer grabs the nail gun and peppers the cops with projectiles.",
+        "instances": 19
+      },
+      {
+        "id": "A6.3",
+        "text": "The officers back into the office and barricade the door, trapping the team in the hangar.",
+        "instances": 19
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Enforcer's attempt to intimidate the guard makes him tetchy.",
+        "instances": 18
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Feeling threatened, the guard slams the door, locks it tight, and calls for backup.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The guard is wise to Hustler's tricks and refuses to change his story.",
+        "instances": 11
+      },
+      {
+        "id": "B4.1",
+        "text": "Enforcer sloshes kerosene around the inside of the aircraft, setting a trap.",
+        "instances": 44
+      },
+      {
+        "id": "B4.2",
+        "text": "Enforcer hides with Engineer, instructing him to light the flare on her mark.",
+        "instances": 44
+      },
+      {
+        "id": "A3.4",
+        "text": "The crew hears a car pull up outside, and a wry smile flashes across the guard's face.",
+        "instances": 11
+      },
+      {
+        "id": "A3.5",
+        "text": "Realizing someone else is here for the cash, the crew members start arming themselves.",
+        "instances": 11
+      },
+      {
+        "id": "B4",
+        "text": "Hustler picks up a nail gun and Engineer grabs a flare.",
+        "instances": 11
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "Hustler and Engineer are gunned down before they can land a single blow.",
+        "instances": 4
+      },
+      {
+        "id": "B4.3",
+        "text": "The cartel operatives return fire while Enforcer tries to run.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4F"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The guard believes the team's story and lets them through.",
+        "instances": 17
+      },
+      {
+        "id": "A2",
+        "text": "Disguised as cleaners, the cartel couriers step out and follow the team inside.",
+        "instances": 110
+      },
+      {
+        "id": "A2.1",
+        "text": "Hustler watches the guard while the others move the maintenance stairs into position.",
+        "instances": 110
+      },
+      {
+        "id": "A2.2",
+        "text": "Engineer unlocks the cabin door, allowing the couriers to enter.",
+        "instances": 110
+      },
+      {
+        "id": "A2.3",
+        "text": "Hustler notices the guard is starting to sweat—he's hiding something.",
+        "instances": 110
+      },
+      {
+        "id": "A2.4",
+        "text": "The couriers struggle to find the cash and ask Engineer for help.",
+        "instances": 110
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "When Hustler starts burning the cash, the couriers lose their cool.",
+        "instances": 6
+      },
+      {
+        "id": "A6.5",
+        "text": "They beat Hustler and Engineer half to death and negotiate with the cops directly.",
+        "instances": 6
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6F"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "The couriers and cops laugh, claiming [Faction Name] ain't what it used to be.",
+        "instances": 3
+      },
+      {
+        "id": "A5.7",
+        "text": "Furious at being cut out of the deal, Enforcer punches one of the couriers.",
+        "instances": 3
+      },
+      {
+        "id": "A5.8",
+        "text": "The cops help the cartel operatives batter the crew into submission.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Despite their best efforts, the crew fails to find any cash on the airplane.",
+        "instances": 2
+      },
+      {
+        "id": "A2.5",
+        "text": "The couriers become irate and confront the guard, accusing him of stealing the money.",
+        "instances": 2
+      },
+      {
+        "id": "A2.6",
+        "text": "He draws a weapon and barricades himself in the office, taking Hustler hostage.",
+        "instances": 2
+      },
+      {
+        "id": "A2.7",
+        "text": "Enforcer breaks down the door and charges at the guard, taking a shot to the gut.",
+        "instances": 2
+      },
+      {
+        "id": "A2.8",
+        "text": "The couriers help Engineer overpower the guard and knock him out.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  }
+]

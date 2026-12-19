@@ -1,0 +1,927 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Deceive the rapper and sell him a large quantity of PCP disguised as cocaine."
+      },
+      {
+        "id": "A0",
+        "text": "The crew arrives at Lil Drizzle's lavish mansion in the hills."
+      },
+      {
+        "id": "A0 Cont",
+        "text": "Entering the property, they are welcomed by two armed guards and Juliet, Driz's manager."
+      },
+      {
+        "id": "A1",
+        "text": "Juliet thanks the team for coming, but questions why they brought extra muscle."
+      },
+      {
+        "id": "A1 Cont",
+        "text": "A guard asks Muscle #1 and Muscle #2 to relinquish their weapons."
+      },
+      {
+        "id": "A1 Cont2",
+        "text": "Muscle #1 insists they're unarmed, inviting the guards to frisk them both."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The guard fails to find the hidden weapons on Muscle #1 and Muscle #2."
+      },
+      {
+        "id": "A2",
+        "text": "Juliet demands Muscle #1 and Muscle #2 wait in the foyer."
+      },
+      {
+        "id": "A2.1",
+        "text": "Hustler and Imitator are led through to meet Lil Drizzle in his office."
+      },
+      {
+        "id": "A2.1 Cont",
+        "text": "Getting straight down to business, Drizzle asks to see the merchandise."
+      },
+      {
+        "id": "A2.2",
+        "text": "Imitator opens his case, revealing a collection of vials filled with white powder."
+      },
+      {
+        "id": "A2.3",
+        "text": "Drizzle is impressed with the display but he wants to sample the product immediately."
+      },
+      {
+        "id": "A2.4",
+        "text": "Juliet reminds Drizzle that he has a video to shoot later that day."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Drizzle doesn't like being told what to do by Hustler and grabs a drug sample."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Drizzle appreciates Imitator's candor and asks Juliet to fetch a test."
+      },
+      {
+        "id": "A3",
+        "text": "The lidocaine in the powder returns a false positive, faking the presence of cocaine."
+      },
+      {
+        "id": "A3.1",
+        "text": "Almost convinced, Driz asks his manager to snort a line as confirmation of its quality."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Drizzle dismisses this suggestion and demands that Juliet snort a whole line."
+      },
+      {
+        "id": "A3.2",
+        "text": "Hustler glances at Imitator, desperately looking for a solution."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Drizzle relents and tells Imitator to hurry up before he gets pissed off."
+      },
+      {
+        "id": "A3.4",
+        "text": "Imitator prepares a dose of the fake cocaine for Juliet."
+      },
+      {
+        "id": "A4",
+        "text": "Juliet applies the fake cocaine to her gums, signaling that the product is good."
+      },
+      {
+        "id": "A4.1",
+        "text": "Drizzle orders one of his guards to fetch the money from the office safe."
+      },
+      {
+        "id": "A4.1 Cont",
+        "text": "The rapper tries to bargain for a lower price, offering more business in the future."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Hustler's sales tactics falter and Drizzle says he'll find another dealer."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hustler closes the case and says they'll sell the drugs to Yung Tendies instead."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Drizzle falls for the manipulation and agrees to buy the merchandise."
+      },
+      {
+        "id": "A5",
+        "text": "Hustler takes the cash and thanks Lil Drizzle for his business."
+      },
+      {
+        "id": "A5.1",
+        "text": "The rapper asks the team for help with another issue, offering them an extra payment."
+      },
+      {
+        "id": "A5.2",
+        "text": "Hustler insists they first hand over the cash to avoid trouble with the boss."
+      },
+      {
+        "id": "A5.3",
+        "text": "Drizzle allows Hustler to give the money to Muscle #1."
+      },
+      {
+        "id": "A5.4",
+        "text": "Muscle #1 and Muscle #2 move the cash to the car and return to the lobby."
+      },
+      {
+        "id": "A5.5",
+        "text": "Juliet excuses herself to take five–the PCP is starting to affect her."
+      },
+      {
+        "id": "A5.6",
+        "text": "Lil Drizzle leads Hustler and Imitator to his in-house laboratory."
+      },
+      {
+        "id": "A5.7",
+        "text": "He asks them to cook up a custom blend of lean that will make his guests more promiscuous."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The rapper backs down, explaining that he doesn't need to get into any more beefs."
+      },
+      {
+        "id": "A6",
+        "text": "Drizzle asks Imitator if he can recommend an existing product instead."
+      },
+      {
+        "id": "A6.1",
+        "text": "Imitator suggests he should mix cough syrup with Love Juice."
+      },
+      {
+        "id": "A6.1 Cont",
+        "text": "Drizzle seems unconvinced by this simplistic approach and dismisses the idea."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Imitator's pitch on the mixture's aphrodisiac effect is surprisingly persuasive."
+      },
+      {
+        "id": "A7",
+        "text": "Delighted, Driz tells one of his guards to go and buy a case of Love Juice, pronto."
+      },
+      {
+        "id": "A7.1",
+        "text": "As the team leaves, the rapper notices Juliet convulsing in a puddle of her own urine."
+      },
+      {
+        "id": "A7.2",
+        "text": "Drizzle is furious and demands to know what the drugs have been cut with."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "To strengthen the ruse, Imitator pretends to find some pills in Juliet's pocket."
+      },
+      {
+        "id": "A8",
+        "text": "Drizzle fires his manager and asks the guards to escort the team outside."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Hustler's sales tactics work and Drizzle agrees to pay full price for the drugs."
+      },
+      {
+        "id": "A5",
+        "text": "Hustler takes the cash and thanks Lil Drizzle for his business."
+      },
+      {
+        "id": "A5.1",
+        "text": "The rapper asks the team for help with another issue, offering them an extra payment."
+      },
+      {
+        "id": "A5.2",
+        "text": "Hustler insists they first hand over the cash to avoid trouble with the boss."
+      },
+      {
+        "id": "A5.3",
+        "text": "Drizzle allows Hustler to give the money to Muscle #1."
+      },
+      {
+        "id": "A5.4",
+        "text": "Muscle #1 and Muscle #2 move the cash to the car and return to the lobby."
+      },
+      {
+        "id": "A5.5",
+        "text": "Juliet excuses herself to take five–the PCP is starting to affect her."
+      },
+      {
+        "id": "A5.6",
+        "text": "Lil Drizzle leads Hustler and Imitator to his in-house laboratory."
+      },
+      {
+        "id": "A5.7",
+        "text": "He asks them to cook up a custom blend of lean that will make his guests more promiscuous."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Drizzle insists that what their boss doesn't know won't hurt them, but he will."
+      },
+      {
+        "id": "A5.8",
+        "text": "Lil Drizzle lifts his shirt to flash a pistol secreted in his waistband."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Drizzle buys Imitator's explanation, realizing it was a long shot."
+      },
+      {
+        "id": "A6",
+        "text": "Drizzle asks Imitator if he can recommend an existing product instead."
+      },
+      {
+        "id": "A6.1",
+        "text": "Imitator suggests he should mix cough syrup with Love Juice."
+      },
+      {
+        "id": "A6.1 Cont",
+        "text": "Drizzle seems unconvinced by this simplistic approach and dismisses the idea."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Imitator stumbles over his words and fails to sell the idea to the rapper."
+      },
+      {
+        "id": "A6.2",
+        "text": "Sensing nerves, Drizzle asks Hustler if Imitator is a real chemist."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The rapper calms down and orders them to fetch the product."
+      },
+      {
+        "id": "A6.3",
+        "text": "Hustler and Imitator head to the car, followed by Driz and a guard."
+      },
+      {
+        "id": "B7",
+        "text": "The rapper notices Juliet mumbling to herself and walking in circles—she looks insane."
+      },
+      {
+        "id": "B7.1",
+        "text": "Drizzle realizes he's been sold some cut gear and orders his guards to open fire."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "While shielding the team from gunfire, Muscle #1 takes a bullet to the shoulder."
+      },
+      {
+        "id": "B7.2",
+        "text": "Muscle #2 helps Muscle #1 escape as the rest of the crew sprints past."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The guard feels something hidden in Muscle #1's pants and tries to reach inside."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Muscle #1’s menacing stance compels Juliet to step in and make the guard back down."
+      },
+      {
+        "id": "A2",
+        "text": "Juliet demands Muscle #1 and Muscle #2 wait in the foyer."
+      },
+      {
+        "id": "A2.1",
+        "text": "Hustler and Imitator are led through to meet Lil Drizzle in his office."
+      },
+      {
+        "id": "A2.1 Cont",
+        "text": "Getting straight down to business, Drizzle asks to see the merchandise."
+      },
+      {
+        "id": "A2.2",
+        "text": "Imitator opens his case, revealing a collection of vials filled with white powder."
+      },
+      {
+        "id": "A2.3",
+        "text": "Drizzle is impressed with the display but he wants to sample the product immediately."
+      },
+      {
+        "id": "A2.4",
+        "text": "Juliet reminds Drizzle that he has a video to shoot later that day."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Lil Drizzle backs down and asks Juliet to analyze the sample with a reagent test."
+      },
+      {
+        "id": "A3",
+        "text": "The lidocaine in the powder returns a false positive, faking the presence of cocaine."
+      },
+      {
+        "id": "A3.1",
+        "text": "Almost convinced, Driz asks his manager to snort a line as confirmation of its quality."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Imitator's tone is uncertain and Drizzle accuses him of being a fraud."
+      },
+      {
+        "id": "A8.1",
+        "text": "Drizzle draws a gun and aims it at Imitator, demanding his money back."
+      },
+      {
+        "id": "A8.2",
+        "text": "Hustler tells Drizzle to calm down. The rapper's guards draw their weapons."
+      },
+      {
+        "id": "A8.3",
+        "text": "Muscle #1 and Muscle #2 take defensive positions at the top of the stairs."
+      },
+      {
+        "id": "A8.4",
+        "text": "Seeing the bodyguards rush in, Drizzle gets a shot off, wounding Muscle #1."
+      },
+      {
+        "id": "A8.5",
+        "text": "Muscle #1 fires back, downing the rapper, before staggering down the stairs."
+      },
+      {
+        "id": "A8.6",
+        "text": "As the team takes cover behind the piano, Muscle #2 eliminates the two guards."
+      },
+      {
+        "id": "A8.7",
+        "text": "Muscle #2 helps Muscle #1 outside with the others following behind."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The guard shoves Muscle #1 away and licks his lips before blowing him a kiss."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Muscle #2's threat earns an apology from Juliet, who tells the guard to back off."
+      },
+      {
+        "id": "A2",
+        "text": "Juliet demands Muscle #1 and Muscle #2 wait in the foyer."
+      },
+      {
+        "id": "A2.1",
+        "text": "Hustler and Imitator are led through to meet Lil Drizzle in his office."
+      },
+      {
+        "id": "A2.1 Cont",
+        "text": "Getting straight down to business, Drizzle asks to see the merchandise."
+      },
+      {
+        "id": "A2.2",
+        "text": "Imitator opens his case, revealing a collection of vials filled with white powder."
+      },
+      {
+        "id": "A2.3",
+        "text": "Drizzle is impressed with the display but he wants to sample the product immediately."
+      },
+      {
+        "id": "A2.4",
+        "text": "Juliet reminds Drizzle that he has a video to shoot later that day."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Drizzle agrees, gesturing for Imitator to prepare a dose."
+      },
+      {
+        "id": "A4",
+        "text": "Juliet applies the fake cocaine to her gums, signaling that the product is good."
+      },
+      {
+        "id": "A4.1",
+        "text": "Drizzle orders one of his guards to fetch the money from the office safe."
+      },
+      {
+        "id": "A4.1 Cont",
+        "text": "The rapper tries to bargain for a lower price, offering more business in the future."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "Muscle #1 fails to protect Hustler, the pair riddled with bullets."
+      },
+      {
+        "id": "B7.3",
+        "text": "Muscle #2 holds the guards off as the team retreats to its vehicle."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B7S2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Growing impatient, Drizzle tells one of his guards to teach these fools a lesson."
+      },
+      {
+        "id": "A6.4",
+        "text": "Hustler hurls a glass beaker at the guard's face, allowing them to escape."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "Muscle #1 and Muscle #2 keep the guards at bay, helping the others escape."
+      },
+      {
+        "id": "B8",
+        "text": "As the team retreats, a lucky shot clips Muscle #2's neck, wounding them badly."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B8S"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The rapper is overcome with fury and feels disrespected at the mere mention of his rival."
+      },
+      {
+        "id": "A4.4",
+        "text": "Realizing they's gone too far, Hustler apologizes, offering Lil Driz a deal."
+      },
+      {
+        "id": "A4.5",
+        "text": "Drizzle says he wants a five-finger discount and pulls out a gun, as does his guard."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "Unfazed, Drizzle tells his guard to shoot Imitator, wounding her right buttock."
+      },
+      {
+        "id": "A4.7",
+        "text": "Hustler punches Drizzle and checks on Imitator, their gun still raised."
+      },
+      {
+        "id": "A4.8",
+        "text": "Defeated, Driz signals his guard to let them go, his pride shattered."
+      }
+    ],
+    "output": "left",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "As more guards arrive, Muscle 1 and Muscle 2 are hit in quick succession."
+      }
+    ],
+    "output": "left",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6F"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "Feeling the squeeze, Driz tells his guard to lower his gun and let the team leave."
+      },
+      {
+        "id": "A4.6",
+        "text": "With the rapper held hostage, Hustler exits as Imitator grabs the cash."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "A4S"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Drizzle is insulted and starts pistol-whipping Imitator with the help of a guard."
+      },
+      {
+        "id": "A5.9",
+        "text": "Fearful of reprisals, Drizzle orders his guards to brutalize the rest of the team."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Drizzle ignores Imitator's warning and shoves a mound of fake coke up his nose."
+      },
+      {
+        "id": "A2.5",
+        "text": "Drizzle's face screws up—he knows something is very, very wrong."
+      },
+      {
+        "id": "B1",
+        "text": "Hustler realizes Driz is about to go nuts, having just taken an overdose of PCP."
+      },
+      {
+        "id": "B1.1",
+        "text": "Hustler buzzes the guard team's cell phones to alert them to the situation."
+      },
+      {
+        "id": "B1.2",
+        "text": "Pushing past Driz's guards, Muscle 1 and Muscle 2 burst in, guns drawn."
+      },
+      {
+        "id": "B1.3",
+        "text": "Muscle 1 takes aim at Drizzle as he stands there in a drug-induced stupor."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "Muscle 1 takes a shot to the shin, their tibia shattering as they collapses."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C2"
+  },
+  {
+    "id": "B1-C2F",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2F",
+        "text": "Hustler lingers in the open and Muscle 2 can't stop him being hit."
+      },
+      {
+        "id": "B1.5",
+        "text": "When Imitator is also gunned down, Muscle 2 retreats to the vehicle."
+      }
+    ],
+    "output": "left",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F1"
+  },
+  {
+    "id": "B1-C2P",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2P",
+        "text": "The guards descend the stairs, but Muscle 2 picks them off from behind the car."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B1F2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Drizzle gets angry at Hustler trying to order him around."
+      },
+      {
+        "id": "A4.5",
+        "text": "Drizzle says he wants a five-finger discount and pulls out a gun, as does his guard."
+      },
+      {
+        "id": "A3.3",
+        "text": "Hustler suggests that he should calm down—a big mistake."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "Dodging gunfire, Muscle 1 downs one guard and manages to escape the mansion."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B1F3"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "In a display of bravado, the guard dares Muscle 2 to pull the trigger."
+      },
+      {
+        "id": "A1.1",
+        "text": "Lil Drizzle strides in to take charge of the situation."
+      },
+      {
+        "id": "A1.2",
+        "text": "After Juliet reveals what's transpired, the rapper cancels the deal."
+      },
+      {
+        "id": "A1.3",
+        "text": "Hustler and Imitator express regret, blaming a misunderstanding."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

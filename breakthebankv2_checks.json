@@ -1,0 +1,550 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber\nMuscle 1",
+      "story": "Robber and Muscle 1 aim at the guards when they refuse to comply.",
+      "roles": [
+        "Robber",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 fires a warning shot toward one of the guards.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 3",
+      "story": "Muscle 3 holds a hostage at gunpoint, threatening her life to stop the shootout.",
+      "roles": [
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 and Thief 1 focus on the restrooms, looking for more employees.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2\nThief 1",
+      "story": "Muscle #2 and Thief #1 close the door from the inside, pretending to leave.",
+      "roles": [
+        "Muscle2",
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 3",
+      "story": "Muscle 3 reacts fast to try and disarm the banker.",
+      "roles": [
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 tries to reclaim Muscle 3's weapon.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber\nThief 2",
+      "story": "Robber and Thief #2 try to drill the vault door open.",
+      "roles": [
+        "Robber",
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 3",
+      "story": "The banker insists this area is off-limits, so Muscle 3 fetches a hostage.",
+      "roles": [
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber\nMuscle 1",
+      "story": "Facing a dilemma, Robber and Muscle 1 ponder if the banker is lying.",
+      "roles": [
+        "Robber",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle 1 dashes to the console as Robber demands the banker’s passcode.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A8-C1",
+    "point": {
+      "x": 2400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber\nThief 1",
+      "story": "Robber and Thief 1 step outside with hostages to try and secure their departure.",
+      "roles": [
+        "Robber",
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2700,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Leveraging the prospect of further casualties, the team safely negotiates its escape.",
+      "outcome": "The heist succeeded as the crew stopped at nothing to earn its reward. The team forced its way into the vault aided by a compliant banker, looting deposit boxes and a secondary secure area. Dragging the banker inside, he proved useful when a timed alarm triggered, giving Muscle 1 the passcode to deactivate it. After bagging the loot, the crew found cops waiting outside. Thief 1 used a hostage as a human shield, forcing the cops to let them leave.",
+      "rewards": {
+        "money": 376145789,
+        "respect": 454,
+        "moneyRange": {
+          "min": 351523000,
+          "max": 395845000
+        },
+        "respectRange": {
+          "min": 186,
+          "max": 497
+        }
+      }
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 forces his gun into the banker's mouth, demanding he opens the door.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 1900,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber",
+      "story": "Robber tells Muscle 1 to kill the banker if she becomes stuck inside.",
+      "roles": [
+        "Robber"
+      ]
+    }
+  },
+  {
+    "id": "A10S",
+    "point": {
+      "x": 1672,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With the crew informed, they realize they have no choice but to abandon Robber.",
+      "outcome": "Robber was left behind as the bank heist took a turn at the end. With hostages secured, the crew started drilling into the deposit boxes. Muscle 1 then found a secondary vault and threatened a banker into helping unlock it. But when Robber entered, ((they)) became trapped inside with the banker after triggering a timed alarm. With no way to free their comrade, the team withdrew with the loot, leaving Robber to answer to the police",
+      "rewards": {
+        "money": 256606071,
+        "respect": 312,
+        "moneyRange": {
+          "min": 234640000,
+          "max": 277170000
+        },
+        "respectRange": {
+          "min": 125,
+          "max": 347
+        },
+        "jail": [
+          "Robber"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2372,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The crew collects their injured teammate and escapes, taking one hostage as a precaution.",
+      "outcome": "A tricky exit was overcome as the crew fled with a sizable reward. While drilling into the deposit boxes, Muscle 1 found a reinforced door, which a frightened banker helped them to breach. A timed alarm nearly trapped Robber and Muscle 1 but was deactivated with a passcode. As the team went to leave, Thief 1 was shot by a cop despite holding a hostage. When Robber threatened to kill some of the hostages, the police stood down, allowing the crew to depart.",
+      "rewards": {
+        "money": 333014846,
+        "respect": 408,
+        "moneyRange": {
+          "min": 312306000,
+          "max": 355455000
+        },
+        "respectRange": {
+          "min": 366,
+          "max": 446
+        },
+        "hospital": [
+          "Thief1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 3",
+      "story": "Muscle #3 grabs the hostage and Muscle #1 threatens to cut him if he doesn't help.",
+      "roles": [
+        "Muscle1",
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 2072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "With a solid bag of swag in hand, the team bolts before anything else can go awry.",
+      "outcome": "Quick thinking helped avert a disastrous ending to the bank heist. As hostages were corralled, Muscle 3 tussled with a banker, eventually restraining him. He was then forced to help them access a secure area by Robber and Muscle 1, who dragged him inside with them. This was smart as Robber was trapped with the banker when an alarm triggered. Fearful of reprisals, the banker overrode the timer to unlock the door, after which the crew bagged its cash and fled.",
+      "rewards": {
+        "money": 295727415,
+        "respect": 359,
+        "moneyRange": {
+          "min": 276021000,
+          "max": 316255000
+        },
+        "respectRange": {
+          "min": 149,
+          "max": 398
+        }
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "When the cops arrive to investigate, the fractured team is forced to surrender.",
+      "outcome": "Greed caused the mission to fail as the team fell foul of a plucky employee. While taking hostages, Muscle 3 found a hiding banker and nearly lost ((their)) weapon trying to restrain him. As the crew looted deposit boxes, Muscle 1 spotted a secure vault and demanded the banker's help to open it. Threats and beatings couldn't persuade him to comply, with the injured banker retaliating by triggering a lockdown, trapping the crew and forcing its surrender.",
+      "rewards": {
+        "jail": [
+          "Robber",
+          "Muscle1",
+          "Muscle2",
+          "Muscle3",
+          "Thief1",
+          "Thief2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With the odds stacked against them, the rest of the crew is forced to surrender.",
+      "outcome": "The crew members were divided as the cops arrived to force their surrender. When Thief 2 ordered an employee to open the vault, he claimed ignorance of the passcode. Robber tried to shoot through but hit the keypad, triggering a silent alarm. The team entered as the lock gave way, but the banker bolted the door shut behind them. Police responded to the alarm, and with the team split up, they were overpowered and had no choice but to surrender.",
+      "rewards": {
+        "jail": [
+          "Robber",
+          "Muscle1",
+          "Muscle2",
+          "Muscle3",
+          "Thief1",
+          "Thief2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 assures the woman he'll kill anyone who gets in his way.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 3",
+      "story": "Muscle 3 grabs one of the bankers and demands she unlocks the door to the vault.",
+      "roles": [
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "B2-C2",
+    "point": {
+      "x": 800,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle 1 punches the banker and threatens a hostage, hoping to force compliance.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 1000,
+      "y": 997
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "Leaving the hostages behind, the team escapes before the cops arrive.",
+      "outcome": "Attention to detail helped the team ransack the bank and escape. While searching for hostages, Muscle 2 and Thief 1 found an old man in the restrooms. He fought back and tried to run, causing Muscle 2 to shoot him accidentally. When another banker was found, Thief 2 threatened her publicly, securing her cooperation. The banker unlocked the vault and the crew looted it. However, she triggered a silent alarm, forcing the team to flee before the cops arrived.",
+      "rewards": {
+        "money": 216237500,
+        "respect": 270,
+        "moneyRange": {
+          "min": 196901000,
+          "max": 227423000
+        },
+        "respectRange": {
+          "min": 250,
+          "max": 288
+        }
+      }
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The hostages escape, forcing the team to abandon the mission before the alarm is raised.",
+      "outcome": "The mission unraveled as the hostages rose up against their captors to thwart the bank heist. While searching the building, Muscle 2 accidentally killed a banker found hiding in a bathroom. Thief 2 then got into a confrontation with a hysterical executive, who stole his weapon and shot Muscle 2. Her bravery inspired the others to fight back and escape. With the cops surely notified, the crew made its only smart decision of the day and departed.",
+      "rewards": {
+        "hospital": [
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 772,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Robber steps outside, hands up, offering the team's surrender to the police.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Robber",
+          "Muscle1",
+          "Muscle2",
+          "Muscle3",
+          "Thief1",
+          "Thief2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "As Muscle 3 clings to life, the team bolts from the scene, aborting the mission.",
+      "outcome": "Muscle 3 was severely wounded as the crew failed to subdue the bank's security. Entering confidently, Robber and Muscle 1 drew their weapons, but the guards were unfazed and refused to disarm. Muscle 2's warning shot grazed a guard's hip, causing them to return fire. When Muscle 3 grabbed a hostage, a sharpshooting security officer took ((them)) down. Realizing they'd been outplayed, the crew dragged Muscle 3 clear and aborted the mission.",
+      "rewards": {
+        "hospital": [
+          "Muscle3"
+        ]
+      }
+    }
+  }
+]

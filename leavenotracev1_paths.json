@@ -1,0 +1,771 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Acquire the cell phone from the police captain and erase its data."
+      },
+      {
+        "id": "A0",
+        "text": "The team walks into the police station and approaches the front desk."
+      },
+      {
+        "id": "A1",
+        "text": "Eyeing up the crew, the desk officer asks them to state their business."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Meeting Techie's eye, the officer nods and gestures for the crew to follow him."
+      },
+      {
+        "id": "A2",
+        "text": "He escorts the team to the interrogation room."
+      },
+      {
+        "id": "A2.1",
+        "text": "Alerted to their presence, the captain enters the room, locking the door behind him."
+      },
+      {
+        "id": "A2.2",
+        "text": "Sitting across from the captain, Techie places a stack of bills onto the table."
+      },
+      {
+        "id": "A2.3",
+        "text": "The captain demands to know what the team will do with the cell phone."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Accepting his promise, the captain pulls out the cell phone and places it on the table."
+      },
+      {
+        "id": "A3",
+        "text": "Techie goes for the phone, but the captain grabs it back and demands more cash."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The captain is unmoved, confident Imitator could not harm his reputation."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Face reddening with rage, the captain backs down, agreeing to stick to the original deal."
+      },
+      {
+        "id": "A4",
+        "text": "Negotiator urges him to hand over the goods. The captain complies."
+      },
+      {
+        "id": "A4.1",
+        "text": "As the team goes to leave, they spot the victim and his lawyer in the lobby!"
+      },
+      {
+        "id": "A4.1 Cont",
+        "text": "Concerned this could be a setup, the crew dips down a corridor to figure out a plan."
+      },
+      {
+        "id": "A4.2",
+        "text": "Needing a way out, Negotiator tries the exit to the cop car depot, but it's locked."
+      },
+      {
+        "id": "A4.3",
+        "text": "As the team regroups, they spot a junior officer heading to the depot."
+      },
+      {
+        "id": "A4.4",
+        "text": "Imitator leads the way as the team tries to tailgate him out of the building."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The officer furrows his brow and asks why he hasn't seen Imitator around before."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "The junior officer backs down. Imitator berates the poor kid on their way out."
+      },
+      {
+        "id": "A5.2",
+        "text": "Techie and Negotiator sneak around the corner to wipe the cell phone."
+      },
+      {
+        "id": "A5.3",
+        "text": "The device's battery has run out, preventing them from accessing the evidence."
+      },
+      {
+        "id": "A6",
+        "text": "The team has no option but to physically destroy the device."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The device's screen is shattered but it still functions."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The phone is dented and scraped but remains functional–it must be a Nokia 3310."
+      },
+      {
+        "id": "A6.2",
+        "text": "Another officer emerges from the station to investigate the noise."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "Realizing she's being played, the cop pushes Imitator away and rounds the corner."
+      },
+      {
+        "id": "A6.6",
+        "text": "Techie and Negotiator are discovered while trying to destroy evidence!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6F"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The officer takes down the report, seemingly failing to notice the code phrase."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Something clicks in the officer's brain. He invites the team to follow him through."
+      },
+      {
+        "id": "A2",
+        "text": "He escorts the team to the interrogation room."
+      },
+      {
+        "id": "A2.1",
+        "text": "Alerted to their presence, the captain enters the room, locking the door behind him."
+      },
+      {
+        "id": "A2.2",
+        "text": "Sitting across from the captain, Techie places a stack of bills onto the table."
+      },
+      {
+        "id": "A2.3",
+        "text": "The captain demands to know what the team will do with the cell phone."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The captain claims the phone is in storage, promising to wipe it himself."
+      },
+      {
+        "id": "A2.4",
+        "text": "Techie scoffs, insisting that this is not the deal they agreed to."
+      },
+      {
+        "id": "A2.5",
+        "text": "The captain holds his ground, telling Techie to take it or leave it."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Unable to argue with this logic, the captain retrieves the cell phone from his pocket."
+      },
+      {
+        "id": "A3",
+        "text": "Techie goes for the phone, but the captain grabs it back and demands more cash."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Imitator intimidates the junior officer and orders him outside for a lecture."
+      },
+      {
+        "id": "A5",
+        "text": "Techie and Negotiator slip around the corner to wipe the cell phone."
+      },
+      {
+        "id": "A5.1",
+        "text": "Techie turns on the device, noticing it's down to 2% battery."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Techie's fat fingers open a video app, causing the battery to drain."
+      },
+      {
+        "id": "A6",
+        "text": "The team has no option but to physically destroy the device."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The device cracks open. Negotiator picks out the memory chip and snaps it in two."
+      },
+      {
+        "id": "A8",
+        "text": "Techie and Negotiator head inside, indicating that it's time to leave."
+      },
+      {
+        "id": "A8.1",
+        "text": "A senior officer intercepts the team, demanding to know where they've just been."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8-C1"
+  },
+  {
+    "id": "A8-C1F",
+    "origin": "A8-C1",
+    "stories": [
+      {
+        "id": "A8-C1F",
+        "text": "As Imitator goes for his badge, the cop shoots, assuming he's drawing a gun."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "His eyebrows raised, the captain bravely invites Negotiator to do his worst."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Furious at the betrayal, the captain concedes, realizing he could now be blackmailed."
+      },
+      {
+        "id": "A4",
+        "text": "Negotiator urges him to hand over the goods. The captain complies."
+      },
+      {
+        "id": "A4.1",
+        "text": "As the team goes to leave, they spot the victim and his lawyer in the lobby!"
+      },
+      {
+        "id": "A4.1 Cont",
+        "text": "Concerned this could be a setup, the crew dips down a corridor to figure out a plan."
+      },
+      {
+        "id": "A4.2",
+        "text": "Needing a way out, Negotiator tries the exit to the cop car depot, but it's locked."
+      },
+      {
+        "id": "A4.3",
+        "text": "As the team regroups, they spot a junior officer heading to the depot."
+      },
+      {
+        "id": "A4.4",
+        "text": "Imitator leads the way as the team tries to tailgate him out of the building."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "Negotiator finally cracks the phone and finds the memory card, which he snaps."
+      },
+      {
+        "id": "A6.3",
+        "text": "Techie and Negotiator head inside, telling their comrade it's time to go."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6S"
+  },
+  {
+    "id": "A8-C1P",
+    "origin": "A8-C1",
+    "stories": [
+      {
+        "id": "A8-C1P",
+        "text": "The cop buys this excuse and shows the team to the correct exit."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Having accessed the phone, Techie erases the incriminating evidence."
+      },
+      {
+        "id": "A7",
+        "text": "Techie and Negotiator head inside, gesturing that the job is done."
+      },
+      {
+        "id": "A7.2",
+        "text": "As the team enters, a senior officer queries what they were doing in the depot."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Recognizing it's a forgery, the officer slams Negotiator against a wall."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The phone's guts spill out, letting Negotiator find and destroy the memory chip."
+      },
+      {
+        "id": "A8",
+        "text": "Techie and Negotiator head inside, indicating that it's time to leave."
+      },
+      {
+        "id": "A8.1",
+        "text": "A senior officer intercepts the team, demanding to know where they've just been."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The officer shouts for backup, announcing that there are intruders in the building."
+      },
+      {
+        "id": "A4.5",
+        "text": "Officers descend on the team's position, preventing them from leaving."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The captain smiles and backs down, claiming it was just a joke."
+      },
+      {
+        "id": "A4",
+        "text": "Negotiator urges him to hand over the goods. The captain complies."
+      },
+      {
+        "id": "A4.1",
+        "text": "As the team goes to leave, they spot the victim and his lawyer in the lobby!"
+      },
+      {
+        "id": "A4.1 Cont",
+        "text": "Concerned this could be a setup, the crew dips down a corridor to figure out a plan."
+      },
+      {
+        "id": "A4.2",
+        "text": "Needing a way out, Negotiator tries the exit to the cop car depot, but it's locked."
+      },
+      {
+        "id": "A4.3",
+        "text": "As the team regroups, they spot a junior officer heading to the depot."
+      },
+      {
+        "id": "A4.4",
+        "text": "Imitator leads the way as the team tries to tailgate him out of the building."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Pocketing the cash, the captain insists that it's time for the team to leave."
+      },
+      {
+        "id": "B1",
+        "text": "On their way out, the team spots an evidence technician entering the interrogation room."
+      },
+      {
+        "id": "B1.1",
+        "text": "She leaves with the cell phone in her hand—the captain was lying!"
+      },
+      {
+        "id": "B1.2",
+        "text": "The technician enters the evidence locker, deposits the phone, and stands at her station."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "The technician refuses to comply as she doesn't recognize Imitator."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C2"
+  },
+  {
+    "id": "B1-C2P",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2P",
+        "text": "The technician gives in and allows Imitator to access the evidence locker."
+      },
+      {
+        "id": "B2",
+        "text": "Imitator enters and starts looking for the cell phone."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "Their attempts arouse suspicion and the technician raises the alarm."
+      },
+      {
+        "id": "B2.3",
+        "text": "The technician pushes a button under her desk, locking the door to trap Imitator."
+      },
+      {
+        "id": "B2.4",
+        "text": "Imitator pleads in vain as several officers arrive to intervene."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "Calmly, the captain rises, a chilling smile on his face as he strides out of the room."
+      },
+      {
+        "id": "A3.3",
+        "text": "Two burly officers enter. They accuse the crew of trying to bribe the captain."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "B1-C2F",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2F",
+        "text": "The technician exits the evidence locker, telling the team she will speak to the captain."
+      },
+      {
+        "id": "B1.3",
+        "text": "Left with no alternative, the team frantically tries to break into the locker."
+      },
+      {
+        "id": "B1.4",
+        "text": "The noise draws the attention of several nearby officers."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "The technician grants Imitator access to the locker without hesitation."
+      },
+      {
+        "id": "B2",
+        "text": "Imitator enters and starts looking for the cell phone."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "The team engages the technician in small talk, buying Imitator more time."
+      },
+      {
+        "id": "B3",
+        "text": "Imitator finds the cell phone with a dead battery, so he pockets it and leaves."
+      },
+      {
+        "id": "B3.1",
+        "text": "After thanking the technician, the team exits the station with the cell phone."
+      },
+      {
+        "id": "B3.2",
+        "text": "Safely outside, Imitator retrieves the pocketed cell phone, smashing it to bits."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3S"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The officer is duped and escorts the team back to the interrogation room."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The officer acknowledges the phrase but his colleague frowns, realizing something is off."
+      },
+      {
+        "id": "A1.1",
+        "text": "To cover his tracks, the officer feigns anger and claims Negotiator is mocking him."
+      },
+      {
+        "id": "A1.2",
+        "text": "Techie and Negotiator are told to step away from the desk, and they obey."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

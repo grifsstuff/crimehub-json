@@ -1,0 +1,1286 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Track down the senator's ward, assassinate him, and exfiltrate without being caught.",
+        "instances": 85
+      },
+      {
+        "id": "A1",
+        "text": "The crew assembles outside the hospital to begin plotting their entry.",
+        "instances": 85
+      },
+      {
+        "id": "A1.1",
+        "text": "Cat Burglar glances up at the fifth floor, where our intel suggests the senator is being treated.",
+        "instances": 85
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Cat Burglar reaches a ledge and is able to shimmy across and enter through a window.",
+        "instances": 53
+      },
+      {
+        "id": "A2",
+        "text": "Stepping into the records room, Cat Burglar starts hunting for useful information.",
+        "instances": 84
+      },
+      {
+        "id": "A2.1",
+        "text": "Cat Burglar scans the intake board and finds the senator is being treated on the east ward.",
+        "instances": 84
+      },
+      {
+        "id": "A2.2",
+        "text": "Cat Burglar relays the senator’s location and his upcoming MRI scan to the team.",
+        "instances": 84
+      },
+      {
+        "id": "A2.3",
+        "text": "To fake an injury, Cleaner empties an irradiated blood bag on Assassin's thigh.",
+        "instances": 84
+      },
+      {
+        "id": "A2.4",
+        "text": "Imitator and Cleaner carry Assassin into the emergency room.",
+        "instances": 84
+      },
+      {
+        "id": "A2.5",
+        "text": "Imitator flags a nurse and tells him Assassin was shot with an irradiated weapon.",
+        "instances": 84
+      },
+      {
+        "id": "A2.6",
+        "text": "Assassin is helped into a wheelchair and taken to an isolated triage room.",
+        "instances": 84
+      },
+      {
+        "id": "A2.7",
+        "text": "The nurse asks Imitator and Cleaner to sit outside in the waiting area.",
+        "instances": 84
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Assassin clamps chloroform over the nurse’s face, and within seconds, his body goes limp.",
+        "instances": 54
+      },
+      {
+        "id": "A3",
+        "text": "With the nurse knocked out, Assassin peeks out and gestures for the others to join him.",
+        "instances": 78
+      },
+      {
+        "id": "A3.1",
+        "text": "The nurse is stripped, allowing Imitator to assume his identity.",
+        "instances": 78
+      },
+      {
+        "id": "A3.2",
+        "text": "Assassin also gets undressed, donning a fresh hospital gown.",
+        "instances": 78
+      },
+      {
+        "id": "A3.3",
+        "text": "Assassin sits down in a wheelchair, dressed for the part alongside Imitator.",
+        "instances": 78
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Cleaner removes a low wall vent and pushes the body into the narrow cavity behind.",
+        "instances": 43
+      },
+      {
+        "id": "A4",
+        "text": "The vent cover is pushed back into place and the crew exits the triage room.",
+        "instances": 69
+      },
+      {
+        "id": "A4.1",
+        "text": "Nobody bats an eye as the trio heads toward the elevator.",
+        "instances": 69
+      },
+      {
+        "id": "A4.2",
+        "text": "Upon reaching the fifth floor, the crew is immediately stopped by the police.",
+        "instances": 69
+      },
+      {
+        "id": "A4.3",
+        "text": "Believing the act, the cops allow the crew to pass down the corridor.",
+        "instances": 69
+      },
+      {
+        "id": "A4.4",
+        "text": "They rendezvous with Cat Burglar, who now knows where they can acquire some sedatives.",
+        "instances": 69
+      },
+      {
+        "id": "A4.5",
+        "text": "Cat Burglar tells Cleaner to distract the nurse while he sneaks behind her.",
+        "instances": 69
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The nurse ignores Cleaner's report of a blocked toilet and remains at her station.",
+        "instances": 25
+      },
+      {
+        "id": "A4.6",
+        "text": "Unaware of Cleaner's failure, Cat Burglar creeps toward the medical storage cabinet.",
+        "instances": 25
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Cat Burglar manages to avoid the nurses and acquire a stash of sedatives.",
+        "instances": 21
+      },
+      {
+        "id": "A5.5",
+        "text": "Meanwhile, Imitator finds the senator's chart, taking it to use as a prop.",
+        "instances": 21
+      },
+      {
+        "id": "A5.6",
+        "text": "Cat Burglar hands Imitator enough sedatives to put down an elephant.",
+        "instances": 21
+      },
+      {
+        "id": "A5.7",
+        "text": "Cleaner says the toilet blockage was wriggling and alive, drawing her in to investigate.",
+        "instances": 21
+      },
+      {
+        "id": "A5.3",
+        "text": "Imitator returns to Assassin and wheels him toward the senator's ward.",
+        "instances": 65
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The cops refuse Assassin's entry onto the ward, citing a high-level threat assessment.",
+        "instances": 26
+      },
+      {
+        "id": "A5.4",
+        "text": "Imitator wheels Assassin into the nearby recovery ward to form a new plan.",
+        "instances": 26
+      },
+      {
+        "id": "C5",
+        "text": "Assassin plots a power outage, telling Imitator to strike when the lights go out.",
+        "instances": 26
+      },
+      {
+        "id": "C5.1",
+        "text": "Assassin wheels himself to Cleaner and tells him to cause a blackout.",
+        "instances": 26
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C5-C1"
+  },
+  {
+    "id": "C5-C1F",
+    "origin": "C5-C1",
+    "stories": [
+      {
+        "id": "C5-C1F",
+        "text": "Cleaner searches behind cabinets and doors, but the breaker is nowhere to be found.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C5-C2"
+  },
+  {
+    "id": "C5-C2P",
+    "origin": "C5-C2",
+    "stories": [
+      {
+        "id": "C5-C2P",
+        "text": "Cat Burglar locates the breaker, and Cleaner twists two live wires to kill the power.",
+        "instances": 4
+      },
+      {
+        "id": "C6",
+        "text": "A violent jolt surges through Cleaner, flinging him backward.",
+        "instances": 22
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C6-C1"
+  },
+  {
+    "id": "C6-C1P",
+    "origin": "C6-C1",
+    "stories": [
+      {
+        "id": "C6-C1P",
+        "text": "Imitator smothers the senator with a pillow, holding it firm until he stops twitching.",
+        "instances": 14
+      },
+      {
+        "id": "C7",
+        "text": "In the blackout, the senator’s death goes undetected, allowing Imitator to escape.",
+        "instances": 14
+      },
+      {
+        "id": "C7.1",
+        "text": "The crew takes the stairs to leave, Assassin abandoning his wheelchair at the top.",
+        "instances": 14
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C7S"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Cat Burglar makes it halfway up before losing his footing and falling to the ground.",
+        "instances": 32
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Cat Burglar makes it to a ledge and nimbly edges across to access the window.",
+        "instances": 26
+      },
+      {
+        "id": "A2",
+        "text": "Stepping into the records room, Cat Burglar starts hunting for useful information.",
+        "instances": 84
+      },
+      {
+        "id": "A2.1",
+        "text": "Cat Burglar scans the intake board and finds the senator is being treated on the east ward.",
+        "instances": 84
+      },
+      {
+        "id": "A2.2",
+        "text": "Cat Burglar relays the senator’s location and his upcoming MRI scan to the team.",
+        "instances": 84
+      },
+      {
+        "id": "A2.3",
+        "text": "To fake an injury, Cleaner empties an irradiated blood bag on Assassin's thigh.",
+        "instances": 84
+      },
+      {
+        "id": "A2.4",
+        "text": "Imitator and Cleaner carry Assassin into the emergency room.",
+        "instances": 84
+      },
+      {
+        "id": "A2.5",
+        "text": "Imitator flags a nurse and tells him Assassin was shot with an irradiated weapon.",
+        "instances": 84
+      },
+      {
+        "id": "A2.6",
+        "text": "Assassin is helped into a wheelchair and taken to an isolated triage room.",
+        "instances": 84
+      },
+      {
+        "id": "A2.7",
+        "text": "The nurse asks Imitator and Cleaner to sit outside in the waiting area.",
+        "instances": 84
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Cleaner reports a blood spill in the ward washroom, prompting her to go and investigate.",
+        "instances": 44
+      },
+      {
+        "id": "A5.3",
+        "text": "Imitator returns to Assassin and wheels him toward the senator's ward.",
+        "instances": 65
+      },
+      {
+        "id": "A5",
+        "text": "Cat Burglar creeps into the nurse's station and steals drugs from the medical store.",
+        "instances": 44
+      },
+      {
+        "id": "A5.1",
+        "text": "Meanwhile, Imitator finds the senator's chart, taking it to use as a prop.",
+        "instances": 44
+      },
+      {
+        "id": "A5.2",
+        "text": "Cat Burglar hands Imitator enough sedatives to put down an elephant.",
+        "instances": 44
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "C5-C1P",
+    "origin": "C5-C1",
+    "stories": [
+      {
+        "id": "C5-C1P",
+        "text": "Cleaner crosses two live wires, shorting the system and cutting power to the floor.",
+        "instances": 18
+      },
+      {
+        "id": "C6",
+        "text": "A violent jolt surges through Cleaner, flinging him backward.",
+        "instances": 22
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C6-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Chart in hand, Imitator says he will prep the senator for MRI once this patient is settled.",
+        "instances": 39
+      },
+      {
+        "id": "A6",
+        "text": "Imitator and Assassin are frisked before entering, with the sedatives ignored.",
+        "instances": 39
+      },
+      {
+        "id": "A6.1",
+        "text": "Assassin is wheeled to the bed beside the senator and the privacy curtain is drawn.",
+        "instances": 39
+      },
+      {
+        "id": "A6.2",
+        "text": "Imitator hands Assassin the syringe and sedatives, before visiting the senator.",
+        "instances": 39
+      },
+      {
+        "id": "A6.3",
+        "text": "The senator is asleep, so Imitator starts chatting to the cop standing guard.",
+        "instances": 39
+      },
+      {
+        "id": "A6.4",
+        "text": "Assassin approaches the senator quietly and locates his IV port.",
+        "instances": 39
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The monitor shows the target's heart rate holding firm, his breathing calm and steady.",
+        "instances": 16
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The senator’s breathing relaxes into shallow whispers, his vital signs starting to decline.",
+        "instances": 11
+      },
+      {
+        "id": "A7",
+        "text": "Assassin returns to his bed, the senator now moments from death.",
+        "instances": 34
+      },
+      {
+        "id": "A7.1",
+        "text": "Assassin calls out to Imitator, claiming his stitches have burst open.",
+        "instances": 34
+      },
+      {
+        "id": "A7.2",
+        "text": "Imitator feigns frustration and collects Assassin in the wheelchair.",
+        "instances": 34
+      },
+      {
+        "id": "A7.3",
+        "text": "Imitator wheels Assassin to the elevator, closely followed by Cleaner.",
+        "instances": 34
+      },
+      {
+        "id": "A7.4",
+        "text": "As the doors close, a nurse slips through at the last minute.",
+        "instances": 34
+      },
+      {
+        "id": "A7.5",
+        "text": "She immediately questions Imitator's identity, realizing he's an impostor.",
+        "instances": 34
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "A swift blood choke from Assassin drops the nurse without leaving a mark.",
+        "instances": 20
+      },
+      {
+        "id": "A8",
+        "text": "Cleaner props her body up in the corner as if she's dozed off while standing up.",
+        "instances": 20
+      },
+      {
+        "id": "A8.1",
+        "text": "The crew exits the hospital calmly, reuniting with Cat Burglar outside.",
+        "instances": 20
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Cleaner clears out a supply closet and stuffs the nurse inside, but she tumbles out.",
+        "instances": 35
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Cleaner removes a low wall vent and pushes the body into the narrow cavity behind.",
+        "instances": 26
+      },
+      {
+        "id": "A4",
+        "text": "The vent cover is pushed back into place and the crew exits the triage room.",
+        "instances": 69
+      },
+      {
+        "id": "A4.1",
+        "text": "Nobody bats an eye as the trio heads toward the elevator.",
+        "instances": 69
+      },
+      {
+        "id": "A4.2",
+        "text": "Upon reaching the fifth floor, the crew is immediately stopped by the police.",
+        "instances": 69
+      },
+      {
+        "id": "A4.3",
+        "text": "Believing the act, the cops allow the crew to pass down the corridor.",
+        "instances": 69
+      },
+      {
+        "id": "A4.4",
+        "text": "They rendezvous with Cat Burglar, who now knows where they can acquire some sedatives.",
+        "instances": 69
+      },
+      {
+        "id": "A4.5",
+        "text": "Cat Burglar tells Cleaner to distract the nurse while he sneaks behind her.",
+        "instances": 69
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The senator exhales slowly, his vital signs dipping on the cardiac monitor.",
+        "instances": 23
+      },
+      {
+        "id": "A7",
+        "text": "Assassin returns to his bed, the senator now moments from death.",
+        "instances": 34
+      },
+      {
+        "id": "A7.1",
+        "text": "Assassin calls out to Imitator, claiming his stitches have burst open.",
+        "instances": 34
+      },
+      {
+        "id": "A7.2",
+        "text": "Imitator feigns frustration and collects Assassin in the wheelchair.",
+        "instances": 34
+      },
+      {
+        "id": "A7.3",
+        "text": "Imitator wheels Assassin to the elevator, closely followed by Cleaner.",
+        "instances": 34
+      },
+      {
+        "id": "A7.4",
+        "text": "As the doors close, a nurse slips through at the last minute.",
+        "instances": 34
+      },
+      {
+        "id": "A7.5",
+        "text": "She immediately questions Imitator's identity, realizing he's an impostor.",
+        "instances": 34
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Cat Burglar reaches the halfway point before losing grip and landing on her back.",
+        "instances": 6
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Cat Burglar gets to the fourth floor, but slips again, crashing down onto Cleaner.",
+        "instances": 1
+      },
+      {
+        "id": "A1.2",
+        "text": "Cleaner is rendered unconscious and Cat Burglar has broken both of her ankles.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Cleaner puts the nurse back in the closet, wedging the door shut with a chair.",
+        "instances": 9
+      },
+      {
+        "id": "A3.4",
+        "text": "As the crew heads to the elevator, a nurse passes by and enters the triage room.",
+        "instances": 9
+      },
+      {
+        "id": "A3.5",
+        "text": "She discovers her unconscious colleague and immediately calls for security.",
+        "instances": 9
+      },
+      {
+        "id": "A3.6",
+        "text": "With security tightened, the team decides to target the senator during his MRI scan.",
+        "instances": 9
+      },
+      {
+        "id": "B3",
+        "text": "The team sneaks into the waiting room, finding a young man waiting patiently.",
+        "instances": 15
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "The patient grumbles, mumbles a curse word, then leaves the MRI suite.",
+        "instances": 10
+      },
+      {
+        "id": "B4",
+        "text": "The senator, who seems groggy and oblivious, is wheeled in by two police officers.",
+        "instances": 14
+      },
+      {
+        "id": "B4.1",
+        "text": "Impersonating a doctor, Imitator convinces them to wait outside and stand guard.",
+        "instances": 14
+      },
+      {
+        "id": "B4.2",
+        "text": "The radiographer comes out to prepare the senator and check him for metal items.",
+        "instances": 14
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "The technician brushes off Imitator, insisting that the senator's safety is paramount.",
+        "instances": 4
+      },
+      {
+        "id": "B4.6",
+        "text": "Imitator's persistence causes the radiographer to snap and call security.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4F"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The nurse spots Assassin's intentions and slaps the chloroform from his hand.",
+        "instances": 30
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Assassin grips her neck hard, cutting off blood flow until the nurse collapses.",
+        "instances": 24
+      },
+      {
+        "id": "A3",
+        "text": "With the nurse knocked out, Assassin peeks out and gestures for the others to join him.",
+        "instances": 78
+      },
+      {
+        "id": "A3.1",
+        "text": "The nurse is stripped, allowing Imitator to assume his identity.",
+        "instances": 78
+      },
+      {
+        "id": "A3.2",
+        "text": "Assassin also gets undressed, donning a fresh hospital gown.",
+        "instances": 78
+      },
+      {
+        "id": "A3.3",
+        "text": "Assassin sits down in a wheelchair, dressed for the part alongside Imitator.",
+        "instances": 78
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "C5-C2F",
+    "origin": "C5-C2",
+    "stories": [
+      {
+        "id": "C5-C2F",
+        "text": "A nurse catches the crew rummaging around in a restricted area and calls for aid.",
+        "instances": 4
+      },
+      {
+        "id": "C5.2",
+        "text": "Cops burst into the office and subdue the team without hesitation.",
+        "instances": 4
+      },
+      {
+        "id": "C5.3",
+        "text": "Hearing the noise, Imitator panics and lunges at the senator with his syringe.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C5F"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Assassin loses his grip on the nurse, allowing him to break out of the room.",
+        "instances": 6
+      },
+      {
+        "id": "B3",
+        "text": "The team sneaks into the waiting room, finding a young man waiting patiently.",
+        "instances": 15
+      },
+      {
+        "id": "A2.8",
+        "text": "As the nurse alerts security, Assassin rushes out to warn the others.",
+        "instances": 6
+      },
+      {
+        "id": "A2.9",
+        "text": "The team lay low in the staff locker room, waiting for the heat to pass.",
+        "instances": 6
+      },
+      {
+        "id": "A2.10",
+        "text": "Altering the plan, Assassin suggests ambushing the senator during his MRI scan.",
+        "instances": 6
+      },
+      {
+        "id": "A2.11",
+        "text": "Imitator grabs a nurse's uniform and changes before leading the crew across the corridor.",
+        "instances": 6
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Posing as the senator's doctor, Imitator convinces him to activate the MRI scanner.",
+        "instances": 10
+      },
+      {
+        "id": "B5.0",
+        "text": "The radiographer reiterates that the senator must be screened for metal before entering.",
+        "instances": 10
+      },
+      {
+        "id": "B5",
+        "text": "Cleaner and Assassin check the senator for dangerous metal objects.",
+        "instances": 10
+      },
+      {
+        "id": "B5 Cont",
+        "text": "Noticing he's wearing his old military dog tags, Assassin devises a plan to conceal them.",
+        "instances": 10
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "Shielding the dog tags from view, they lead the senator toward the scan room.",
+        "instances": 7
+      },
+      {
+        "id": "B6",
+        "text": "The moment he steps in, the magnetic field drags the senator into the heart of the MRI machine.",
+        "instances": 7
+      },
+      {
+        "id": "B6.1",
+        "text": "His dog tag chain snaps taut under the magnet’s pull, carving into his neck like piano wire.",
+        "instances": 7
+      },
+      {
+        "id": "B6.2",
+        "text": "While the senator claws desperately at his throat, the technician tries to shut off the machine.",
+        "instances": 7
+      },
+      {
+        "id": "B6.3",
+        "text": "Imitator pretends to rush for help while the target is garroted by his own chain.",
+        "instances": 7
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6S"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Finally, on the third attempt, Cat Burglar scales the pipe and reaches the ledge.",
+        "instances": 5
+      },
+      {
+        "id": "A2",
+        "text": "Stepping into the records room, Cat Burglar starts hunting for useful information.",
+        "instances": 84
+      },
+      {
+        "id": "A2.1",
+        "text": "Cat Burglar scans the intake board and finds the senator is being treated on the east ward.",
+        "instances": 84
+      },
+      {
+        "id": "A2.2",
+        "text": "Cat Burglar relays the senator’s location and his upcoming MRI scan to the team.",
+        "instances": 84
+      },
+      {
+        "id": "A2.3",
+        "text": "To fake an injury, Cleaner empties an irradiated blood bag on Assassin's thigh.",
+        "instances": 84
+      },
+      {
+        "id": "A2.4",
+        "text": "Imitator and Cleaner carry Assassin into the emergency room.",
+        "instances": 84
+      },
+      {
+        "id": "A2.5",
+        "text": "Imitator flags a nurse and tells him Assassin was shot with an irradiated weapon.",
+        "instances": 84
+      },
+      {
+        "id": "A2.6",
+        "text": "Assassin is helped into a wheelchair and taken to an isolated triage room.",
+        "instances": 84
+      },
+      {
+        "id": "A2.7",
+        "text": "The nurse asks Imitator and Cleaner to sit outside in the waiting area.",
+        "instances": 84
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Assassin delivers an overdose, sending the senator into instant cardiac arrest.",
+        "instances": 5
+      },
+      {
+        "id": "A6.5",
+        "text": "Assassin returns to his bed as the cop rushes to the senator's side.",
+        "instances": 5
+      },
+      {
+        "id": "A6.6",
+        "text": "Several more cops enter the room, and Imitator is urged to do something.",
+        "instances": 5
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "A nurse notices the low charge and grabs the paddles to take over.",
+        "instances": 2
+      },
+      {
+        "id": "A6.12",
+        "text": "As Imitator and the others sneak away, Assassin comes under immediate suspicion.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6F"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The nurse manages to hit the alarm button before the crew can subdue her.",
+        "instances": 14
+      },
+      {
+        "id": "A9",
+        "text": "Two armed cops await the crew when the elevator doors slide open.",
+        "instances": 14
+      },
+      {
+        "id": "A9.1",
+        "text": "Using the nurse as a human shield, they force the officers to back away.",
+        "instances": 14
+      },
+      {
+        "id": "A9.2",
+        "text": "The takedown is swift and messy, leaving Cleaner clutching a fresh gunshot wound.",
+        "instances": 14
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A9S"
+  },
+  {
+    "id": "C6-C1F",
+    "origin": "C6-C1",
+    "stories": [
+      {
+        "id": "C6-C1F",
+        "text": "Imitator tries to strangle him, but the senator kicks out and screams for help.",
+        "instances": 8
+      },
+      {
+        "id": "C6.1",
+        "text": "As the lights return, Imitator is caught with his hands around the senator's throat.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C6F"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "He delivers shock after shock as the senator’s heart remains flatlined.",
+        "instances": 3
+      },
+      {
+        "id": "A6.7",
+        "text": "Faking anxiety, Imitator hurries off, pretending to fetch help.",
+        "instances": 3
+      },
+      {
+        "id": "A6.8",
+        "text": "With cops blocking the elevator, Imitator and the others head to the records room.",
+        "instances": 3
+      },
+      {
+        "id": "A6.9",
+        "text": "Cat Burglar leads the crew out onto the ledge and down the drainpipe to escape.",
+        "instances": 3
+      },
+      {
+        "id": "A6.10",
+        "text": "Cleaner loses grip and falls, collapsing as his ankles snap beneath him.",
+        "instances": 3
+      },
+      {
+        "id": "A6.11",
+        "text": "Imitator and Cat Burglar help their stricken teammate to his feet.",
+        "instances": 3
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "A6S"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "A nurse catches Cat Burglar red-handed, and two cops step in to arrest him.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "The patient insists he was told this was urgent and refuses to leave.",
+        "instances": 5
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3-C2"
+  },
+  {
+    "id": "B3-C2P",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2P",
+        "text": "Assassin knocks the kid out and Cleaner hides him in the bathroom.",
+        "instances": 4
+      },
+      {
+        "id": "B4",
+        "text": "The senator, who seems groggy and oblivious, is wheeled in by two police officers.",
+        "instances": 14
+      },
+      {
+        "id": "B4.1",
+        "text": "Impersonating a doctor, Imitator convinces them to wait outside and stand guard.",
+        "instances": 14
+      },
+      {
+        "id": "B4.2",
+        "text": "The radiographer comes out to prepare the senator and check him for metal items.",
+        "instances": 14
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B3-C2F",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2F",
+        "text": "The kid spots Assassin's move and starts shrieking loud enough to attract attention.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3F"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "The radiographer overhears them sneaking past and insists on checking the senator himself.",
+        "instances": 3
+      },
+      {
+        "id": "B5.1",
+        "text": "He notices the dog tags and remonstrates with the crew, cursing their reckless oversight.",
+        "instances": 3
+      },
+      {
+        "id": "B5.2",
+        "text": "Imitator plays along, telling them they're fired from the senator's security detail.",
+        "instances": 3
+      },
+      {
+        "id": "B5.3",
+        "text": "As the radiographer examines the senator, Imitator considers his options.",
+        "instances": 3
+      },
+      {
+        "id": "B5.4",
+        "text": "Imitator finds a pair of trauma shears in the pocket of the stolen uniform.",
+        "instances": 3
+      },
+      {
+        "id": "B5.5",
+        "text": "With the senator's checks complete, Imitator steps forward to reassure him.",
+        "instances": 3
+      },
+      {
+        "id": "B5.6",
+        "text": "Imitator slips the shears down the back of the senator's briefs and shoves him forward.",
+        "instances": 3
+      },
+      {
+        "id": "B5.7",
+        "text": "The shears rip upward, penetrating the senator and dragging him into the scanner.",
+        "instances": 3
+      },
+      {
+        "id": "B5.8",
+        "text": "He screams wretchedly as the MRI's extreme magnetic force drives the implement deeper.",
+        "instances": 3
+      },
+      {
+        "id": "B5.9",
+        "text": "Several cops rush in as the technician tries to wrest the senator free, but it's too late.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5S"
+  }
+]

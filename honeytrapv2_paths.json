@@ -1,0 +1,911 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Find the stripper and intimidate her into handing over any incriminating evidence."
+      },
+      {
+        "id": "A0",
+        "text": "The team lines up to enter the seedy strip club."
+      },
+      {
+        "id": "A1",
+        "text": "Reaching the entrance, the crew is halted by the bouncer."
+      },
+      {
+        "id": "A1.1",
+        "text": "He asks Enforcer if the team is here for a good time or to cause trouble."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The bouncer buys it until Enforcer calls the strippers “spicy hoochie mamas.”"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The bouncer warns that this is a classy joint, and an expensive one."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The bouncer smirks and allows the team to enter, realizing they'll be good for business."
+      },
+      {
+        "id": "A2",
+        "text": "Wandering inside, the crew takes up a row of seats at the bar, remaining casual."
+      },
+      {
+        "id": "A2.1",
+        "text": "The bartender locks eyes with Muscle 1 and asks him what he wants to drink."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The bartender, now suspicious, asks why he's so interested in Honey."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The bartender frowns, pointing out that Muscle 1 hasn't answered his question."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "The bartender relents, revealing that Honey is booked for a private function in the back."
+      },
+      {
+        "id": "A3",
+        "text": "He invites the crew to watch Mercia instead, reassuring them she's less trouble."
+      },
+      {
+        "id": "A3.1",
+        "text": "Drinks in hand, the crew heads through to watch the performance."
+      },
+      {
+        "id": "A3.2",
+        "text": "A scantily clad woman, presumably Mercia, struts out onto the stage."
+      },
+      {
+        "id": "A3.3",
+        "text": "Mercia wastes no time in gyrating aggressively against the stripper pole."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Unimpressed by Enforcer's wad, Mercia is drawn over by another customer."
+      },
+      {
+        "id": "A3.7",
+        "text": "The stripper finishes her show and engages in a private dance with a high-rolling client."
+      },
+      {
+        "id": "B1",
+        "text": "Undeterred, the team walks over, offering to pay Mercia double for her time."
+      },
+      {
+        "id": "B1.1",
+        "text": "Mercia rejects the offer, calling for Honey, who's available now the function's over."
+      },
+      {
+        "id": "B1.2",
+        "text": "The team asks Honey for a private encounter, offering her a significant sum."
+      },
+      {
+        "id": "B1.3",
+        "text": "Honey smiles, says she likes a good workout, and invites the team to follow her."
+      },
+      {
+        "id": "B1.4",
+        "text": "Upon entering the private room, Muscle 2 locks the door and stands guard."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "Honey starts sobbing, claiming she was threatened and had to do it to survive."
+      },
+      {
+        "id": "B2",
+        "text": "Muscle 2 insists they will leave her unharmed if she hands over the evidence."
+      },
+      {
+        "id": "B2.1",
+        "text": "Honey complies, leading the team to the boss's office."
+      },
+      {
+        "id": "B2.2",
+        "text": "She knocks on the door and an unfathomably huge guard answers."
+      },
+      {
+        "id": "B2.3",
+        "text": "Honey cries for help and the boss calls for his guards to handle the situation."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "While Muscle 2 downs one guard, Muscle 1 is choked unconscious."
+      },
+      {
+        "id": "B2.7",
+        "text": "Muscle 2 approaches the remaining guard but stops short when he pulls out a gun."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C2"
+  },
+  {
+    "id": "B2-C2P",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2P",
+        "text": "The final guard is coldcocked, leaving nobody to defend the club boss."
+      },
+      {
+        "id": "B3",
+        "text": "Enforcer reveals what Honey told him and demands the blackmail file."
+      },
+      {
+        "id": "B3.1",
+        "text": "Cursing his loose-lipped employee, the boss retrieves the file from his safe."
+      },
+      {
+        "id": "B3.2",
+        "text": "As the crew leaves with the evidence, the boss shoots Enforcer in the back."
+      },
+      {
+        "id": "B3.3",
+        "text": "Before he can squeeze off another shot, Muscle 2 fires back, taking the boss out."
+      },
+      {
+        "id": "B3.4",
+        "text": "Enforcer is dragged to his feet and carried to safety through the back door."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2S"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "The guards are beaten bloody, giving the team free reign to intimidate the club boss."
+      },
+      {
+        "id": "B3",
+        "text": "Enforcer reveals what Honey told him and demands the blackmail file."
+      },
+      {
+        "id": "B3.1",
+        "text": "Cursing his loose-lipped employee, the boss retrieves the file from his safe."
+      },
+      {
+        "id": "B3.2",
+        "text": "As the crew leaves with the evidence, the boss shoots Enforcer in the back."
+      },
+      {
+        "id": "B3.3",
+        "text": "Before he can squeeze off another shot, Muscle 2 fires back, taking the boss out."
+      },
+      {
+        "id": "B3.4",
+        "text": "Enforcer is dragged to his feet and carried to safety through the back door."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2S"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "With impatience, the bouncer moves aside, warning them to leave the jokes at the door."
+      },
+      {
+        "id": "A2",
+        "text": "Wandering inside, the crew takes up a row of seats at the bar, remaining casual."
+      },
+      {
+        "id": "A2.1",
+        "text": "The bartender locks eyes with Muscle 1 and asks him what he wants to drink."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "This joke eases the tension but the bartender says Honey is booked for a private show."
+      },
+      {
+        "id": "A3",
+        "text": "He invites the crew to watch Mercia instead, reassuring them she's less trouble."
+      },
+      {
+        "id": "A3.1",
+        "text": "Drinks in hand, the crew heads through to watch the performance."
+      },
+      {
+        "id": "A3.2",
+        "text": "A scantily clad woman, presumably Mercia, struts out onto the stage."
+      },
+      {
+        "id": "A3.3",
+        "text": "Mercia wastes no time in gyrating aggressively against the stripper pole."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "Honey fakes ignorance, insisting she doesn't do role play, and starts to dance sensually."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C2"
+  },
+  {
+    "id": "B1-C2P",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2P",
+        "text": "Honey bursts into tears and admits everything but claims her boss gave her no choice."
+      },
+      {
+        "id": "B2",
+        "text": "Muscle 2 insists they will leave her unharmed if she hands over the evidence."
+      },
+      {
+        "id": "B2.1",
+        "text": "Honey complies, leading the team to the boss's office."
+      },
+      {
+        "id": "B2.2",
+        "text": "She knocks on the door and an unfathomably huge guard answers."
+      },
+      {
+        "id": "B2.3",
+        "text": "Honey cries for help and the boss calls for his guards to handle the situation."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C2F",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2F",
+        "text": "The bodyguard reacts quicker than Muscle 2, shooting him in the knee."
+      },
+      {
+        "id": "B2.6",
+        "text": "With his teammates out of action, Enforcer is cornered and surrenders."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Impressed by Enforcer's large wad, Mercia turns her full attention to him."
+      },
+      {
+        "id": "A4",
+        "text": "Muscle 2 stuffs cash into Mercia's thong, whispering the name \"Honey\" in her ear."
+      },
+      {
+        "id": "A4 Cont",
+        "text": "Rolling her eyes, Mercia grumbles \"The Ruby Suite\" before returning to the pole."
+      },
+      {
+        "id": "A4.1",
+        "text": "The team strolls through to the back of the club in search of the Ruby Suite."
+      },
+      {
+        "id": "A4.2",
+        "text": "Following a pig-like grunting noise, they find the room they're looking for."
+      },
+      {
+        "id": "A4.3",
+        "text": "The team bursts into the room to find Honey cavorting with an older gentleman."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The client maintains he’s paid for his time and tells the team to wait their turn."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Worried about his own venereal health, the client dresses and bolts from the room."
+      },
+      {
+        "id": "A5.2",
+        "text": "When Honey raises a complaint, Muscle 2 tells her to shut her pie hole."
+      },
+      {
+        "id": "A5.3",
+        "text": "Enforcer reveals he knows of her blackmailing habit and demands the evidence."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Shivering in fear, Honey agrees to help them retrieve the blackmail material."
+      },
+      {
+        "id": "A6.1",
+        "text": "She puts on a robe and leads the team through to the boss's office."
+      },
+      {
+        "id": "A6.1 Cont",
+        "text": "Honey knocks and the door opens to reveal a gigantic guard, his neck as wide as a tree."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The guard resists the blinding attempt and the two goons grapple, choking each other out."
+      },
+      {
+        "id": "A6.7",
+        "text": "The rest of the team presses onward, hunting for someone who can open the safe."
+      },
+      {
+        "id": "A6.8",
+        "text": "Concerned that she's leading them into a trap, Honey is made to go first."
+      },
+      {
+        "id": "A6.9",
+        "text": "Honey protests, calling for her boss's help and drawing the attention of a bodyguard."
+      },
+      {
+        "id": "A6.10",
+        "text": "The team gets into a brawl, allowing the boss to slip away."
+      },
+      {
+        "id": "A6.11",
+        "text": "Muscle 1 chases the boss as Enforcer keeps the bodyguard at bay."
+      },
+      {
+        "id": "A6.12",
+        "text": "Enforcer is stabbed but retaliates by smashing the guard's head into a radiator."
+      },
+      {
+        "id": "A6.13",
+        "text": "The team pins down the club boss, forcing him to hand over the blackmail evidence."
+      },
+      {
+        "id": "A6.14",
+        "text": "The boss retrieves the file from the safe and gives it up without further protest."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6S"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The bouncer lets them in, warning them to look, not touch, or he'll break their fingers."
+      },
+      {
+        "id": "A2",
+        "text": "Wandering inside, the crew takes up a row of seats at the bar, remaining casual."
+      },
+      {
+        "id": "A2.1",
+        "text": "The bartender locks eyes with Muscle 1 and asks him what he wants to drink."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "With the integrity of his testicles threatened, the client gathers his stuff and leaves."
+      },
+      {
+        "id": "A5",
+        "text": "As Honey starts to complain, Enforcer clamps a hand over her mouth."
+      },
+      {
+        "id": "A5.1",
+        "text": "Enforcer tells her that she's blackmailed the wrong people and it ends tonight."
+      },
+      {
+        "id": "A5.1 Cont",
+        "text": "Honey breaks down in tears and explains that she was forced to do it by her boss."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The stripper, reassured, says she knows where the blackmail material is hidden."
+      },
+      {
+        "id": "A6",
+        "text": "She fixes her clothes and leads them through to the boss's office."
+      },
+      {
+        "id": "A6 Cont",
+        "text": "Honey knocks and the door opens to reveal a hefty guard, his frame filling the doorway."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Though caught off guard, the brute recovers swiftly, prolonging the fight."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "As he shrieks in agony, the team is finally able to overpower the musclebound guard."
+      },
+      {
+        "id": "A7",
+        "text": "Honey tries to open the boss's floor safe but the usual combination doesn't work!"
+      },
+      {
+        "id": "A7 Cont1",
+        "text": "She says that she can ask a colleague for the new code, telling the team to follow her."
+      },
+      {
+        "id": "A7 Cont2",
+        "text": "Muscle 2 stays put to keep watch while Honey leads the others through the club."
+      },
+      {
+        "id": "A7.1",
+        "text": "Honey halts at the dressing room door and calls out to see if anyone’s inside."
+      },
+      {
+        "id": "A7.2",
+        "text": "Suddenly, the strip club boss turns the corner, flanked by two bodyguards!"
+      },
+      {
+        "id": "A7.3",
+        "text": "The team immediately engages with the guards, brawling in the corridor."
+      },
+      {
+        "id": "A7.4",
+        "text": "Amid the chaos, the club boss slips through, making a break for his office."
+      },
+      {
+        "id": "A7.5",
+        "text": "Seeing Muscle 2 lurking, the boss bolts for the back door."
+      },
+      {
+        "id": "A7.5 Cont",
+        "text": "Muscle 2 races after him, calling the crew to intercept before the boss escapes."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The guards are cut down in seconds, walking right into the kill zone."
+      },
+      {
+        "id": "A8",
+        "text": "Without his protection, the boss offers the team whatever they want to spare his life."
+      },
+      {
+        "id": "A8 Cont1",
+        "text": "Muscle 2 demands the blackmail file, promising to take his tongue if he refuses."
+      },
+      {
+        "id": "A8 Cont2",
+        "text": "The boss leads the team into his office, where he retrieves the file from the floor safe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Honey feigns compliance before slashing at Muscle 1 with a blade of her own."
+      },
+      {
+        "id": "A5.4",
+        "text": "The team is unable to stop the stripper from screaming, drawing the bouncers' attention."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Skeptical about Muscle 2's claim, Honey makes a run for it but is swiftly caught."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The team's attack on the guards is poorly timed and the boss almost escapes in the melee."
+      },
+      {
+        "id": "A7.12",
+        "text": "Muscle 2 is forced to take the boss hostage to make the guards comply."
+      },
+      {
+        "id": "A7.13",
+        "text": "The team demands that the blackmail evidence is handed over before he is released."
+      },
+      {
+        "id": "A7.14",
+        "text": "Following the boss’s orders, one guard steps inside to retrieve the blackmail file."
+      },
+      {
+        "id": "A7.15",
+        "text": "Sneakily, he grabs only some of the evidence, retaining a few incriminating images."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S"
+  },
+  {
+    "id": "B1-C2F",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2F",
+        "text": "The threat backfires as the stripper screams loudly, calling for help."
+      },
+      {
+        "id": "B1.5",
+        "text": "The team tries to flee but the bouncers quickly cut them off."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The bartender reveals she's booked for a private show all night long."
+      },
+      {
+        "id": "A3",
+        "text": "He invites the crew to watch Mercia instead, reassuring them she's less trouble."
+      },
+      {
+        "id": "A3.1",
+        "text": "Drinks in hand, the crew heads through to watch the performance."
+      },
+      {
+        "id": "A3.2",
+        "text": "A scantily clad woman, presumably Mercia, struts out onto the stage."
+      },
+      {
+        "id": "A3.3",
+        "text": "Mercia wastes no time in gyrating aggressively against the stripper pole."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The team subdues the burly bruiser with speed and force, knocking him out cold."
+      },
+      {
+        "id": "A7",
+        "text": "Honey tries to open the boss's floor safe but the usual combination doesn't work!"
+      },
+      {
+        "id": "A7 Cont1",
+        "text": "She says that she can ask a colleague for the new code, telling the team to follow her."
+      },
+      {
+        "id": "A7 Cont2",
+        "text": "Muscle 2 stays put to keep watch while Honey leads the others through the club."
+      },
+      {
+        "id": "A7.1",
+        "text": "Honey halts at the dressing room door and calls out to see if anyone’s inside."
+      },
+      {
+        "id": "A7.2",
+        "text": "Suddenly, the strip club boss turns the corner, flanked by two bodyguards!"
+      },
+      {
+        "id": "A7.3",
+        "text": "The team immediately engages with the guards, brawling in the corridor."
+      },
+      {
+        "id": "A7.4",
+        "text": "Amid the chaos, the club boss slips through, making a break for his office."
+      },
+      {
+        "id": "A7.5",
+        "text": "Seeing Muscle 2 lurking, the boss bolts for the back door."
+      },
+      {
+        "id": "A7.5 Cont",
+        "text": "Muscle 2 races after him, calling the crew to intercept before the boss escapes."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Boiling with anger, the naked man lunges at the team, fists swinging."
+      },
+      {
+        "id": "A4.6",
+        "text": "Enforcer shoves the man away, causing him to stumble and hit his head."
+      },
+      {
+        "id": "A4.6 Cont",
+        "text": "Realizing his neck is broken, Honey screams, alerting the club's security team."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Unfazed, the bartender tells the crew they're going nowhere while signaling for backup."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Concerned about their attitude, the bouncer tells the team to try somewhere else tonight."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

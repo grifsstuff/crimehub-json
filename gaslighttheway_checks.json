@@ -1,0 +1,606 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 1\nLooter 1",
+      "story": "Imitator #1 and Looter #1 demand immediate entry, citing building regulations.",
+      "roles": [
+        "Imitator1",
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 2",
+      "story": "Imitator #2 orders the couple to vacate the property ahead of a full investigation.",
+      "roles": [
+        "Imitator2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 3",
+      "story": "Imitator #3 flashes her ID card and smiles at the man.",
+      "roles": [
+        "Imitator3"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 3",
+      "story": "Looter #3 tries to guess the passcode using this information.",
+      "roles": [
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 3",
+      "story": "A warning light indicates that Looter #3 has one attempt remaining.",
+      "roles": [
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2N",
+    "point": {
+      "x": 1400,
+      "y": 500
+    },
+    "type": "note",
+    "data": {
+      "text": "Lose cans from rewards"
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2\nLooter 3",
+      "story": "Unable to find a way through, Looter #2 and Looter #3 resort to brute force.",
+      "roles": [
+        "Looter2",
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 2",
+      "story": "Imitator #2 tries to deceive the officer by claiming the thieves ran down the stairs.",
+      "roles": [
+        "Imitator2"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2572,
+      "y": 140
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Imitator #2 exits the building and rejoins the team to celebrate a successful caper.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 121,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 110,
+          "max": 133
+        },
+        "items": {
+          "Pixie Sticks": {
+            "id": 151,
+            "quantityMin": 14,
+            "quantityMax": 15,
+            "pools": {
+              "pool1": 26
+            }
+          },
+          "Can of Crocozade": {
+            "id": 987,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 10
+            }
+          },
+          "Can of Damp Valley": {
+            "id": 986,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 10
+            }
+          },
+          "Can of Goose Juice": {
+            "id": 985,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "pools": {
+              "pool2": 4
+            }
+          },
+          "Bottle of Moonshine": {
+            "id": 984,
+            "quantityMin": 1,
+            "quantityMax": 2,
+            "pools": {
+              "pool3": 26
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 2",
+      "story": "Imitator #2 warns them that their situation will get worse if they refuse to comply.",
+      "roles": [
+        "Imitator2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 1\nLooter 1",
+      "story": "Imitator #1 and Looter #1 tell her there's a serious risk of explosion.",
+      "roles": [
+        "Imitator1",
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The team hauls their injured crewmate away, leaving a chaotic scene in their wake.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 3",
+      "story": "Imitator #3 offers to deal with the issue discreetly, saving them from prosecution.",
+      "roles": [
+        "Imitator3"
+      ]
+    }
+  },
+  {
+    "id": "B8-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 3",
+      "story": "Looter #3 makes an educated guess based on the evidence available.",
+      "roles": [
+        "Looter3"
+      ]
+    }
+  },
+  {
+    "id": "B9S",
+    "point": {
+      "x": 1372,
+      "y": 760
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "With the law incoming, the team wastes no time fleeing to the elevators.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 74,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 66,
+          "max": 80
+        },
+        "items": {
+          "Can of Crocozade": {
+            "id": 987,
+            "quantityMin": 4,
+            "quantityMax": 4,
+            "samples": 3
+          },
+          "Can of Damp Valley": {
+            "id": 986,
+            "quantityMin": 6,
+            "quantityMax": 6,
+            "samples": 4
+          }
+        },
+        "itemsType": "singleRandom"
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With their plan for a stealthy heist in ruins, the team decides to withdraw.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Looter3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 2",
+      "story": "Imitator #2 tries to convince the cop he heard screams from within the penthouse.",
+      "roles": [
+        "Imitator2"
+      ]
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 1972,
+      "y": 365
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "With the cop distracted, Imitator #2 is free to join his teammates and escape.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 95,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 88,
+          "max": 103
+        },
+        "items": {
+          "Pixie Sticks": {
+            "id": 151,
+            "quantityMin": 14,
+            "quantityMax": 15,
+            "pools": {
+              "pool1": 11
+            }
+          },
+          "Can of Crocozade": {
+            "id": 987,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 5
+            }
+          },
+          "Can of Damp Valley": {
+            "id": 986,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 4
+            }
+          },
+          "Can of Goose Juice": {
+            "id": 985,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "pools": {
+              "pool2": 2
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The rest of the team escapes with their loot, leaving Imitator #2 to take the rap.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 114,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 102,
+          "max": 120
+        },
+        "items": {
+          "Pixie Sticks": {
+            "id": 151,
+            "quantityMin": 14,
+            "quantityMax": 15,
+            "pools": {
+              "pool1": 15
+            }
+          },
+          "Can of Damp Valley": {
+            "id": 986,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 5
+            }
+          },
+          "Bottle of Moonshine": {
+            "id": 984,
+            "quantityMin": 1,
+            "quantityMax": 2,
+            "pools": {
+              "pool3": 15
+            }
+          },
+          "Can of Crocozade": {
+            "id": 987,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 9
+            }
+          },
+          "Can of Goose Juice": {
+            "id": 985,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "pools": {
+              "pool2": 1
+            }
+          }
+        },
+        "itemsType": "multipleRandom",
+        "jail": [
+          "Imitator2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator 1\nLooter 1",
+      "story": "Imitator #1 and Looter #1 pound on the door, shouting that it's an emergency.",
+      "roles": [
+        "Imitator1",
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "B7S2",
+    "point": {
+      "x": 1672,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With Imitator #2 booked, the team’s celebration is muted as they flee with the loot.",
+      "outcome": "",
+      "notes": "Insufficient data, very few samples.",
+      "rewards": {
+        "money": 0,
+        "respect": 92,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 90,
+          "max": 94
+        },
+        "items": {
+          "Pixie Sticks": {
+            "id": 151,
+            "quantityMin": 14,
+            "quantityMax": 14,
+            "pools": {
+              "pool1": 2
+            }
+          },
+          "Can of Crocozade": {
+            "id": 987,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 1
+            }
+          },
+          "Can of Goose Juice": {
+            "id": 985,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "pools": {
+              "pool2": 1
+            }
+          }
+        },
+        "itemsType": "multipleRandom",
+        "jail": [
+          "Imitator2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B8F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Imitator #3 and Looter #3 are intercepted by the officers and arrested on the spot.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator3",
+          "Looter3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Having failed to get past a frail old lady, the team exits before things escalate.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

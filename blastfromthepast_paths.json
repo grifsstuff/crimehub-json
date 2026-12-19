@@ -1,0 +1,987 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Bypass the security team and blast your way into the mobster's vault."
+      },
+      {
+        "id": "A1",
+        "text": "After pulling up to the property, half the team exits the van while the rest stays hidden."
+      },
+      {
+        "id": "A1.1",
+        "text": "Engineer fakes an argument with the others about this being the wrong address."
+      },
+      {
+        "id": "A1.2",
+        "text": "A burly security guard emerges from her post and tells the team to leave."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The guard stops protesting and asks the team what they want."
+      },
+      {
+        "id": "A1.5",
+        "text": "Muscle strikes her with the gun's butt and the team hauls her into the van."
+      },
+      {
+        "id": "A2",
+        "text": "Hacker strips the guard with Picklock 1's help and dons her uniform."
+      },
+      {
+        "id": "A2.1",
+        "text": "Dressed the part, Hacker heads to the guard post to open the main entrance."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The security system detects the virus, updating itself in response to the intrusion."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Picklock 1's actions activate the building's security system, sounding an alarm."
+      },
+      {
+        "id": "A2.3",
+        "text": "A guard emerges to check on the source of the disturbance."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "The guard falls for the ruse and steps out, letting Picklock 1 wedge the door open."
+      },
+      {
+        "id": "A2.7",
+        "text": "The team ambushes the guard and kicks him to the floor until he's rendered unconscious."
+      },
+      {
+        "id": "A2.8",
+        "text": "Picklock 1 and Picklock 2 haul the guard to the van and dump him inside."
+      },
+      {
+        "id": "A3",
+        "text": "The team enters the property, remaining alert to danger."
+      },
+      {
+        "id": "A3 Cont",
+        "text": "Hacker checks the console to see if any alarms were triggered, finding nothing."
+      },
+      {
+        "id": "A3.1",
+        "text": "As the crew scales the staircase, a patrolling guard catches them unawares."
+      },
+      {
+        "id": "A3.2",
+        "text": "Muscle tackles the guard before he can react, securing his wrists with Zip Ties."
+      },
+      {
+        "id": "A3.3",
+        "text": "Spotting a second guard, they force him to drop to the floor at gunpoint."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Muscle struggles with the uncooperative guard and he breaks loose."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Paralyzed by fear, the guard allows the team to restrain him without further complaint."
+      },
+      {
+        "id": "A4",
+        "text": "Muscle finds the door to the vault locked, requiring a keycard to open."
+      },
+      {
+        "id": "A4 Cont",
+        "text": "Picklock 1 pats down the two guards to see if either has an access card."
+      },
+      {
+        "id": "A4.1",
+        "text": "In the second guard's pocket, he finds a keycard for the vault building."
+      },
+      {
+        "id": "A4.2",
+        "text": "Picklock 1 swipes the card in the card reader and the door slides open."
+      },
+      {
+        "id": "A4.2 Cont",
+        "text": "The team strolls through and gasps in awe as they reach the ancient vault."
+      },
+      {
+        "id": "A4.3",
+        "text": "Engineer examines the concrete frame around the vault, looking for weak spots."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The drill punches through the concrete easily, leaving a neat cylindrical hollow behind."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The team steps back and detonates the charge, making the vault door sag from its hinges."
+      },
+      {
+        "id": "A6",
+        "text": "With the locking bolts snapped from the weight, the team pulls the door open with ease."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "With Picklock 2 near deaf from the earlier blast, he can't hear the dial clicks."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "With a final turn, the safe cracks open."
+      },
+      {
+        "id": "A7",
+        "text": "Picklock 2 loots the safe of its contents, dumping the cash in a duffel bag."
+      },
+      {
+        "id": "A7.1",
+        "text": "Picklock 1 uses eenie, meenie, miny, moe to select the next safe to target."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "Picklock 1's keen ear has the safe unlocked in no time."
+      },
+      {
+        "id": "A8",
+        "text": "Stacks of cash are bundled into the team’s duffel bag, adding to their haul."
+      },
+      {
+        "id": "A8.1",
+        "text": "Meanwhile, a video call comes into the guard post inquiring about the sudden blast sound."
+      },
+      {
+        "id": "A8.2",
+        "text": "Hacker tries to bluff but is quickly exposed, triggering a lockdown procedure."
+      },
+      {
+        "id": "A8.3",
+        "text": "With the timer counting down, Hacker alerts the team, urging them to get out."
+      },
+      {
+        "id": "A8.4",
+        "text": "Engineer and Picklock 2 ignore the threat and begin cracking another safe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8-C1"
+  },
+  {
+    "id": "A8-C1F",
+    "origin": "A8-C1",
+    "stories": [
+      {
+        "id": "A8-C1F",
+        "text": "Hacker can't stop the lockdown as the timer races ominously toward zero."
+      },
+      {
+        "id": "A8.8",
+        "text": "Engineer and Picklock 2 give up and go to leave but are blocked by the bound guards."
+      },
+      {
+        "id": "A8.9",
+        "text": "Time running out, they desperately search for an alternative exit."
+      },
+      {
+        "id": "A8.10",
+        "text": "Engineer decks a guard and bolts but Picklock 2 is held up after being winded."
+      },
+      {
+        "id": "A8.11",
+        "text": "As Engineer exits, Picklock 2 struggles to keep up and is trapped by the lockdown."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A10S"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The guard manages to slap the gun away and land a punch on Muscle."
+      },
+      {
+        "id": "A1.3",
+        "text": "A brawl breaks out but the guard prevails and dashes toward her security post."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The guard escapes their grip and manages to send an alert message, calling for backup."
+      },
+      {
+        "id": "A1.4",
+        "text": "The team calls in its hacker to disable the alert attempt."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The alert is marked as a false alarm before any additional security personnel arrive."
+      },
+      {
+        "id": "A2",
+        "text": "Hacker strips the guard with Picklock 1's help and dons her uniform."
+      },
+      {
+        "id": "A2.1",
+        "text": "Dressed the part, Hacker heads to the guard post to open the main entrance."
+      },
+      {
+        "id": "A1.7",
+        "text": "The guard is beaten unconscious and thrown into the back of the team's van."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Engineer applies too much force and the core bit becomes wedged in the concrete."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "The drill is worked loose, allowing Engineer to finish boring the charge hole."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The team retreats and Bomber triggers the detonator but nothing happens."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Once more, the charge fails to detonate, frustration building within the team."
+      },
+      {
+        "id": "A5",
+        "text": "As they inspect the wiring again, the charge detonates in their faces!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Exploiting a vulnerability in the system, Hacker deactivates the entrance lock."
+      },
+      {
+        "id": "A3",
+        "text": "The team enters the property, remaining alert to danger."
+      },
+      {
+        "id": "A3 Cont",
+        "text": "Hacker checks the console to see if any alarms were triggered, finding nothing."
+      },
+      {
+        "id": "A3.1",
+        "text": "As the crew scales the staircase, a patrolling guard catches them unawares."
+      },
+      {
+        "id": "A3.2",
+        "text": "Muscle tackles the guard before he can react, securing his wrists with Zip Ties."
+      },
+      {
+        "id": "A3.3",
+        "text": "Spotting a second guard, they force him to drop to the floor at gunpoint."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The guard tries to resist but Muscle overpowers and restrains him."
+      },
+      {
+        "id": "A4",
+        "text": "Muscle finds the door to the vault locked, requiring a keycard to open."
+      },
+      {
+        "id": "A4 Cont",
+        "text": "Picklock 1 pats down the two guards to see if either has an access card."
+      },
+      {
+        "id": "A4.1",
+        "text": "In the second guard's pocket, he finds a keycard for the vault building."
+      },
+      {
+        "id": "A4.2",
+        "text": "Picklock 1 swipes the card in the card reader and the door slides open."
+      },
+      {
+        "id": "A4.2 Cont",
+        "text": "The team strolls through and gasps in awe as they reach the ancient vault."
+      },
+      {
+        "id": "A4.3",
+        "text": "Engineer examines the concrete frame around the vault, looking for weak spots."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "With a gratifying click, the safe creaks open, revealing huge stacks of cash."
+      },
+      {
+        "id": "A7",
+        "text": "Picklock 2 loots the safe of its contents, dumping the cash in a duffel bag."
+      },
+      {
+        "id": "A7.1",
+        "text": "Picklock 1 uses eenie, meenie, miny, moe to select the next safe to target."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Picklock 1's technique deserts her and the safe remains clamped shut."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "Despite their efforts, the safe continues to resist, its treasures out of reach."
+      },
+      {
+        "id": "B7.3",
+        "text": "Picklock 1 moves on to another safe, hoping for better luck."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "The safe refuses to budge, leaving Picklock 1 stumped."
+      },
+      {
+        "id": "B7.4",
+        "text": "Picklock 1 and Picklock 2 work together to tackle another safe."
+      },
+      {
+        "id": "B7.5",
+        "text": "This time, their efforts are successful and the steel door swings open."
+      },
+      {
+        "id": "B8.1",
+        "text": "The team wastes no time snatching up the piles of dusty cash."
+      },
+      {
+        "id": "B8.2",
+        "text": "Watching from the guard post, Hacker sees a vibration alert on the monitor."
+      },
+      {
+        "id": "B8.3",
+        "text": "Hacker fails to disable the alert, with a full building lockdown now imminent!"
+      },
+      {
+        "id": "B8.4",
+        "text": "Hacker calls the team to report the situation, telling them to haul ass."
+      },
+      {
+        "id": "B8.5",
+        "text": "As the team exits, a guard trips Engineer and traps him in a scissor hold!"
+      },
+      {
+        "id": "B8.6",
+        "text": "Several teammates rush to help, only to be trapped as the lockdown completes."
+      },
+      {
+        "id": "B8.6 Cont",
+        "text": "With the security door unbreachable, Bomber and Muscle slip away."
+      },
+      {
+        "id": "B8.7",
+        "text": "Seeing only two teammates exit, Hacker realizes the rest are locked inside."
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "B8-C1"
+  },
+  {
+    "id": "B8-C1F",
+    "origin": "B8-C1",
+    "stories": [
+      {
+        "id": "B8-C1F",
+        "text": "Hacker's hacking attempts fail, leaving half of the team trapped!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B8S2"
+  },
+  {
+    "id": "A8-C1P",
+    "origin": "A8-C1",
+    "stories": [
+      {
+        "id": "A8-C1P",
+        "text": "Hacker unlocks the nearby elevator to give the team a shorter route to the exit."
+      },
+      {
+        "id": "A8.5",
+        "text": "Engineer and Picklock 2 give up and go to leave but are held up by the security door."
+      },
+      {
+        "id": "A8.6",
+        "text": "As Engineer pulls out the keycard, the bound guards charge forward to block them."
+      },
+      {
+        "id": "A8.7",
+        "text": "Engineer and Picklock 2 wrestle past the guards, paving their way to freedom."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A9S"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The lock disengages, allowing Picklock 1 to step through the revolving doors."
+      },
+      {
+        "id": "A3",
+        "text": "The team enters the property, remaining alert to danger."
+      },
+      {
+        "id": "A3 Cont",
+        "text": "Hacker checks the console to see if any alarms were triggered, finding nothing."
+      },
+      {
+        "id": "A3.1",
+        "text": "As the crew scales the staircase, a patrolling guard catches them unawares."
+      },
+      {
+        "id": "A3.2",
+        "text": "Muscle tackles the guard before he can react, securing his wrists with Zip Ties."
+      },
+      {
+        "id": "A3.3",
+        "text": "Spotting a second guard, they force him to drop to the floor at gunpoint."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "The door springs open and Picklock 1 whoops with delight."
+      },
+      {
+        "id": "B8.2",
+        "text": "Watching from the guard post, Hacker sees a vibration alert on the monitor."
+      },
+      {
+        "id": "B8.3",
+        "text": "Hacker fails to disable the alert, with a full building lockdown now imminent!"
+      },
+      {
+        "id": "B8.4",
+        "text": "Hacker calls the team to report the situation, telling them to haul ass."
+      },
+      {
+        "id": "B8.5",
+        "text": "As the team exits, a guard trips Engineer and traps him in a scissor hold!"
+      },
+      {
+        "id": "B8.6",
+        "text": "Several teammates rush to help, only to be trapped as the lockdown completes."
+      },
+      {
+        "id": "B8.6 Cont",
+        "text": "With the security door unbreachable, Bomber and Muscle slip away."
+      },
+      {
+        "id": "B8.7",
+        "text": "Seeing only two teammates exit, Hacker realizes the rest are locked inside."
+      },
+      {
+        "id": "B8",
+        "text": "The safe is stripped bare as bundles of cash fill the gang's duffel bag."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B8-C1"
+  },
+  {
+    "id": "B8-C1P",
+    "origin": "B8-C1",
+    "stories": [
+      {
+        "id": "B8-C1P",
+        "text": "Hacker cracks the system, releasing the door and allowing the team to escape."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B8S1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Their efforts lack coordination, leaving the safe stubbornly locked shut."
+      },
+      {
+        "id": "A6.1",
+        "text": "With time slipping away, Picklock 2 turns his attention to another safe."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "With a reassuring clink, the safe unlocks and the door swings ajar."
+      },
+      {
+        "id": "B7",
+        "text": "The crew eagerly helps itself to the safe's valuable contents."
+      },
+      {
+        "id": "B7.2",
+        "text": "Picklock 1 scans the room and picks out another safe at random."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "A crunching noise reveals the mechanism is damaged, preventing the safe from opening."
+      },
+      {
+        "id": "B7.2",
+        "text": "Picklock 1 scans the room and picks out another safe at random."
+      },
+      {
+        "id": "B6.1",
+        "text": "Ever more frustrated, Picklock 2 proceeds to try and crack another safe."
+      },
+      {
+        "id": "B6.2",
+        "text": "This one opens easily, leaving Picklock 2 both relieved and annoyed."
+      },
+      {
+        "id": "B7.1",
+        "text": "Ready with a duffel bag, the team swiftly strips the safe of cash and valuables."
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "B7-C1"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "After fixing a loose wire, the charge is detonated, dropping the door on one side."
+      },
+      {
+        "id": "B6",
+        "text": "With its locking mechanism damaged, the vault door is easy to pull open."
+      },
+      {
+        "id": "B6 Cont",
+        "text": "With his hearing returning after the blast, Picklock 2 approaches one of the safes."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6-C1"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "They manage to intercept the guard, stopping her from alerting her colleagues."
+      },
+      {
+        "id": "A2",
+        "text": "Hacker strips the guard with Picklock 1's help and dons her uniform."
+      },
+      {
+        "id": "A2.1",
+        "text": "Dressed the part, Hacker heads to the guard post to open the main entrance."
+      },
+      {
+        "id": "A1.6",
+        "text": "The guard is subdued with punches before being tossed into the back of the van."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "In a combined effort, Picklock 2 and Picklock 1 manage to crack the safe."
+      },
+      {
+        "id": "A8",
+        "text": "Stacks of cash are bundled into the team’s duffel bag, adding to their haul."
+      },
+      {
+        "id": "A8.1",
+        "text": "Meanwhile, a video call comes into the guard post inquiring about the sudden blast sound."
+      },
+      {
+        "id": "A8.2",
+        "text": "Hacker tries to bluff but is quickly exposed, triggering a lockdown procedure."
+      },
+      {
+        "id": "A8.3",
+        "text": "With the timer counting down, Hacker alerts the team, urging them to get out."
+      },
+      {
+        "id": "A8.4",
+        "text": "Engineer and Picklock 2 ignore the threat and begin cracking another safe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The core bit remains stuck, preventing the vault from being breached."
+      },
+      {
+        "id": "A4.4",
+        "text": "The team begins to argue as it becomes clear the mission is a bust."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The guard feigns obedience before making a break for it."
+      },
+      {
+        "id": "A3.4",
+        "text": "In a moment of panic, Muscle fires upon the guard, blasting a hole in his back."
+      },
+      {
+        "id": "A3.5",
+        "text": "The team quickly searches the injured guard for his vault pass."
+      },
+      {
+        "id": "A3.6",
+        "text": "Amid the chaos, the other guard manages to call for backup on his radio."
+      },
+      {
+        "id": "A3.7",
+        "text": "Reinforcements quickly swarm in, sealing off the team's only exit!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Picklock 1's story fails to convince the guard, who draws his gun."
+      },
+      {
+        "id": "A2.4",
+        "text": "When he commands Picklock 1 to get down, his colleague in the van awakens."
+      },
+      {
+        "id": "A2.5",
+        "text": "As Muscle struggles to control her, the other guard rushes to investigate."
+      },
+      {
+        "id": "A2.6",
+        "text": "Upon seeing his battered friend escape, the guard becomes enraged."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Hacker can't halt the alert as the security team signals its imminent arrival."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

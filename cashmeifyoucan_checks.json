@@ -1,0 +1,505 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief #1 greets the guard, hoping to pass through without incident.",
+      "roles": [
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief #1 flashes his badge quickly, hoping the guard won't take a closer look.",
+      "roles": [
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief #2 tries the key on the first ATM.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief #1 takes the key and tries to unlock the second ATM.",
+      "roles": [
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief #1 tries to open up the ATM using a more careful technique.",
+      "roles": [
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "With the third ATM out of order, Thief #2 takes the key and approaches the next one.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief #1 snatches the key and attempts to unlock the ATM himself.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 2000,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1\nThief 2",
+      "story": "The crew finds the side entrance locked, so they try to kick it down.",
+      "roles": [
+        "Thief1",
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "With no way out, the crew is forced to give themselves up when the cops arrive.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief1",
+          "Thief2",
+          "Lookout"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief 1 snatches the key and attempts to unlock the ATM.",
+      "roles": [
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout",
+      "story": "Lookout distracts the manager with a sob story about needing a loan.",
+      "roles": [
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 curses, pulls the key out, and tries again.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team escapes with a large haul of pristine, unmarked cash.",
+      "outcome": "",
+      "rewards": {
+        "money": 1555062,
+        "respect": 43,
+        "moneyRange": {
+          "min": 1512000,
+          "max": 1593000
+        },
+        "respectRange": {
+          "min": 37,
+          "max": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 tries once more, this time with extreme force.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 2300,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout",
+      "story": "Lookout shifts into reverse, preparing to drive through the gate.",
+      "roles": [
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 2600,
+      "y": 597
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team successfully escapes with a bag full of cash.",
+      "outcome": "",
+      "rewards": {
+        "money": 1126944,
+        "respect": 32,
+        "moneyRange": {
+          "min": 998000,
+          "max": 1227000
+        },
+        "respectRange": {
+          "min": 29,
+          "max": 36
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 explains that Thief 1 has been taking Ozempic.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 2272,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "The team is held for questioning about the accident and the cash found in their hands.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief1",
+          "Thief2",
+          "Lookout"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4S",
+    "point": {
+      "x": 1672,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Lookout manages to drive the team away from the scene of the crime.",
+      "outcome": "",
+      "rewards": {
+        "money": 1341615,
+        "respect": 37,
+        "moneyRange": {
+          "min": 1315000,
+          "max": 1359000
+        },
+        "respectRange": {
+          "min": 29,
+          "max": 42
+        }
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "With no way to access the ATMs, the crew returns to the van and flees the scene.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 2",
+      "story": "Thief 2 suggests they try the business ATM to the rear of the bank.",
+      "roles": [
+        "Thief2"
+      ]
+    }
+  },
+  {
+    "id": "C1-C1",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief 1",
+      "story": "Thief 1 attempts to unlock the business ATM with the key.",
+      "roles": [
+        "Thief1"
+      ]
+    }
+  },
+  {
+    "id": "C1F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The crew dashes to the van empty-handed, escaping just before the bank is locked down.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The team escapes with a decent haul of pristine, unmarked cash.",
+      "outcome": "",
+      "rewards": {
+        "money": 1400076,
+        "respect": 39,
+        "moneyRange": {
+          "min": 1375000,
+          "max": 1439000
+        },
+        "respectRange": {
+          "min": 34,
+          "max": 44
+        }
+      }
+    }
+  },
+  {
+    "id": "C2S",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "The barrier is lifted and the team escapes with a reasonable amount of cash.",
+      "outcome": "",
+      "rewards": {
+        "money": 856800,
+        "respect": 26,
+        "moneyRange": {
+          "min": 814000,
+          "max": 888000
+        },
+        "respectRange": {
+          "min": 22,
+          "max": 29
+        }
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With no way out, the crew is forced to give themselves up when the cops arrive.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief1",
+          "Thief2",
+          "Lookout"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Before passing out, the guard launches a lockdown, forcing the team to abort the mission.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

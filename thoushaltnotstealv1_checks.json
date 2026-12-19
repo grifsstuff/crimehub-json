@@ -1,0 +1,642 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief",
+      "story": "Thief tries to steal cash from the plate as it passes.",
+      "roles": [
+        "Thief"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket attempts to palm some cash using a fake donation.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to secrete the cell phone inside the casket.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock",
+      "story": "Picklock tries to pick through the locked door.",
+      "roles": [
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock",
+      "story": "Picklock deploys his picks on the maintenance closet lock.",
+      "roles": [
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief",
+      "story": "Thief quietly searches the room for valuable loot.",
+      "roles": [
+        "Thief"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock",
+      "story": "Picklock tries to jam the lock shut to prevent them from being discovered.",
+      "roles": [
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to pickpocket some of the mourners while they are distracted.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket makes another play for the pockets of the grieving.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief\nPicklock",
+      "story": "Thief attempts to placate the pastor while Picklock creeps behind.",
+      "roles": [
+        "Thief",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A5-C4",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to cause a distraction to mask his escape.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket\nThief",
+      "story": "Pickpocket tries to pass the phone to Thief to let him take a shot.",
+      "roles": [
+        "Pickpocket",
+        "Thief"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief\nPicklock",
+      "story": "Thief dips into the alms room and starts searching while Picklock keeps watch.",
+      "roles": [
+        "Thief",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock",
+      "story": "Picklock tries to pick open the locked box.",
+      "roles": [
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 900,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief\nPicklock",
+      "story": "Thief hunts for a key while Picklock keeps trying.",
+      "roles": [
+        "Thief",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief",
+      "story": "Thief hunts more aggressively, pulling open cabinets and tossing aside boxes.",
+      "roles": [
+        "Thief"
+      ]
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief",
+      "story": "Thief tries to fight off Pastor Williams with anything he can find.",
+      "roles": [
+        "Thief"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock",
+      "story": "Picklock grabs the plate and tries to succeed where the others failed.",
+      "roles": [
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1300,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock\nThief",
+      "story": "Picklock holds the door while Thief hunts for a way out.",
+      "roles": [
+        "Picklock",
+        "Thief"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1600,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to dip into the woman's purse while comforting her.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1300,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Thief\nPicklock",
+      "story": "Thief holds the door as Picklock tries to unlock the entrance opposite.",
+      "roles": [
+        "Thief",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2300,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The crew escapes with an unholy haul of stolen cash, the gods the only witnesses to their crimes.",
+      "outcome": "",
+      "rewards": {
+        "money": 1318000,
+        "respect": 48,
+        "moneyRange": {
+          "min": 1284000,
+          "max": 1343000
+        },
+        "respectRange": {
+          "min": 43,
+          "max": 51
+        }
+      }
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 2300,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The team leaves the funeral with a clean getaway but a filthy conscience.",
+      "outcome": "",
+      "rewards": {
+        "money": 1120500,
+        "respect": 42,
+        "moneyRange": {
+          "min": 1067000,
+          "max": 1149000
+        },
+        "respectRange": {
+          "min": 38,
+          "max": 45
+        }
+      }
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 2300,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Pickpocket suffers severe injuries, but the others are blessed with good health and riches.",
+      "outcome": "",
+      "rewards": {
+        "money": 1081000,
+        "respect": 36,
+        "moneyRange": {
+          "min": 1043000,
+          "max": 1086000
+        },
+        "respectRange": {
+          "min": 34,
+          "max": 39
+        },
+        "hospital": [
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5S",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "The team leaves before the cops arrive, having already desecrated this solemn occasion.",
+      "outcome": "",
+      "rewards": {
+        "money": 1009000,
+        "respect": 31,
+        "moneyRange": {
+          "min": 962000,
+          "max": 1020000
+        },
+        "respectRange": {
+          "min": 29,
+          "max": 35
+        }
+      }
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 1900,
+      "y": 1197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "As the funeral concludes, the crew regroups by the entrance, their blasphemy paying dividends.",
+      "outcome": "",
+      "rewards": {
+        "money": 912000,
+        "respect": 28,
+        "moneyRange": {
+          "min": 866000,
+          "max": 926000
+        },
+        "respectRange": {
+          "min": 25,
+          "max": 31
+        }
+      }
+    }
+  },
+  {
+    "id": "B7S2",
+    "point": {
+      "x": 1572,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "Pickpocket is left writhing in agony as his crewmates take off with a small fortune.",
+      "outcome": "",
+      "rewards": {
+        "money": 734000,
+        "respect": 25,
+        "moneyRange": {
+          "min": 732000,
+          "max": 738000
+        },
+        "respectRange": {
+          "min": 21,
+          "max": 26
+        },
+        "hospital": [
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 872,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Pickpocket is the only one to escape justice, although he shall be judged in the afterlife.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief",
+          "Picklock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5F2",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Pickpocket writhes around the grave in agony, the crew's mission damned from the start.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Thief",
+          "Picklock",
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The cops are called and the pair are arrested as Pickpocket saunters off quietly.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief",
+          "Picklock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Thief is arrested soon after and is charged with molesting a corpse.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "When the pastor emerges covered in blood, Pickpocket senses it would be wise to leave.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Thief",
+          "Picklock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1272,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "When the cops show up soon after, Pickpocket realizes it's time to haul ass.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Thief",
+          "Picklock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1X",
+    "point": {
+      "x": 197,
+      "y": 800
+    },
+    "type": "unknown"
+  }
+]

@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Take out the power, secure the main display room, and steal the rare painting from the museum."
+      },
+      {
+        "id": "A1",
+        "text": "The team parks up near the museum's main entrance."
+      },
+      {
+        "id": "A1.1",
+        "text": "Muscle #1 and Muscle #2 enter on foot as the others drive around to the north side."
+      },
+      {
+        "id": "A1.2",
+        "text": "The pair make their way through the Museum, blending with the regular patrons."
+      },
+      {
+        "id": "A1.2 Cont",
+        "text": "Reaching the main display room, Muscle #1 and Muscle #2 scope out the security situation."
+      },
+      {
+        "id": "A1.3",
+        "text": "With the duo ready to strike, Muscle #1 heads to the window to signal the others."
+      },
+      {
+        "id": "A1.4",
+        "text": "The crew emerges from the vehicle, Engineer heading straight for the electrical junction."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Despite Engineer's interference, the museum's power remains stable."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "With a snip from the wire cutters, Engineer cuts the primary supply cable."
+      },
+      {
+        "id": "A2",
+        "text": "The museum is temporarily plunged into darkness, causing panic among the patrons."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The painting's guards are dropped in the dark with a flurry of punches."
+      },
+      {
+        "id": "A3",
+        "text": "As the emergency lights flicker on, a third guard sees what's happened and runs for help."
+      },
+      {
+        "id": "A3.1",
+        "text": "Muscle #1 and Muscle #2 clear the room and block the entrance while the others set up outside."
+      },
+      {
+        "id": "A3.2",
+        "text": "Outside, Looter #1 pulls the ladder from the van and sets it against the building."
+      },
+      {
+        "id": "A3.3",
+        "text": "Looter #2 grabs the circular saw and ascends carefully."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The guards prove surprisingly agile and fend off the crew's attack."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Looter #2 makes two vertical cuts through the window's metal frame."
+      },
+      {
+        "id": "A4",
+        "text": "The window frame is tilted inward, easing the intact pane out of its mounts."
+      },
+      {
+        "id": "A4.1",
+        "text": "Looter #2 climbs through the window, with the others following behind."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The angle grinder jams in the frame, forcing Looter #2 to wrench it free."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Looter #2 holds the angle grinder steady as it eats through the metal plinth."
+      },
+      {
+        "id": "A5",
+        "text": "Knowing the case will take time to breach, Muscle #1 and Looter #1 search the next room."
+      },
+      {
+        "id": "A5.1",
+        "text": "Within the Icons exhibition, Looter #1 locates a table case of valuable ancient sculptures."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Looter #2 pushes the angle grinder too hard and snaps the blade in two."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Looter #1 drives a shoulder under one edge and pops the hinge alignment out of place."
+      },
+      {
+        "id": "A6-R3",
+        "text": "Looter #1 loads eight Buddha Sculptures into his holdall."
+      },
+      {
+        "id": "A6",
+        "text": "Muscle #1 helps Looter #1 haul the loot to the window while Looter #2 continues to work."
+      },
+      {
+        "id": "A6.1",
+        "text": "Muscle #2 spots a team of guards coming and pulls out the floor cleaner."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Looter #1 tries to pry the case lid open, but it won't budge."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Using a metal rope stanchion, Muscle #1 destroys the case door."
+      },
+      {
+        "id": "A6-R3",
+        "text": "Looter #1 loads eight Buddha Sculptures into his holdall."
+      },
+      {
+        "id": "A6",
+        "text": "Muscle #1 helps Looter #1 haul the loot to the window while Looter #2 continues to work."
+      },
+      {
+        "id": "A6.1",
+        "text": "Muscle #2 spots a team of guards coming and pulls out the floor cleaner."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Muscle #1 shoves the case over, shattering it completely and destroying the contents."
+      },
+      {
+        "id": "A5.2",
+        "text": "The noise startles Looter #2, who inadvertently cuts straight through the precious painting."
+      },
+      {
+        "id": "A5.3",
+        "text": "Frustrated, the team decides to loot another room, moving to the Religious Texts exhibition."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "The blade snaps, causing Looter #1 to scream out in frustration."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "The grinder makes short work of the frame, allowing Looter #1 to remove the glass."
+      },
+      {
+        "id": "B5-R1",
+        "text": "Two copies of the Companion Script by Ali are taken."
+      },
+      {
+        "id": "B6",
+        "text": "Looter #2 sees some exciting weaponry in the History of Warfare room and dashes in."
+      },
+      {
+        "id": "B6.1",
+        "text": "Scrutinizing the loot, Looter #2 notices the best stuff is kept behind a glass screen."
+      },
+      {
+        "id": "B6.2",
+        "text": "Engineer is called over to help look for a way inside."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "Looter #1's attempts to shunt the case lid off its hinges fail miserably."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C3"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "Looter #1 finds a maintenance panel beneath the case and pries it open with his fingers."
+      },
+      {
+        "id": "B5-R1",
+        "text": "Two copies of the Companion Script by Ali are taken."
+      },
+      {
+        "id": "B6",
+        "text": "Looter #2 sees some exciting weaponry in the History of Warfare room and dashes in."
+      },
+      {
+        "id": "B6.1",
+        "text": "Scrutinizing the loot, Looter #2 notices the best stuff is kept behind a glass screen."
+      },
+      {
+        "id": "B6.2",
+        "text": "Engineer is called over to help look for a way inside."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "Engineer removes a panel and unlocks the mechanism, letting the glass retract downward."
+      },
+      {
+        "id": "B6-R1",
+        "text": "Looter #2 climbs in and pulls out a fine Naval Cutlass."
+      },
+      {
+        "id": "B7",
+        "text": "Looter #1 helps Looter #2 to pile their haul by the window."
+      },
+      {
+        "id": "B7.1",
+        "text": "Four security guards storm the room, forcing Muscle #1 and Muscle #2 into action."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "After removing a panel, Engineer finds the lock is too complicated to bypass quickly."
+      },
+      {
+        "id": "B6.3",
+        "text": "Next to the wall display is a cabinet containing some ancient armor."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "Muscle #1 and Muscle #2 dominate the guards, beating them all unconscious."
+      },
+      {
+        "id": "B8",
+        "text": "Muscle #2 grabs a guard's radio and screams that the thieves are heading to the plushie wing."
+      },
+      {
+        "id": "B8.1",
+        "text": "With the authorities diverted, Muscle #1 and Muscle #2 climb down to escape."
+      },
+      {
+        "id": "B8.2",
+        "text": "The spool of razor wire is quickly deployed across the road to hinder their pursuers."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "The pair take a severe beating and are pushed back toward the others."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The grinder kicks back, throwing Looter #2 from the ladder."
+      },
+      {
+        "id": "A3.4",
+        "text": "Looter #1 is sliced open by the grinder while trying to soften Looter #2's fall."
+      },
+      {
+        "id": "A3.5",
+        "text": "Muscle #1 and Muscle #2 witness the grisly scene from above and realize the mission is over."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3F"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "This time, the angle grinder churns through the window's metal frame with ease."
+      },
+      {
+        "id": "A4",
+        "text": "The window frame is tilted inward, easing the intact pane out of its mounts."
+      },
+      {
+        "id": "A4.1",
+        "text": "Looter #2 climbs through the window, with the others following behind."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Failing to notice the slippery surface, the guards slip as they round the corner."
+      },
+      {
+        "id": "A7",
+        "text": "Muscle #1 and Muscle #2 batter the guards as they squirm around on the floor."
+      },
+      {
+        "id": "A7.1",
+        "text": "Looter #2 whoops with delight as the main display finally cracks."
+      },
+      {
+        "id": "A7-R1",
+        "text": "The heavy glass pane tumbles aside, allowing Looter #2 to pull out the valuable painting."
+      },
+      {
+        "id": "A7.2",
+        "text": "The painting is carefully lowered down the ladder as the crew exits the museum."
+      },
+      {
+        "id": "A7.3",
+        "text": "As the police sirens draw near, Muscle #1 grabs the razor wire from the back of the van."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Muscle #2 takes too long prepping the floor and the guards notice the trap."
+      },
+      {
+        "id": "A6.2",
+        "text": "The security team inches past the slippery patch and confronts the crew with violent force."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C6-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Engineer is almost clipped by a car as the razor wire is snagged by a passing truck."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "Muscle #1 holds the wire steady as Engineer drags it into position."
+      },
+      {
+        "id": "A8",
+        "text": "The wire is secured between two streetlights before the pair return to the vehicle."
+      },
+      {
+        "id": "A8.1",
+        "text": "Unable to stop in time, two motorcycle cops are sliced in half as they speed toward the team."
+      },
+      {
+        "id": "A8.2",
+        "text": "The wire shreds the tires of the incoming cop cars, leaving the crew free to escape."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "The police officers are beaten, but some of the sculptures are damaged in the melee."
+      },
+      {
+        "id": "A8.3",
+        "text": "Looter #1 loads the surviving statues into the van with the painting and climbs aboard."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S2"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "Muscle #2 takes a bullet as Muscle #1 rushes back to the van."
+      },
+      {
+        "id": "A7.4",
+        "text": "Sensing the team needs a diversion, Looter #2 emerges brandishing the angle grinder."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C3"
+  },
+  {
+    "id": "C6-C1P",
+    "origin": "C6-C1",
+    "stories": [
+      {
+        "id": "C6-C1P",
+        "text": "Despite overwhelming odds, the duo fend off the security team."
+      },
+      {
+        "id": "C6.1",
+        "text": "As the case is breached, the others smuggle the painting out of the window."
+      },
+      {
+        "id": "C6.2",
+        "text": "Looter #2 tosses the statues down in a hurry, shattering the whole collection."
+      },
+      {
+        "id": "C6.3",
+        "text": "As Muscle #1 and Muscle #2 are finally overcome, the others rush to the escape vehicle."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C6S"
+  },
+  {
+    "id": "C6-C1F",
+    "origin": "C6-C1",
+    "stories": [
+      {
+        "id": "C6-C1F",
+        "text": "The force of numbers proves too much for the pair, and they are beaten down to the floor."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C6-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "On the second attempt, Looter #2 starts to bite smoothly through the metal plinth."
+      },
+      {
+        "id": "A5",
+        "text": "Knowing the case will take time to breach, Muscle #1 and Looter #1 search the next room."
+      },
+      {
+        "id": "A5.1",
+        "text": "Within the Icons exhibition, Looter #1 locates a table case of valuable ancient sculptures."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The toughened glass resists Looter #2's attempt to cut through it."
+      },
+      {
+        "id": "A4.2",
+        "text": "Recognizing the futility of the situation, Engineer declares the case unbreachable."
+      },
+      {
+        "id": "A4.3",
+        "text": "The looters give up on the main prize and head to the Religious Texts exhibition."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C1"
+  },
+  {
+    "id": "C6-C2F",
+    "origin": "C6-C2",
+    "stories": [
+      {
+        "id": "C6-C2F",
+        "text": "A guard sidesteps Looter #2 and snatches the grinder from his grasp to defuse the threat."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "C6F"
+  },
+  {
+    "id": "C6-C2P",
+    "origin": "C6-C2",
+    "stories": [
+      {
+        "id": "C6-C2P",
+        "text": "Looter #2's aggressive stance lets Muscle #1 and Muscle #2 counterattack the guards."
+      },
+      {
+        "id": "C6.1",
+        "text": "As the case is breached, the others smuggle the painting out of the window."
+      },
+      {
+        "id": "C6.2",
+        "text": "Looter #2 tosses the statues down in a hurry, shattering the whole collection."
+      },
+      {
+        "id": "C6.3",
+        "text": "As Muscle #1 and Muscle #2 are finally overcome, the others rush to the escape vehicle."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "C6S"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Several cartridge fuses are disconnected from their holders and tossed aside."
+      },
+      {
+        "id": "A2",
+        "text": "The museum is temporarily plunged into darkness, causing panic among the patrons."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The cartridges refuse to budge, each one fixed in place with a security bracket."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The load indicator on the service panel drops to nothing as the electricity supply goes dead."
+      },
+      {
+        "id": "A2",
+        "text": "The museum is temporarily plunged into darkness, causing panic among the patrons."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Engineer inadvertently touches a live wire and is flung back toward the road."
+      },
+      {
+        "id": "A1.5",
+        "text": "As Engineer spasms uncontrollably, his teammates drag him to safety"
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1F"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Their plan fails, with neither guard subdued by the time the emergency lights flicker on."
+      },
+      {
+        "id": "A2.1",
+        "text": "Seeing the fight underway, the third guard runs over to aid her colleagues."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The first guard's head is smashed against the display case, the second choked out in a headlock."
+      },
+      {
+        "id": "A3",
+        "text": "As the emergency lights flicker on, a third guard sees what's happened and runs for help."
+      },
+      {
+        "id": "A3.1",
+        "text": "Muscle #1 and Muscle #2 clear the room and block the entrance while the others set up outside."
+      },
+      {
+        "id": "A3.2",
+        "text": "Outside, Looter #1 pulls the ladder from the van and sets it against the building."
+      },
+      {
+        "id": "A3.3",
+        "text": "Looter #2 grabs the circular saw and ascends carefully."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A7-C3F",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3F",
+        "text": "The pair are quickly subdued, and more cops arrive to box in the escape vehicle."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "left",
+    "target": "A7F"
+  },
+  {
+    "id": "A7-C3P",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3P",
+        "text": "Muscle #1 ambushes the cops while they are distracted by Looter #2's lunatic behavior."
+      },
+      {
+        "id": "A8.4",
+        "text": "The second officer makes it to the van and swipes the valuable statues."
+      },
+      {
+        "id": "A8.5",
+        "text": "Looter #2 and Muscle #1 are put down with Taser strikes, so the others decide to flee."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S3"
+  },
+  {
+    "id": "B7-C2F",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2F",
+        "text": "The guards continue to encroach on the team, backing them into the main display room."
+      },
+      {
+        "id": "B7.4",
+        "text": "Muscle #1 tells Looter #1 and Looter #2 to go while he will stay and fight."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7-C3"
+  },
+  {
+    "id": "B7-C2P",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2P",
+        "text": "The combined effort of all four teammates helps to keep the security guards at bay."
+      },
+      {
+        "id": "B8",
+        "text": "Muscle #2 grabs a guard's radio and screams that the thieves are heading to the plushie wing."
+      },
+      {
+        "id": "B8.1",
+        "text": "With the authorities diverted, Muscle #1 and Muscle #2 climb down to escape."
+      },
+      {
+        "id": "B8.2",
+        "text": "The spool of razor wire is quickly deployed across the road to hinder their pursuers."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Try as they might, the cabinet's doors will not budge, their fixings made of strong metal."
+      },
+      {
+        "id": "B6.4",
+        "text": "The pair move on, spotting a table case displaying some brutal medieval weaponry."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C3"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "With Looter #1 bracing the cabinet, Looter #2 is able to wrench one of the doors open."
+      },
+      {
+        "id": "B6-R2",
+        "text": "Four medieval helmets are extracted in pristine condition."
+      },
+      {
+        "id": "B6.7",
+        "text": "With more prizes secured, Looter #1 and Looter #2 take their loot back toward the window."
+      },
+      {
+        "id": "B7.2",
+        "text": "Muscle #1 and Muscle #2 follow, keeping watch for any trouble."
+      },
+      {
+        "id": "B7.3",
+        "text": "As the loot is passed down to Engineer, a large team of security guards surprises the crew."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C3"
+  },
+  {
+    "id": "B6-C3F",
+    "origin": "B6-C3",
+    "stories": [
+      {
+        "id": "B6-C3F",
+        "text": "The case lid proves too tough to crack, leaving the duo empty-handed once more."
+      },
+      {
+        "id": "B6.5",
+        "text": "Muscle #1 walks over to help, branding the pair pathetic and weak."
+      },
+      {
+        "id": "B6.6",
+        "text": "Left alone, Muscle #2 is hit with an ambush by the museum's security team."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6F"
+  },
+  {
+    "id": "B6-C3P",
+    "origin": "B6-C3",
+    "stories": [
+      {
+        "id": "B6-C3P",
+        "text": "Using brute force, the case lid is wrenched aside, allowing them to access the contents."
+      },
+      {
+        "id": "B6-R3",
+        "text": "Five fearsome-looking flails are pilfered."
+      },
+      {
+        "id": "B6.8",
+        "text": "Looter #1 and Looter #2 start taking the loot through to the main display room."
+      },
+      {
+        "id": "B7.2",
+        "text": "Muscle #1 and Muscle #2 follow, keeping watch for any trouble."
+      },
+      {
+        "id": "B7.3",
+        "text": "As the loot is passed down to Engineer, a large team of security guards surprises the crew."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C3"
+  },
+  {
+    "id": "B7-C3F",
+    "origin": "B7-C3",
+    "stories": [
+      {
+        "id": "B7-C3F",
+        "text": "The case proves too heavy for the pair to move and they are quickly overpowered."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7F"
+  },
+  {
+    "id": "B7-C3P",
+    "origin": "B7-C3",
+    "stories": [
+      {
+        "id": "B7-C3P",
+        "text": "The case is pulled over by the doorway, slowing the guards' progress."
+      },
+      {
+        "id": "B8.3",
+        "text": "Muscle #1 and Muscle #2 rush to the window while the guards kick through the obstruction."
+      },
+      {
+        "id": "B8.3 Cont",
+        "text": "Reaching the street, they grab the razor wire to try and block the road."
+      },
+      {
+        "id": "B8.4",
+        "text": "The others are told to leave as Muscle #1 and Muscle #2 set a trap for the cops."
+      },
+      {
+        "id": "B8.5",
+        "text": "Seeing the razor wire, the cops screech to a halt by the museum."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S2"
+  },
+  {
+    "id": "B5-C3P",
+    "origin": "B5-C3",
+    "stories": [
+      {
+        "id": "B5-C3P",
+        "text": "Looter #1 splits the frame in two, allowing him to remove the front panel."
+      },
+      {
+        "id": "B5-R1",
+        "text": "Two copies of the Companion Script by Ali are taken."
+      },
+      {
+        "id": "B6",
+        "text": "Looter #2 sees some exciting weaponry in the History of Warfare room and dashes in."
+      },
+      {
+        "id": "B6.1",
+        "text": "Scrutinizing the loot, Looter #2 notices the best stuff is kept behind a glass screen."
+      },
+      {
+        "id": "B6.2",
+        "text": "Engineer is called over to help look for a way inside."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C3F",
+    "origin": "B5-C3",
+    "stories": [
+      {
+        "id": "B5-C3F",
+        "text": "The blade hits the glass and splits, a chunk flying off and striking Looter #1 in the face."
+      },
+      {
+        "id": "B5.1",
+        "text": "Looter #2 rushes over to help his stricken colleague as the others stand watch."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5F"
+  }
+]

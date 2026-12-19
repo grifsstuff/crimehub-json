@@ -1,0 +1,579 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie reports a carjacking and slips in the code phrase \"goose chase.\"",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator avoids the question, promising it'll be returned in its current state.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator threatens to expose the captain's corrupt nature if he doesn’t comply.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "The captain's family is threatened, Negotiator insisting he'd make them suffer.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "The officer asks if they have authority to be here. Imitator flashes their badge.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator says they've been undercover, smiling sarcastically.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie throws the phone to the ground and stomps on it as hard as he can.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator picks up the phone and starts bashing it against a nearby dumpster.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator stalls the curious cop with a convoluted explanation.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1672,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "The entire team is arrested, the mission having been a complete and utter failure.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Techie",
+          "Negotiator",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator repeats the story, emphasizing \"goose chase.”",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator says it would be risky for the captain to tamper with the cell phone.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie quickly punches in the phone's security code.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A8-C1",
+    "point": {
+      "x": 2300,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator tries to convince the officer they got lost on their way out.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2272,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Techie and Negotiator flee, somehow managing to avoid being shot.",
+      "outcome": "Good End #4",
+      "rewards": {
+        "money": 9396944,
+        "respect": 67,
+        "moneyRange": {
+          "min": 8919000,
+          "max": 9941000
+        },
+        "respectRange": {
+          "min": 49,
+          "max": 79
+        },
+        "hospital": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie reveals he has been recording the conversation on his cell phone.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 2000,
+      "y": 797
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "With the task complete, the crew manages a clean getaway without raising any suspicion.",
+      "outcome": "",
+      "rewards": {
+        "money": 8400846,
+        "respect": 60,
+        "moneyRange": {
+          "min": 7849000,
+          "max": 8904000
+        },
+        "respectRange": {
+          "min": 48,
+          "max": 68
+        }
+      }
+    }
+  },
+  {
+    "id": "A8S1",
+    "point": {
+      "x": 2600,
+      "y": 597
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "With the phone destroyed, the team departs, having saved their client from prosecution.",
+      "outcome": "",
+      "rewards": {
+        "money": 10507523,
+        "respect": 72,
+        "moneyRange": {
+          "min": 9999000,
+          "max": 11048000
+        },
+        "respectRange": {
+          "min": 46,
+          "max": 90
+        }
+      }
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Imitator innocently claims they were lost. Negotiator flashes her badge.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The rest of the team escapes, leaving Negotiator to face the consequences.",
+      "outcome": "",
+      "rewards": {
+        "money": 10118916,
+        "respect": 85,
+        "moneyRange": {
+          "min": 8627000,
+          "max": 12083000
+        },
+        "respectRange": {
+          "min": 56,
+          "max": 102
+        },
+        "jail": [
+          "Negotiator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The team is arrested for trespassing. The captain denies all knowledge of their deal.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Techie",
+          "Negotiator",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator shows his badge and demands entry to the evidence locker.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 500,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator interjects, insisting it's a matter of life and death.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie\nNegotiator",
+      "story": "Techie and Negotiator try to distract the technician.",
+      "roles": [
+        "Techie",
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Imitator is arrested for impersonating a police officer while the others escape.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With no way out, the team is arrested, bringing its mission to an abrupt end.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Techie",
+          "Negotiator",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 472,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The team is arrested for trespassing, completely failing in their mission.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Techie",
+          "Negotiator",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "With the evidence destroyed, the team has helped the client avoid prosecution.",
+      "outcome": "",
+      "rewards": {
+        "money": 7499500,
+        "respect": 40,
+        "moneyRange": {
+          "min": 7210000,
+          "max": 7637000
+        },
+        "respectRange": {
+          "min": 30,
+          "max": 52
+        }
+      }
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The cell phone is returned to the captain and the team exits, its mission complete.",
+      "outcome": "",
+      "rewards": {
+        "money": 12990583,
+        "respect": 91,
+        "moneyRange": {
+          "min": 12179000,
+          "max": 13449000
+        },
+        "respectRange": {
+          "min": 57,
+          "max": 112
+        }
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The team exits the police station to avoid attracting any further suspicion.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

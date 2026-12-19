@@ -1,0 +1,584 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator\nCat Burglar",
+      "story": "As he reaches his car, Interrogator and Cat Burglar attempt a quiet takedown.",
+      "roles": [
+        "Interrogator",
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator produces a cigar cutter and slides it gently over the manager's index finger.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar",
+      "story": "The front entrance is guarded, so Cat Burglar searches for an alternative way in.",
+      "roles": [
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 950,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator urges the manager to cooperate and follow his lead.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Reviver",
+      "story": "Reviver warns of the contamination risks, using medical jargon to rattle the guard.",
+      "roles": [
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Reviver",
+      "story": "Reviver pivots, asking if the guard has experienced any odd symptoms lately.",
+      "roles": [
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker\nCat Burglar",
+      "story": "Hacker and Cat Burglar scour the office for intel on the nuclear convoy.",
+      "roles": [
+        "Hacker",
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 1672,
+      "y": 1022
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "With the convoy’s weaknesses exposed, the next phase of their explosive plan can begin.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Gone Fission"
+      }
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Using a stealth virus, Hacker tries to access the secure server.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Reviver",
+      "story": "Reviver approaches and tries to ease his anxiety.",
+      "roles": [
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker\nReviver",
+      "story": "Hacker and Reviver intercept the manager as he tries to escape.",
+      "roles": [
+        "Hacker",
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "B4-C3",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator\nReviver",
+      "story": "Interrogator and Reviver reassure the manager he'll live if he complies.",
+      "roles": [
+        "Interrogator",
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1400,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker\nCat Burglar",
+      "story": "The Port Authority manager is brought in to aid Hacker and Cat Burglar's search.",
+      "roles": [
+        "Hacker",
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Reviver",
+      "story": "Reviver curses Interrogator's overexuberance and tries to revive the manager.",
+      "roles": [
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Reviver",
+      "story": "Detecting no pulse, Reviver uses the battery to shock him back to life.",
+      "roles": [
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "With their comrades unreachable, the others retreat, realizing things have gone badly wrong.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "CatBurglar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator pulls the manager's pants down, threatening to amputate something more valuable.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker attempts to spoof the requested credentials and unlock the file.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator tells the manager to go outside and reassure the guard, or both of them will die.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2272,
+      "y": 222
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Having secured the convoy intel, the crew departs the docks in a buoyant mood.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Gone Fission"
+      }
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Cat Burglar",
+      "story": "Seeing another terminal in a locked room, Cat Burglar tries to find a way inside.",
+      "roles": [
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker\nCat Burglar",
+      "story": "Once the guard has swept the area, Hacker and Cat Burglar try to find another way in.",
+      "roles": [
+        "Hacker",
+        "CatBurglar"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker\nReviver",
+      "story": "Lurking nearby, Reviver prepares to take out the guard as Hacker distracts him.",
+      "roles": [
+        "Hacker",
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The rest of the crew scrambles for the exit, leaving Reviver to take the rap.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Reviver"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With all his teammates either brained or detained, Interrogator calls off the mission.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "CatBurglar"
+        ],
+        "hospital": [
+          "Reviver"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator\nReviver",
+      "story": "As he reaches for his gun, Interrogator and Reviver decide to bum-rush the guard.",
+      "roles": [
+        "Interrogator",
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2272,
+      "y": 422
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Intel secured, the crew escapes the docks, phase one of their grand plan now complete.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Gone Fission"
+      }
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Reviver",
+      "story": "Reviver tries to reset the manager's jaw so Interrogator can interrogate him.",
+      "roles": [
+        "Reviver"
+      ]
+    }
+  },
+  {
+    "id": "A7F",
+    "point": {
+      "x": 1972,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "The rest of the crew is arrested on charges of trespassing and torture.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Interrogator",
+          "Hacker"
+        ],
+        "jail": [
+          "Reviver",
+          "CatBurglar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "With their only lead unable to speak, the crew panics and pulls the plug on the mission.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The others are arrested and hit with charges of torture and trespassing.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Interrogator",
+          "Reviver"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1372,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The guard calls for backup, and the crew is charged with trespassing and torture.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Interrogator",
+          "Hacker",
+          "Reviver",
+          "CatBurglar"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Noticing the guard activity, Interrogator and Reviver slink off, the mission a bust.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "CatBurglar"
+        ]
+      }
+    }
+  }
+]

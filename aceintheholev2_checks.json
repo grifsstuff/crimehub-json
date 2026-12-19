@@ -1,0 +1,957 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator explains he's been sent to help out because they’re short-staffed.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 200,
+      "y": 1100
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #2 follows the guard into the bathroom, ready to take him out.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 500,
+      "y": 1100
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to hack the sensor grid to simulate an intruder inside the vault.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B3-C2",
+    "point": {
+      "x": 500,
+      "y": 1300
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker launches a focused buffer overflow attack to bypass the firewall.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 800,
+      "y": 1100
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 rush the vault entrance, hoping to overwhelm the guards.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1100,
+      "y": 1100
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver swerves into the vehicle's path, trying to force a collision.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1500,
+      "y": 1100
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to access the casino's payout system to cause another distraction.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 1800,
+      "y": 1072
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "Drenched in blood, the team escape with the loot, having made the best of a bad hand.",
+      "outcome": "",
+      "rewards": {
+        "money": 438276375,
+        "respect": 750,
+        "moneyRange": {
+          "min": 425865000,
+          "max": 452295000
+        },
+        "respectRange": {
+          "min": 682,
+          "max": 825
+        },
+        "items": {},
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1500,
+      "y": 1300
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries again, using an admin spoof to make the access appear legitimate.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 follows the guard, leading him straight into Muscle #2's ambush.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker executes a script that mimics human movement patterns in the vault.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to find a backdoor to force-activate the motion detection grid.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker bombards the error handler with corrupted packets to try and overload it.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Hearing the commotion, the others wisely decide to abandon their teammates to avoid trouble.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 storm the vault and try to surprise the guards.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver attempts to ram the vehicle to delay the security team’s arrival.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to trigger a fire alarm to lock the elevators and delay Gravestone.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator pleads for calm, inviting the guards to inspect her cart.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2500,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The crew climbs in and pulls away, having taken the jackpot without ever placing a bet.",
+      "outcome": "",
+      "rewards": {
+        "money": 562692618,
+        "respect": 951,
+        "moneyRange": {
+          "min": 514395000,
+          "max": 579525000
+        },
+        "respectRange": {
+          "min": 809,
+          "max": 1034
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator tries to delay the guard by blocking his path with the cart.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nMuscle 2",
+      "story": "Imitator grabs him from behind as Muscle #2 rushes over to help.",
+      "roles": [
+        "Imitator",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "As the Gravestone van pulls up, Driver revs the engine and prepares to ram it again.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "With the guards distracted, Muscle #1 and Muscle #2 leap out of the cart to strike.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 2500,
+      "y": 372
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Pressured by gunfire, the crew grabs what they can and makes a quick getaway.",
+      "outcome": "",
+      "rewards": {
+        "money": 450918600,
+        "respect": 838,
+        "moneyRange": {
+          "min": 410089000,
+          "max": 463992000
+        },
+        "respectRange": {
+          "min": 763,
+          "max": 930
+        },
+        "items": {},
+        "hospital": [
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #2 recovers and tries to help Muscle #1 wrestle the guard into submission.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "C6-C1",
+    "point": {
+      "x": 2200,
+      "y": 900
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "As Gravestone enter, Imitator pretends to have been caught by the casino guards.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "C7-C1",
+    "point": {
+      "x": 2800,
+      "y": 900
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Waiting for the right moment, Muscle #1 and Muscle #2 prepare their ambush.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "C8S",
+    "point": {
+      "x": 3100,
+      "y": 897
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With Gravestone in pursuit, they load the van and cash out before the tables turn.",
+      "outcome": "",
+      "rewards": {
+        "money": 383018850,
+        "respect": 562,
+        "moneyRange": {
+          "min": 349466000,
+          "max": 394206000
+        },
+        "respectRange": {
+          "min": 509,
+          "max": 660
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle #2 gets to his feet and tries to help Muscle #1 get free.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Imitator retreats and the heist is abandoned before further casualties are incurred.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C6-C2",
+    "point": {
+      "x": 2200,
+      "y": 1100
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nMuscle 2",
+      "story": "Muscle #2 exposes the stolen cash and punches Imitator to prove their story.",
+      "roles": [
+        "Imitator",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "C9S",
+    "point": {
+      "x": 2500,
+      "y": 1072
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "They rendezvous at the vehicle and escape, sacrificing Imitator for a lighter haul.",
+      "outcome": "",
+      "rewards": {
+        "money": 338898930,
+        "respect": 374,
+        "moneyRange": {
+          "min": 325592000,
+          "max": 347707000
+        },
+        "respectRange": {
+          "min": 339,
+          "max": 414
+        },
+        "items": {},
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 472,
+      "y": 1500
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "The heist attempt ends with a win for the house and the crew destined for jail.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver backs away and revs the engine as bullets pepper the windshield.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "B2-C2",
+    "point": {
+      "x": 200,
+      "y": 1300
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 drag the guard into a stall and try to overpower him.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 172,
+      "y": 1500
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "The heist ends in failure as three team members fall while the others cut their losses.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A10S",
+    "point": {
+      "x": 2172,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team jumps into the van and escapes, leaving behind a cart of bloodstained cash.",
+      "outcome": "",
+      "rewards": {
+        "money": 416313794,
+        "respect": 674,
+        "moneyRange": {
+          "min": 394373000,
+          "max": 428101000
+        },
+        "respectRange": {
+          "min": 600,
+          "max": 722
+        },
+        "items": {},
+        "hospital": [
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1100,
+      "y": 1300
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Out of desperation, Driver tries to run the security team over.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "D6-C1",
+    "point": {
+      "x": 1300,
+      "y": 1700
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries to access the casino's payout system to cause a distraction.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "D6-C2",
+    "point": {
+      "x": 1300,
+      "y": 1900
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker tries again, using an admin spoof to make the access appear legitimate.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "D7S",
+    "point": {
+      "x": 1600,
+      "y": 1672
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #7",
+      "story": "Bloodied but unbeaten, the crew escapes with the score, having overcome the odds to succeed.",
+      "outcome": "",
+      "rewards": {
+        "money": 360558125,
+        "respect": 479,
+        "moneyRange": {
+          "min": 350097000,
+          "max": 371111000
+        },
+        "respectRange": {
+          "min": 419,
+          "max": 517
+        },
+        "items": {},
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "D6F",
+    "point": {
+      "x": 1272,
+      "y": 2100
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #11",
+      "story": "Surrounded by armed operatives, the crew is forced to surrender, their luck having run out.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C6F",
+    "point": {
+      "x": 2172,
+      "y": 1300
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "As the trio is taken into custody, the others flee, a bad hand forcing them to fold.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 800,
+      "y": 1300
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle #1 desperately tries to catch the guard before he locks the vault.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "C7F",
+    "point": {
+      "x": 2772,
+      "y": 1100
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "With his teammates downed, Imitator is left to face arrest as others pull out.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Muscle1",
+          "Muscle2"
+        ],
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1472,
+      "y": 1500
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #10",
+      "story": "Totally outnumbered, the crew has no choice but to surrender.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The vault door locks tight, crushing the crew's plan and dooming them to capture.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1072,
+      "y": 1500
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #9",
+      "story": "Having run out of chips to play with, the crew's final gamble ends with a total loss.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Driver"
+        ],
+        "jail": [
+          "Hacker",
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 772,
+      "y": 1500
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "Security personnel converge on the team as their grand plans unravel in an instant.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  }
+]

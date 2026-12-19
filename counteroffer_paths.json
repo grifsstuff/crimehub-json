@@ -1,0 +1,991 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Raid the gun store and snatch as many high-end weapons as you can.",
+        "instances": 240
+      },
+      {
+        "id": "A1",
+        "text": "The crew approaches the store discreetly, arriving separately to avoid suspicion.",
+        "instances": 240
+      },
+      {
+        "id": "A1.1",
+        "text": "Picklock and Engineer pretend to look in the window display.",
+        "instances": 240
+      },
+      {
+        "id": "A1.2",
+        "text": "Meanwhile, Looter and Hacker discuss their plans to go drinking.",
+        "instances": 240
+      },
+      {
+        "id": "A1.3",
+        "text": "When the lone customer leaves, Robber makes her way toward the entrance.",
+        "instances": 240
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "As the guard unlocks the door, Robber shoves him down and the team rushes inside.",
+        "instances": 167
+      },
+      {
+        "id": "A2",
+        "text": "The security guard is cornered in the office as Picklock locks the entrance.",
+        "instances": 239
+      },
+      {
+        "id": "A2.1",
+        "text": "Hacker and Engineer drag the shrieking salesperson into the office to join him.",
+        "instances": 239
+      },
+      {
+        "id": "A2.2",
+        "text": "Looter searches the office for intel on the store's alarm system.",
+        "instances": 239
+      },
+      {
+        "id": "A2.3",
+        "text": "Looter finds what he needs and directs Engineer toward the alarm panel.",
+        "instances": 239
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Engineer severs a wire, but nothing changes. The alarm system remains live.",
+        "instances": 62
+      },
+      {
+        "id": "A2.5",
+        "text": "Robber picks up a chair and smashes it against the wall.",
+        "instances": 62
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The salesperson gives in and disables the alarm system with a numerical code.",
+        "instances": 59
+      },
+      {
+        "id": "A3",
+        "text": "Robber and Looter zip-tie the staff as the others head deeper into the store.",
+        "instances": 236
+      },
+      {
+        "id": "A3.1",
+        "text": "Hacker and Picklock study the armor display, finding it locked electronically.",
+        "instances": 236
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The terminal rejects Hacker’s breach attempt and flashes a lockdown warning.",
+        "instances": 68
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Hacker is locked out of the BIOS, triggering a full store-wide alarm.",
+        "instances": 16
+      },
+      {
+        "id": "B3",
+        "text": "Power is cut to the entire store, plunging the team into darkness.",
+        "instances": 16
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "Looter finds the control box and flips the switch, bringing power back to the store.",
+        "instances": 11
+      },
+      {
+        "id": "B4",
+        "text": "Having wasted valuable time, the team prioritizes the gun stores at the back.",
+        "instances": 15
+      },
+      {
+        "id": "B4.1",
+        "text": "The crew finds the weapons are kept in thick steel containers fitted with cylinder locks.",
+        "instances": 15
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Picklock busts two cases in quick succession, much to the team's delight.",
+        "instances": 12
+      },
+      {
+        "id": "B5-R3",
+        "text": "The first case contains a Jackhammer shotgun.",
+        "instances": 4
+      },
+      {
+        "id": "B5.1-R2",
+        "text": "Within the second case, Picklock finds a Stoner 96 machine gun!",
+        "instances": 6
+      },
+      {
+        "id": "B5.1 Cont",
+        "text": "Buoyed by their success, Engineer tries to crack into the premium weapon stores.",
+        "instances": 15
+      },
+      {
+        "id": "B5.2",
+        "text": "Robber pries open a wall vent and finds a power panel tucked behind the mesh.",
+        "instances": 15
+      },
+      {
+        "id": "B5.3",
+        "text": "Engineer steps in, yanks a wire out, and tells Hacker to help reroute the current.",
+        "instances": 15
+      },
+      {
+        "id": "B5.4",
+        "text": "Hacker grips the exposed end as Engineer shoves it against a nearby terminal.",
+        "instances": 15
+      },
+      {
+        "id": "B5.5",
+        "text": "A violent jolt erupts from the panel, blasting the pair backward in a shower of sparks.",
+        "instances": 15
+      },
+      {
+        "id": "B5-R2",
+        "text": "The first case contains a Stoner 96 machine gun.",
+        "instances": 5
+      },
+      {
+        "id": "B5.1-R3",
+        "text": "Within the second case, Picklock finds a Jackhammer shotgun!",
+        "instances": 5
+      },
+      {
+        "id": "B5-R1",
+        "text": "The first case contains a China Lake grenade launcher.",
+        "instances": 2
+      },
+      {
+        "id": "B5.1-R1",
+        "text": "Within the second case, Picklock finds a China Lake grenade launcher!",
+        "instances": 3
+      },
+      {
+        "id": "B5-R4",
+        "text": "The first case contains a SIG 552 assault rifle.",
+        "instances": 4
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5S"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The virus bypasses the login page, giving Hacker control of the display case.",
+        "instances": 168
+      },
+      {
+        "id": "A3-R2",
+        "text": "The case protecting some flexible body armor rises up, exposing its contents.",
+        "instances": 125
+      },
+      {
+        "id": "A4 Cont1",
+        "text": "As the armor is removed, a pressure sensor triggers a store-wide lockdown sequence.",
+        "instances": 125
+      },
+      {
+        "id": "A3-R1",
+        "text": "Hacker unlocks the case surrounding a full set of combat armor!",
+        "instances": 69
+      },
+      {
+        "id": "A4",
+        "text": "As the armor is removed, a pressure sensor triggers a store-wide lockdown sequence.",
+        "instances": 69
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Hacker's override kicks in, halting the sequence and disabling the trigger protocol.",
+        "instances": 166
+      },
+      {
+        "id": "A5",
+        "text": "Crisis averted, the crew moves toward the premium weapon stores at the back.",
+        "instances": 212
+      },
+      {
+        "id": "A5.1",
+        "text": "Inside the first store, the crew finds some weaponry locked inside steel containers.",
+        "instances": 212
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Robber's eye and Picklock's skills reward them with a premium stash.",
+        "instances": 164
+      },
+      {
+        "id": "A6-R2",
+        "text": "A Stoner 96 is pulled from the case and held aloft proudly by Picklock.",
+        "instances": 46
+      },
+      {
+        "id": "A6.1",
+        "text": "Picklock is about to crack into another case when Engineer calls him over.",
+        "instances": 164
+      },
+      {
+        "id": "A6.2",
+        "text": "Engineer has found a retinal scanner that might be protecting some high-value items.",
+        "instances": 164
+      },
+      {
+        "id": "A6.3",
+        "text": "Robber and Looter fetch the salesperson and drag her over to the scanner.",
+        "instances": 164
+      },
+      {
+        "id": "A6-R3",
+        "text": "A Jackhammer is pulled from the case and held aloft proudly by Picklock.",
+        "instances": 42
+      },
+      {
+        "id": "A6-R1",
+        "text": "A China Lake is pulled from the case and held aloft proudly by Picklock.",
+        "instances": 46
+      },
+      {
+        "id": "A6-R4",
+        "text": "A SIG 552 is pulled from the case and held aloft proudly by Picklock.",
+        "instances": 30
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Their attempt fails as the woman cries, her eyes flooded with tears.",
+        "instances": 34
+      },
+      {
+        "id": "A7.1",
+        "text": "Looter threatens to take her eye out if she won't stop, exacerbating the situation.",
+        "instances": 34
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S2"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Robber gets in, but Looter slips and the guard braces the door shut.",
+        "instances": 73
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Picklock crashes through the entrance, and the crew streams in behind him.",
+        "instances": 54
+      },
+      {
+        "id": "A2",
+        "text": "The security guard is cornered in the office as Picklock locks the entrance.",
+        "instances": 239
+      },
+      {
+        "id": "A2.1",
+        "text": "Hacker and Engineer drag the shrieking salesperson into the office to join him.",
+        "instances": 239
+      },
+      {
+        "id": "A2.2",
+        "text": "Looter searches the office for intel on the store's alarm system.",
+        "instances": 239
+      },
+      {
+        "id": "A2.3",
+        "text": "Looter finds what he needs and directs Engineer toward the alarm panel.",
+        "instances": 239
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Engineer identifies the control wires and severs them cleanly, disabling the alarm.",
+        "instances": 177
+      },
+      {
+        "id": "A3",
+        "text": "Robber and Looter zip-tie the staff as the others head deeper into the store.",
+        "instances": 236
+      },
+      {
+        "id": "A3.1",
+        "text": "Hacker and Picklock study the armor display, finding it locked electronically.",
+        "instances": 236
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Picklock's attempt to pick the lock fails, leaving the weapon case shut.",
+        "instances": 48
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Looter finds a drill, allowing Picklock to break through the lock with ease.",
+        "instances": 40
+      },
+      {
+        "id": "A5.2-R2",
+        "text": "Inside the case, Picklock finds a Stoner 96 machine gun!",
+        "instances": 9
+      },
+      {
+        "id": "A5.3",
+        "text": "Picklock asks for more time to break into the remaining weapon cases.",
+        "instances": 46
+      },
+      {
+        "id": "A5.4",
+        "text": "Robber and Engineer overrule her, insisting it's time to go.",
+        "instances": 46
+      },
+      {
+        "id": "A5.2-R1",
+        "text": "Inside the case, Picklock finds a China Lake grenade launcher!",
+        "instances": 13
+      },
+      {
+        "id": "A5.2-R4",
+        "text": "Inside the case, Picklock finds a SIG 552 assault rifle!",
+        "instances": 13
+      },
+      {
+        "id": "A5.2-R3",
+        "text": "Inside the case, Picklock finds a Jackhammer shotgun!",
+        "instances": 11
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5S"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The scanner reads her eye, blinks green, and unlocks the door with a smooth hydraulic hiss.",
+        "instances": 130
+      },
+      {
+        "id": "A7-R4",
+        "text": "Engineer grabs the PKM from the rack and cradles it admiringly.",
+        "instances": 29
+      },
+      {
+        "id": "A7-R1",
+        "text": "Engineer grabs the Type 98 from the rack and cradles it admiringly.",
+        "instances": 23
+      },
+      {
+        "id": "A7-R3",
+        "text": "Engineer grabs the Negev NG-5 from the rack and cradles it admiringly.",
+        "instances": 25
+      },
+      {
+        "id": "A7-R5",
+        "text": "Engineer grabs the SMAW from the rack and cradles it admiringly.",
+        "instances": 30
+      },
+      {
+        "id": "A7-R2",
+        "text": "Engineer grabs a Milkor MGL from the rack and cradles it admiringly.",
+        "instances": 23
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Picklock keeps the door open but Robber is winded by a gut punch.",
+        "instances": 19
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The door gives way and the crew surges past the guard into the store.",
+        "instances": 18
+      },
+      {
+        "id": "A2",
+        "text": "The security guard is cornered in the office as Picklock locks the entrance.",
+        "instances": 239
+      },
+      {
+        "id": "A2.1",
+        "text": "Hacker and Engineer drag the shrieking salesperson into the office to join him.",
+        "instances": 239
+      },
+      {
+        "id": "A2.2",
+        "text": "Looter searches the office for intel on the store's alarm system.",
+        "instances": 239
+      },
+      {
+        "id": "A2.3",
+        "text": "Looter finds what he needs and directs Engineer toward the alarm panel.",
+        "instances": 239
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Hacker overrides the lockout, gaining restricted access with a hidden config file.",
+        "instances": 52
+      },
+      {
+        "id": "A3-R2",
+        "text": "The case protecting some flexible body armor rises up, exposing its contents.",
+        "instances": 125
+      },
+      {
+        "id": "A4 Cont1",
+        "text": "As the armor is removed, a pressure sensor triggers a store-wide lockdown sequence.",
+        "instances": 125
+      },
+      {
+        "id": "A3-R3",
+        "text": "One of the glass cases rises, allowing the crew to take some liquid body armor.",
+        "instances": 26
+      },
+      {
+        "id": "A4 Cont2",
+        "text": "As the armor is removed, a pressure sensor triggers a store-wide lockdown sequence.",
+        "instances": 26
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "A built-in failsafe quarantines the script, and the store is locked down tight.",
+        "instances": 54
+      },
+      {
+        "id": "A4.1",
+        "text": "Engineer investigates the store's power supply to look for a solution.",
+        "instances": 54
+      },
+      {
+        "id": "A4.2",
+        "text": "Opening an access panel, Engineer finds a flaw in the internal power routing.",
+        "instances": 54
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Engineer hits the wrong contact and takes a jolt straight through the chest.",
+        "instances": 8
+      },
+      {
+        "id": "A4.3",
+        "text": "Sparks fly from the panel as Engineer suffers a seizure and the store's power cuts out.",
+        "instances": 8
+      },
+      {
+        "id": "A4.4",
+        "text": "Feeling their way through the dark, the crew makes for the exit, but the door won't budge.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "The power reroute works and the locks disengage with a heavy clang.",
+        "instances": 46
+      },
+      {
+        "id": "A5",
+        "text": "Crisis averted, the crew moves toward the premium weapon stores at the back.",
+        "instances": 212
+      },
+      {
+        "id": "A5.1",
+        "text": "Inside the first store, the crew finds some weaponry locked inside steel containers.",
+        "instances": 212
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The guard laughs in Robber's face and spits at him.",
+        "instances": 3
+      },
+      {
+        "id": "A2.6",
+        "text": "Incensed by the disrespect, Robber jabs the splintered leg into the guard's throat.",
+        "instances": 3
+      },
+      {
+        "id": "A2.7",
+        "text": "The salesperson starts screaming, alerting passersby outside.",
+        "instances": 3
+      },
+      {
+        "id": "A2.8",
+        "text": "With attention drawn and no way to disable the alarm, the crew abandons the mission.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "The guard manages to resist the team's efforts and slam the door shut.",
+        "instances": 1
+      },
+      {
+        "id": "A1.4",
+        "text": "Turning his attention to Robber, he knocks him down and kicks him half to death.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "A thorough search yields nothing, leaving the weapon cases locked tight.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "Robber and Looter rain blows on the lid and hinge until the lock finally gives.",
+        "instances": 6
+      },
+      {
+        "id": "A5.2-R2",
+        "text": "Inside the case, Picklock finds a Stoner 96 machine gun!",
+        "instances": 9
+      },
+      {
+        "id": "A5.3",
+        "text": "Picklock asks for more time to break into the remaining weapon cases.",
+        "instances": 46
+      },
+      {
+        "id": "A5.4",
+        "text": "Robber and Engineer overrule her, insisting it's time to go.",
+        "instances": 46
+      },
+      {
+        "id": "A5.2-R4",
+        "text": "Inside the case, Picklock finds a SIG 552 assault rifle!",
+        "instances": 13
+      },
+      {
+        "id": "A5.2-R3",
+        "text": "Inside the case, Picklock finds a Jackhammer shotgun!",
+        "instances": 11
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5S"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "Looter searches high and low but can’t locate the emergency power switch.",
+        "instances": 5
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3-C2"
+  },
+  {
+    "id": "B3-C2P",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2P",
+        "text": "Engineer helps Looter find the control box and restore the store's power.",
+        "instances": 4
+      },
+      {
+        "id": "B4",
+        "text": "Having wasted valuable time, the team prioritizes the gun stores at the back.",
+        "instances": 15
+      },
+      {
+        "id": "B4.1",
+        "text": "The crew finds the weapons are kept in thick steel containers fitted with cylinder locks.",
+        "instances": 15
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "The lock thwarts Picklock's attempt to crack it, leaving him frustrated.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "The pair manage to open not one but two weapon cases!",
+        "instances": 3
+      },
+      {
+        "id": "B5.1 Cont",
+        "text": "Buoyed by their success, Engineer tries to crack into the premium weapon stores.",
+        "instances": 15
+      },
+      {
+        "id": "B5.2",
+        "text": "Robber pries open a wall vent and finds a power panel tucked behind the mesh.",
+        "instances": 15
+      },
+      {
+        "id": "B5.3",
+        "text": "Engineer steps in, yanks a wire out, and tells Hacker to help reroute the current.",
+        "instances": 15
+      },
+      {
+        "id": "B5.4",
+        "text": "Hacker grips the exposed end as Engineer shoves it against a nearby terminal.",
+        "instances": 15
+      },
+      {
+        "id": "B5.5",
+        "text": "A violent jolt erupts from the panel, blasting the pair backward in a shower of sparks.",
+        "instances": 15
+      },
+      {
+        "id": "B5-R2",
+        "text": "The first case contains a Stoner 96 machine gun.",
+        "instances": 5
+      },
+      {
+        "id": "B5.1-R3",
+        "text": "Within the second case, Picklock finds a Jackhammer shotgun!",
+        "instances": 5
+      },
+      {
+        "id": "B5.1-R1",
+        "text": "Within the second case, Picklock finds a China Lake grenade launcher!",
+        "instances": 3
+      },
+      {
+        "id": "B5.1-R4",
+        "text": "Within the second case, Picklock finds a SIG 552 assault rifle!",
+        "instances": 1
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5S"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "Despite repeated slams and kicks, the case refuses to give, its lock still intact.",
+        "instances": 2
+      },
+      {
+        "id": "A5.6",
+        "text": "The noise draws unwanted attention, and the T.C.P.D. Closes in.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "B3-C2F",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2F",
+        "text": "Even with Engineer's help, the power control box remains elusive.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3F"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "Failing yet again, Picklock punches the case in frustration, breaking their hand.",
+        "instances": 2
+      },
+      {
+        "id": "B4.2",
+        "text": "With their locksmith injured, Robber calls it—the mission is over.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4F"
+  }
+]

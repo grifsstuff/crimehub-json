@@ -1,0 +1,460 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hijacker",
+      "story": "Hijacker leads the charge to commandeer the ship.",
+      "roles": [
+        "Hijacker"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hijacker",
+      "story": "With the crew subdued, Hijacker tries to discreetly sail the ship out of the harbor.",
+      "roles": [
+        "Hijacker"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer approaches the grate and clamps a thermite charge onto its outer frame.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator tries to charm his way in, posing as a safety inspector.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nPickpocket",
+      "story": "Pickpocket tries to lift the guard's radio as Imitator distracts her.",
+      "roles": [
+        "Imitator",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber",
+      "story": "Bomber looks for a discreet place to hide the C4 in the tunnel beneath the road.",
+      "roles": [
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Posing as a city safety inspector, Imitator insists on being given access to the crane.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer uses his technical know-how to persuade the yard tech.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2272,
+      "y": 422
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "With the layout locked in, the crew leaves, ready to ignite their volatile scheme.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Crane Reaction"
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nHijacker",
+      "story": "Engineer rushes to the bridge to help Hijacker regain control.",
+      "roles": [
+        "Engineer",
+        "Hijacker"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nPickpocket",
+      "story": "Imitator attempts to create a distraction while Pickpocket tries again.",
+      "roles": [
+        "Imitator",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber",
+      "story": "Bomber tries to conceal the bomb in a less obvious place.",
+      "roles": [
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber",
+      "story": "Seeing Hijacker in trouble, Bomber brandishes the C4 as a warning.",
+      "roles": [
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber\nEngineer",
+      "story": "Bomber helps Engineer reseat the charge to ensure the grate is cut cleanly.",
+      "roles": [
+        "Bomber",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Spotting a group of idling workers, Pickpocket tries to swipe one of their keycards.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A8S3",
+    "point": {
+      "x": 1972,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team departs the plant armed with enough intel to ensure an explosive finale to their plan.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Crane Reaction"
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Dead in the water, the vessel is boarded and the team is arrested by port security.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Bomber",
+          "Engineer",
+          "Hijacker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "With no other choice, Engineer rams the SDV through the remains of the barrier.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With the sub damaged and pipe inaccessible, the team concedes defeat and returns to the ship.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hijacker",
+      "story": "Hijacker tries to wrestle free as the others storm the ship to help.",
+      "roles": [
+        "Hijacker"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2272,
+      "y": 222
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The crew leaves the fabrication plant, their grand nuclear heist now primed for detonation.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Crane Reaction"
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The duo is beaten bloody as the others give up and exit the facility.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator",
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber\nPickpocket",
+      "story": "Pickpocket uses his blade to help Bomber shape the C4.",
+      "roles": [
+        "Bomber",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Hearing the blast, Imitator makes a swift exit, leaving his maimed teammates behind.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Bomber",
+          "Engineer",
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator walks over and tries to defuse the situation.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "After a long wait, the dive crew realizes something has gone awry, so they strap in and depart.",
+      "outcome": "",
+      "notes": "Imitator and Pickpocket will be injured, losing life. If their life is too low, they'll be hospitalized instead.",
+      "rewards": {
+        "hospital": [
+          "Imitator",
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1X",
+    "point": {
+      "x": 197,
+      "y": 800
+    },
+    "type": "unknown"
+  }
+]

@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Locate the courier, bypass security, and extract the contents of the attaché case."
+      },
+      {
+        "id": "A1",
+        "text": "The crew enters the airport casually, keeping a watchful eye on security."
+      },
+      {
+        "id": "A1.1",
+        "text": "Gathering at the bar, Pickpocket places the team's equipment inside the suitcase."
+      },
+      {
+        "id": "A1.2",
+        "text": "Lookout finds a staff access door but sees it is protected by a swipe card reader."
+      },
+      {
+        "id": "A1.3",
+        "text": "Lurking by the door, Lookout waits for a worker to approach."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Pickpocket stumbles and is spotted before he can make a move."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Pickpocket pockets the employee pass and returns to the team."
+      },
+      {
+        "id": "A2",
+        "text": "The pass is handed to Imitator, who swipes through, followed by Techie and Lookout."
+      },
+      {
+        "id": "A2.1",
+        "text": "The teammates enter the operations office and corner the agent."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Masquerading as a customs official, Imitator persuades the woman to log in to the terminal."
+      },
+      {
+        "id": "A3",
+        "text": "Techie accesses the database and browses the passenger list from Ciudad Juárez."
+      },
+      {
+        "id": "A3.1",
+        "text": "After cross-referencing it with the Zurich manifest, Techie identifies the courier."
+      },
+      {
+        "id": "A3.2",
+        "text": "Techie adds the team's credentials to the Zurich flight and issues boarding passes."
+      },
+      {
+        "id": "A3.3",
+        "text": "Imitator calls Pickpocket and tells him to lead the others through security."
+      },
+      {
+        "id": "A3.4",
+        "text": "The team's suitcase is checked in before they present themselves for screening."
+      },
+      {
+        "id": "A3.5",
+        "text": "Imitator leads the others to the baggage sorting area to await the suitcase."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The agent insists that she can't access that information without prior authorization."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The ruse works, the fake call convincing the woman of the seriousness of the situation."
+      },
+      {
+        "id": "A3",
+        "text": "Techie accesses the database and browses the passenger list from Ciudad Juárez."
+      },
+      {
+        "id": "A3.1",
+        "text": "After cross-referencing it with the Zurich manifest, Techie identifies the courier."
+      },
+      {
+        "id": "A3.2",
+        "text": "Techie adds the team's credentials to the Zurich flight and issues boarding passes."
+      },
+      {
+        "id": "A3.3",
+        "text": "Imitator calls Pickpocket and tells him to lead the others through security."
+      },
+      {
+        "id": "A3.4",
+        "text": "The team's suitcase is checked in before they present themselves for screening."
+      },
+      {
+        "id": "A3.5",
+        "text": "Imitator leads the others to the baggage sorting area to await the suitcase."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Imitator's performance doesn't convince the agent to do as she's told."
+      },
+      {
+        "id": "A2.2",
+        "text": "With Imitator's tactics failing, Interrogator is called in to help."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Using the tracker, Techie finds the case before it is loaded onto the plane."
+      },
+      {
+        "id": "A4",
+        "text": "The trio exits the sorting area and enters the departure lounge, reuniting with the others."
+      },
+      {
+        "id": "A4.1",
+        "text": "Assassin takes the case to the restroom, followed by Interrogator."
+      },
+      {
+        "id": "A4.2",
+        "text": "Lookout scours the lounge and spots the courier getting a snack flanked by security."
+      },
+      {
+        "id": "A4.3",
+        "text": "Imitator buys a coffee and asks for it to be made scalding hot."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The supervisor stops the team and demands to see some kind of ID from Imitator."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The guard stops Imitator from getting near before Pickpocket can swipe the gun."
+      },
+      {
+        "id": "A4.4",
+        "text": "With his security on high alert, the courier is whisked away to another part of the airport."
+      },
+      {
+        "id": "A4.5",
+        "text": "Interrogator emerges to see what's going on, and sees airport security checking people's bags."
+      },
+      {
+        "id": "A4.6",
+        "text": "Interrogator tells Assassin to hide their equipment in the stall and follow him now."
+      },
+      {
+        "id": "B4",
+        "text": "Lookout trails the courier and sees him going into a multi-faith prayer room."
+      },
+      {
+        "id": "B4.1",
+        "text": "Lookout tells Assassin and Interrogator where to find the courier."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The courier screams as his groin is covered in boiling hot coffee."
+      },
+      {
+        "id": "A5",
+        "text": "Pickpocket uses the distraction to pickpocket a gun from the nearest guard."
+      },
+      {
+        "id": "A5.1",
+        "text": "The courier runs to the nearest restroom as his guards struggle to keep up."
+      },
+      {
+        "id": "A5.2",
+        "text": "The pickpocketed guard stops outside the restroom and looks frantically for his weapon."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Seeing shoes piled by the door, Assassin takes a set of laces and strangles the guard."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "top",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "The guard senses Assassin's intent and wrestles him to the floor."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "The courier reveals the case is secured with a dead man's switch."
+      },
+      {
+        "id": "B6",
+        "text": "Techie is called in to inspect the case, drawing suspicion from the guard outside."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "The courier shakes his head nervously and declares he knows nothing."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "Pickpocket waits too long, allowing the guard to enter and see what's going on."
+      },
+      {
+        "id": "B6.1",
+        "text": "He draws his weapon and aims at Interrogator, demanding the courier's release."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "As soon as he steps inside, Pickpocket takes the gun and Assassin moves in for the kill."
+      },
+      {
+        "id": "B7",
+        "text": "With the prayer room secure, Techie investigates the case's security measures."
+      },
+      {
+        "id": "B7.1",
+        "text": "Techie deduces that the case will self-destruct if it fails to detect the courier's pulse."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "Under intense interrogation, the courier reveals he was told not to get the security cuff wet."
+      },
+      {
+        "id": "B8",
+        "text": "Techie tells Assassin and Interrogator to drag the courier to the foot-washing station."
+      },
+      {
+        "id": "B8.1",
+        "text": "The cuff is submerged, shorting the security device and allowing Techie to break it open."
+      },
+      {
+        "id": "B8.2",
+        "text": "Interrogator helps Techie pry the case open, discovering that some of the intel is damaged."
+      },
+      {
+        "id": "B8.3",
+        "text": "The courier is knocked out, the intel pilfered, and the prayer room vacated."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "Interrogator fails to give the team any useful information about the attaché case."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Lookout's timing helps Pickpocket to acquire the swipe card discreetly."
+      },
+      {
+        "id": "A2",
+        "text": "The pass is handed to Imitator, who swipes through, followed by Techie and Lookout."
+      },
+      {
+        "id": "A2.1",
+        "text": "The teammates enter the operations office and corner the agent."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The attempt is poorly timed, and the worker evades Pickpocket's attention."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C3"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "The courier cools off and tells Interrogator the case cuff is fitted with a dead man's switch."
+      },
+      {
+        "id": "B6",
+        "text": "Techie is called in to inspect the case, drawing suspicion from the guard outside."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "The courier starts screaming for help, alerting the guard outside."
+      },
+      {
+        "id": "B5.1",
+        "text": "The guard calls in airport security to aid him as Interrogator tries to hold the courier hostage."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5F"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Techie manages to track the case and smuggle it out with Lookout's help."
+      },
+      {
+        "id": "A4",
+        "text": "The trio exits the sorting area and enters the departure lounge, reuniting with the others."
+      },
+      {
+        "id": "A4.1",
+        "text": "Assassin takes the case to the restroom, followed by Interrogator."
+      },
+      {
+        "id": "A4.2",
+        "text": "Lookout scours the lounge and spots the courier getting a snack flanked by security."
+      },
+      {
+        "id": "A4.3",
+        "text": "Imitator buys a coffee and asks for it to be made scalding hot."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Techie is caught while grabbing the case and a worker goes to raise the alarm."
+      },
+      {
+        "id": "A3.6",
+        "text": "Imitator puts on an accent and convinces the guards they are foreign and confused."
+      },
+      {
+        "id": "A3.7",
+        "text": "The trio is marched out of the staff area and told to leave the airport immediately."
+      },
+      {
+        "id": "A3.8",
+        "text": "Techie stows the case in a locker and the team goes through security minus their equipment."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Imitator gives the courier's description to a barista and asks if he's been here."
+      },
+      {
+        "id": "A3.9",
+        "text": "Believing Imitator to be an official, the barista reveals which direction the courier went."
+      },
+      {
+        "id": "B4",
+        "text": "Lookout trails the courier and sees him going into a multi-faith prayer room."
+      },
+      {
+        "id": "B4.1",
+        "text": "Lookout tells Assassin and Interrogator where to find the courier."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B4-C1"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "Lookout spots him just as he passes through the gate to board his flight."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "A group of tourists notices the assault and starts taking photos."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1F"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Assassin drops the first person to emerge with a brutal throat punch."
+      },
+      {
+        "id": "A1.4",
+        "text": "His pass is taken by Imitator, who walks through, followed by Techie and Lookout."
+      },
+      {
+        "id": "A1.4 Cont",
+        "text": "The teammates locate the operations office and corner the agent."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "The intimidation tactics work, and the agent gives up her credentials."
+      },
+      {
+        "id": "A3",
+        "text": "Techie accesses the database and browses the passenger list from Ciudad Juárez."
+      },
+      {
+        "id": "A3.1",
+        "text": "After cross-referencing it with the Zurich manifest, Techie identifies the courier."
+      },
+      {
+        "id": "A3.2",
+        "text": "Techie adds the team's credentials to the Zurich flight and issues boarding passes."
+      },
+      {
+        "id": "A3.3",
+        "text": "Imitator calls Pickpocket and tells him to lead the others through security."
+      },
+      {
+        "id": "A3.4",
+        "text": "The team's suitcase is checked in before they present themselves for screening."
+      },
+      {
+        "id": "A3.5",
+        "text": "Imitator leads the others to the baggage sorting area to await the suitcase."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "The worker shoves Interrogator away and runs out of the office screaming."
+      },
+      {
+        "id": "A2.3",
+        "text": "A nearby guard sounds the alert, trapping the trio in the staff area."
+      },
+      {
+        "id": "A2.4",
+        "text": "Noticing the security response, the others flee the airport discreetly."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Assassin snaps the guard's neck as the courier cowers."
+      },
+      {
+        "id": "A6",
+        "text": "Brandishing the gun, Pickpocket follows the second officer into the restroom."
+      },
+      {
+        "id": "A6.1",
+        "text": "The officer is pistol-whipped and knocked out by Pickpocket."
+      },
+      {
+        "id": "A6.2",
+        "text": "Assassin and Interrogator drag the courier into a stall while the others guard the entrance."
+      },
+      {
+        "id": "A6.3",
+        "text": "Interrogator finds the case attached to the courier's wrist with a sophisticated security cuff."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The officer's reactions are sharp, and he clocks Assassin's attack."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The courier laughs off Interrogator's threat and tells him the case is impregnable."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The courier reveals that the case is protected by a dead man's switch."
+      },
+      {
+        "id": "A7",
+        "text": "Techie explains its contents will be destroyed if the courier dies or the case is cut open."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The courier screams something unintelligible before passing out, alerting airport security."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "left",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "As the blade bites into his flesh, the courier relents, revealing the case is protected."
+      },
+      {
+        "id": "A7.1",
+        "text": "Techie finds a dead man's switch that destroys the case's contents if removed or the courier dies."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "The courier screams and passes out as his hand is sawn clean off."
+      },
+      {
+        "id": "A8.3",
+        "text": "With no pulse detected, the dead man's switch starts beeping."
+      },
+      {
+        "id": "A8.4",
+        "text": "Techie tells Interrogator to stamp on his hand until it is crushed."
+      },
+      {
+        "id": "A8.5",
+        "text": "Interrogator obliges, and Techie forces his mangled limb through the security cuff."
+      },
+      {
+        "id": "A8.6",
+        "text": "Techie's pulse is detected and the beeping stops, halting the auto-destruct sequence."
+      },
+      {
+        "id": "A8.7",
+        "text": "Techie's hand is wrapped in a jacket and he's escorted from the airport."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S2"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "The courier's screams alert airport security, who rush in to investigate."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A7-C3F",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3F",
+        "text": "The pair is quickly gunned down as airport security storm the restroom."
+      },
+      {
+        "id": "A7.3",
+        "text": "Distracted by the carnage, Techie's efforts fail and the case self-destructs."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7F"
+  },
+  {
+    "id": "A7-C3P",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3P",
+        "text": "The courier's hand is removed and the cuff detached, triggering the dead man's switch."
+      },
+      {
+        "id": "A8.8",
+        "text": "Techie works fast to submerge the dead man's switch in a sink and short the device."
+      },
+      {
+        "id": "A8.9",
+        "text": "Having bought some time, Techie is able to remove the housing and isolate the switch."
+      },
+      {
+        "id": "A8.10",
+        "text": "After cutting open the case, Techie finds a large portion of the intel has been destroyed."
+      },
+      {
+        "id": "A8.11",
+        "text": "With Imitator and Assassin occupying security, the others are able to escape."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S3"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Assassin's arm is twisted behind his back as the guard tries to drown him in a toilet."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Assassin smashes the officer's face into a mirror and drops him to the floor."
+      },
+      {
+        "id": "A6",
+        "text": "Brandishing the gun, Pickpocket follows the second officer into the restroom."
+      },
+      {
+        "id": "A6.1",
+        "text": "The officer is pistol-whipped and knocked out by Pickpocket."
+      },
+      {
+        "id": "A6.2",
+        "text": "Assassin and Interrogator drag the courier into a stall while the others guard the entrance."
+      },
+      {
+        "id": "A6.3",
+        "text": "Interrogator finds the case attached to the courier's wrist with a sophisticated security cuff."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Techie opens the housing but can't find a way to prevent the switch from triggering."
+      },
+      {
+        "id": "A7.2",
+        "text": "Seeing the switch is monitoring the courier's pulse, Techie tells Assassin to get the saw."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "Using the drill, Techie opens the housing and isolates the dead man's switch."
+      },
+      {
+        "id": "A8",
+        "text": "The case is removed from the courier's wrist and he is knocked unconscious."
+      },
+      {
+        "id": "A8.1",
+        "text": "After cutting open the case, Techie confirms the intel is intact."
+      },
+      {
+        "id": "A8.2",
+        "text": "The crew packs up the equipment and leaves, heading back to the main concourse."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "The guard succumbs to Assassin's chokehold and passes out."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "top",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "The guard overcomes Assassin and alerts his colleague to the incident."
+      },
+      {
+        "id": "B4.2",
+        "text": "Interrogator is battered by the two guards as they rush the courier to his gate."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4F"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "Interrogator slices through the guard's throat, leaving him to bleed out on the floor."
+      },
+      {
+        "id": "A6",
+        "text": "Brandishing the gun, Pickpocket follows the second officer into the restroom."
+      },
+      {
+        "id": "A6.1",
+        "text": "The officer is pistol-whipped and knocked out by Pickpocket."
+      },
+      {
+        "id": "A6.2",
+        "text": "Assassin and Interrogator drag the courier into a stall while the others guard the entrance."
+      },
+      {
+        "id": "A6.3",
+        "text": "Interrogator finds the case attached to the courier's wrist with a sophisticated security cuff."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "The guard sees Interrogator coming and boots him in the stomach while finishing Assassin."
+      },
+      {
+        "id": "A5.3",
+        "text": "Emerging from the restroom, he sees Pickpocket's gun and puts a bullet between his eyeballs."
+      },
+      {
+        "id": "A5.4",
+        "text": "The others try to flank him, but the sharpshooting security officer drops them one by one."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5F"
+  },
+  {
+    "id": "B7-C2F",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2F",
+        "text": "Imitator fails to convince the courier, frustrating the crew."
+      },
+      {
+        "id": "B7.2",
+        "text": "Interrogator decides to take the direct route and breaks the courier's hand."
+      },
+      {
+        "id": "B7.3",
+        "text": "His screams alert airport security, who come running in to investigate the noise."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7F"
+  },
+  {
+    "id": "B7-C2P",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2P",
+        "text": "The courier reveals that the security device can be reset using electrical current."
+      },
+      {
+        "id": "B8.4",
+        "text": "Techie strips the wires from a nearby lamp and tries to short the device."
+      },
+      {
+        "id": "B8.5",
+        "text": "The courier screams as he is electrocuted to death and the dead man's switch is triggered."
+      },
+      {
+        "id": "B8.6",
+        "text": "The case’s defensive mechanisms destroy much of the intel before the system shorts out."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S2"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "The guard sees Pickpocket coming and blasts him in the face, before opening fire on the others."
+      },
+      {
+        "id": "B6.2",
+        "text": "Hearing gunshots, airport security swarms the prayer room to contain the threat."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6F"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "Lookout's distraction lets Pickpocket disarm the guard before Assassin knocks him out."
+      },
+      {
+        "id": "B7",
+        "text": "With the prayer room secure, Techie investigates the case's security measures."
+      },
+      {
+        "id": "B7.1",
+        "text": "Techie deduces that the case will self-destruct if it fails to detect the courier's pulse."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  }
+]

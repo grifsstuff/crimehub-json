@@ -1,0 +1,572 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 rush the caterers and try to take them down fast.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "The bruisers feign defeat in an attempt to draw the caterers in.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin tries to stay calm as the guard frisks him thoroughly.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "The prisoner calls the guard back in to help with a problem while Assassin lies in wait.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin and the prisoner try to stop the guard from discharging his weapon.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker deploys the Armored Virus onto the terminal.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 aid the guards and try to secure the kitchen.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Smuggler",
+      "story": "Smuggler tries to smuggle Ethan inside the scraps bin without asphyxiating him.",
+      "roles": [
+        "Smuggler"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Smuggler",
+      "story": "Smuggler attempts to smuggle Ethan more comfortably inside the bin.",
+      "roles": [
+        "Smuggler"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker looks for a way to override the final door lock.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "The guard notices Assassin's nervousness and starts to question him.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker hunts for a workaround as the muscle fights off the guards.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 desperately arm themselves with anything they can find.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Smuggler\nMuscle 1\nMuscle 2",
+      "story": "Smuggler and Ethan grab weapons and join in, bracing themselves for a savage scrap.",
+      "roles": [
+        "Smuggler",
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A7-C3",
+    "point": {
+      "x": 2000,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker\nSmuggler",
+      "story": "Hacker tries to turn off the extractor while Smuggler smuggles Ethan into the vent.",
+      "roles": [
+        "Hacker",
+        "Smuggler"
+      ]
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Smuggler\nMuscle 1\nMuscle 2",
+      "story": "Smuggler, Muscle #1, and Muscle #2 try to fight the guards off.",
+      "roles": [
+        "Smuggler",
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker identifies the containment service and tries to disable it.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin sneaks around to aid their team with a stealth attack.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "As the guard approaches from the rear, Assassin prepares an attack.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "A second guard enters to see what's going on, forcing Assassin to adapt.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Running out of time, Hacker tries to hack the system manually.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2300,
+      "y": 222
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team drives off in the stolen truck with the jailbird in their custody.",
+      "outcome": "The crew sprung Ethan from jail, leaving a bloodbath in their wake. Smuggler, Muscle #1 and Muscle #2 entered the kitchen using caterers' uniforms and passes. Meanwhile, a fake conjugal visit got Assassin and Hacker through the visitor's entrance. From the control room, Hacker unlocked every cell and started a riot. With the guards distracted, Smuggler concealed Ethan in a scraps bin and wheeled him to the exit. Facing an electronically locked door, Hacker opened it, allowing the whole crew to escape the prison lockdown.",
+      "rewards": {
+        "crime": "Hostile Takeover"
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2300,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Muscle #1 and Muscle #2 are left behind as the team escapes with valuable human cargo.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Hostile Takeover",
+        "jail": [
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7F",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "Ethan is torn apart and the whole team arrested as their mission is cut to pieces.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "Hacker",
+          "Muscle1",
+          "Muscle2",
+          "Smuggler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A8S3",
+    "point": {
+      "x": 2300,
+      "y": 572
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Realizing the others were caught, Smuggler bolts, the sole survivor of a successful mission.",
+      "outcome": "",
+      "rewards": {
+        "crime": "Hostile Takeover",
+        "hospital": [
+          "Muscle1",
+          "Muscle2"
+        ],
+        "jail": [
+          "Assassin",
+          "Hacker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "The others try to leave but are caught on their way out, their jailbreak broken by the guards.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "Hacker"
+        ],
+        "hospital": [
+          "Muscle1",
+          "Muscle2",
+          "Smuggler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Hacker calls the others and tells them to leave, their jailbreak having been uncovered.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The kitchen team fulfills the delivery and leaves, having waited for a riot that never came.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "Hacker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The others return to the catering van and depart, their mission exposed before it had begun.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F2",
+    "point": {
+      "x": 772,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With their distraction plan thwarted, the jailbreak is called off, Ethan remaining in custody.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Assassin and Hacker sneak away, Ethan's death bringing their plan to an abrupt end.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Muscle1",
+          "Muscle2",
+          "Smuggler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1X",
+    "point": {
+      "x": 197,
+      "y": 800
+    },
+    "type": "unknown"
+  }
+]

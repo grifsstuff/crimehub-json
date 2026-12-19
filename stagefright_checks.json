@@ -1,0 +1,478 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nMuscle 2",
+      "story": "Lookout notices the guard reloading, telling Muscle #2 to take action.",
+      "roles": [
+        "Lookout",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nMuscle 1",
+      "story": "Lookout lobs a stone at the goon, hoping to allow Muscle #1 to open fire.",
+      "roles": [
+        "Lookout",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "Hidden on a rooftop, Sniper zeroes in, adjusting the scope for a perfect shot.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 3",
+      "story": "Weapons drawn, Muscle #1 and Muscle #3 step out to confront the gangsters.",
+      "roles": [
+        "Muscle1",
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer offers her phone, giving the mistress a chance to speak with their boss.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "With a bird's-eye view, Sniper picks out targets. The mistress runs for cover.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The rest of the crew is forced to give up and they're taken into custody.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Sniper"
+        ],
+        "jail": [
+          "Enforcer",
+          "Muscle1",
+          "Muscle2",
+          "Muscle3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nMuscle 3",
+      "story": "With time wasted, Enforcer and Muscle 3 advance toward the mistress.",
+      "roles": [
+        "Enforcer",
+        "Muscle3"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Showing complete disregard for authority, Muscle 1 starts blasting at the cops.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "Exhaling slowly, Sniper trains her sights on the closest of the two officers.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "With most of the team in custody and the mistress gone, the mission is abandoned.",
+      "outcome": "The mission collapsed as the team's inefficiency attracted the attention of the T.C.P.D. Swiss Toni's goons were swiftly dispatched after the convoy was stopped, but things went south when the cops arrived. Muscle 1 eliminated the first responders, but when more officers arrived, Sniper failed to deal with them and came under fire. As more police flooded the area, the crew was overwhelmed, with half the team arrested while the mistress escaped.",
+      "rewards": {
+        "jail": [
+          "Enforcer",
+          "Muscle1",
+          "Muscle2",
+          "Muscle3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "The thug's grip on Muscle 2 tightens, prompting Muscle 1 to open fire.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer squares off with the guard, fists flying as they pummel each other.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "B2-C2",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "Sniper calmly tracks the car as it reverses, focusing his aim on the driver.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "B2S",
+    "point": {
+      "x": 1372,
+      "y": 772
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With the message sent loud and clear, the team takes what it can before making a getaway.",
+      "outcome": "The mobster's mistress was wounded as the team suffered losses due to its heavy-handed approach. Bullets and brute force were used to dispatch the mobsters after they were forced from their motorcade. But when the cops arrived, Enforcer and Muscle 1 were both gunned down. As the mistress tried to flee in the last working sedan, Sniper blew the driver's brains out. Muscle 2 and Muscle 3 shot the cops and robbed a gravely injured Clara before fleeing in haste.",
+      "rewards": {
+        "money": 0,
+        "respect": 110,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 100,
+          "max": 122
+        },
+        "items": {
+          "Xanax": {
+            "id": 206,
+            "quantityMin": 10,
+            "quantityMax": 15,
+            "samples": 14
+          }
+        },
+        "itemsType": "single",
+        "hospital": [
+          "Enforcer",
+          "Muscle1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4S",
+    "point": {
+      "x": 1672,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team helps itself to the mistress's valuables before leaving the scene.",
+      "outcome": "Several cops were killed as the team completed its mission with ruthless determination. After the convoy was halted, the crew eliminated the mobsters and their reinforcements with sniper fire and a good old-fashioned slugfest. When the cops showed up to complicate matters, Muscle 1 and Sniper gunned them down in cold blood. Having witnessed the crew's military-like efficiency, the mobsters backed off, the team's message well and truly sent.",
+      "rewards": {
+        "money": 0,
+        "respect": 123,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 115,
+          "max": 138
+        },
+        "items": {
+          "Xanax": {
+            "id": 206,
+            "quantityMin": 12,
+            "quantityMax": 15,
+            "samples": 16
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With most of the team heading to hospital or the jail, the mission is a washout.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Enforcer",
+          "Muscle1"
+        ],
+        "jail": [
+          "Sniper"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Vastly outgunned, the crew is forced to back down and allow the mistress to escape.",
+      "outcome": "The crew was bested by Swiss Toni's goons and forced to accept a chastening defeat. Lookout's vantage point helped the team time the interception of the convoy perfectly, but the goons fought back, with Clara's bodyguards leading her to safety. Muscle 2 pursued but was caught in a chokehold as Sniper and Muscle 1 tried and failed to shoot his captor. The team backed off when reinforcements arrived, allowing the mistress to escape unhurt.",
+      "rewards": {
+        "hospital": [
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nSniper",
+      "story": "Lookout distracts the target with a shout, giving Sniper time to aim.",
+      "roles": [
+        "Lookout",
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 2272,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "With the message delivered, the team leaves—the mistress surrounded by her dead henchmen.",
+      "outcome": "Swiss Toni received a brutal message as his team was murdered and his lover left shaken. Strategically positioned, the crew ambushed Clara's convoy, with Muscle 2 dueling with her bodyguard and Sniper sniping reinforcements. Clara offered to go quietly if anyone could beat her guard in a one-on-one fight, and Enforcer stepped up, dominating the brawl. When the mistress tried to escape, the team gunned down the last goon and robbed Clara of her valuables.",
+      "rewards": {
+        "money": 0,
+        "respect": 160,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 145,
+          "max": 173
+        },
+        "items": {
+          "Xanax": {
+            "id": 206,
+            "quantityMin": 17,
+            "quantityMax": 20,
+            "samples": 6
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "When the coast is clear, the others regroup to aid their teammates, the mission a bust.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Enforcer",
+          "Muscle1",
+          "Muscle2",
+          "Muscle3"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 1972,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "As their victim loses consciousness, the team escapes before the authorities show up.",
+      "outcome": "The mobster's mistress was rattled as the crew slaughtered her guards. Acting on Lookout's intel, Muscle 2 landed an early headshot. Clara tried to negotiate after the hostiles were decimated with Sniper's sharp aim and Muscle 2's strength. Enforcer beat her bodyguard senseless to end the discussions, and as she fled with another tough, Sniper misfired, hitting her in the arm. Thankfully, Clara was only wounded, with the crew's message hitting harder than intended.",
+      "rewards": {
+        "money": 0,
+        "respect": 140,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 134,
+          "max": 156
+        },
+        "items": {
+          "Xanax": {
+            "id": 206,
+            "quantityMin": 15,
+            "quantityMax": 17,
+            "samples": 6
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  }
+]

@@ -1,0 +1,519 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Picklock tries to crack the lock with her lockpicks.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Imitator flashes his cop badge, demanding help with his investigation.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle tries to draw the guard out by striking a truck with a rock.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Car Thief climbs into the forklift's cabin and starts the engine.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Picklock pulls out her lockpicks and tries to get the gate open.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle is almost discovered and has to sneak around a car to evade detection.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Imitator pulls rank and orders the guard to release the intruder.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2272,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "Unwilling to wait, Car Thief crashes through, leaving half the team behind.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 51,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 45,
+          "max": 55
+        },
+        "items": {
+          "Mercia SLR": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 5
+          },
+          "Lolo 458": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 3
+          },
+          "Echo R8": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 2
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle uses brute force and attempts to smash the door down.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Angry at Picklock's ineptitude, Car Thief steps in to help.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Sensing a threat, Imitator stalls the guards, insisting he alone should investigate.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Picklock and Muscle try to fend off security with brute force.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "Picklock is helped up and the team speeds off in the stolen vehicle.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 38,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 34,
+          "max": 41
+        },
+        "items": {
+          "Echo R8": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 9
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Imitator imposes his authority, commanding the guard to step outside.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B2S",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "Prioritizing their prize, the team drives off, leaving Muscle behind.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 42,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 39,
+          "max": 47
+        },
+        "items": {
+          "Lolo 458": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 15
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "With the area clear, Muscle climbs aboard the forklift to move the container.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Following the guards, Imitator asks if they're drunk, claiming to hear nothing.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "In his haste, Muscle struggles to control the forklift and almost topples.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "The team is left with no choice but to abandon Picklock and make its escape.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "With the real cops now surely on their way, the team is forced to abandon the mission.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "With the team subdued, Imitator hurries away to avoid capture.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "With the situation rapidly getting out of control, the team abandons the heist.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "After rescuing their injured comrade, the team piles into the car and speeds away.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 55,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 51,
+          "max": 61
+        },
+        "items": {
+          "Lolo 458": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 4
+          },
+          "Mercia SLR": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 4
+          },
+          "Echo R8": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 3
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "With their path cleared, the team scrambles into the car and speeds out of the lot.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 61,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 56,
+          "max": 68
+        },
+        "items": {
+          "Echo R8": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 5
+          },
+          "Mercia SLR": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 5
+          },
+          "Lolo 458": {
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 5
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle and Car Thief dash out to confront the guards.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A1F1",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "When reinforcements arrive, the crew are forced to flee and abandon their teammate.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A1F2",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "Having beaten the guards to a pulp, the rest of the crew is able to escape the lot.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

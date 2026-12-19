@@ -1,0 +1,891 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Find a way into the server room and steal the game studio's source code.",
+        "instances": 131
+      },
+      {
+        "id": "A1",
+        "text": "Imitator and Pickpocket exit the elevator carrying stacks of pizza boxes.",
+        "instances": 131
+      },
+      {
+        "id": "A1.1",
+        "text": "A security officer immediately confronts Imitator to check the order.",
+        "instances": 131
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The guard snorts, claiming it's not her problem.",
+        "instances": 58
+      },
+      {
+        "id": "A1.2",
+        "text": "She asks Imitator for the name of the person who made the order.",
+        "instances": 58
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Imitator stumbles over their words, prompting the guard to speak to the coding team.",
+        "instances": 18
+      },
+      {
+        "id": "A1.3",
+        "text": "With a guard standing nearby, Pickpocket spots an opportunity to earn their trust.",
+        "instances": 18
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "With a deft move, Pickpocket lifts the radio and gently slides it across the floor.",
+        "instances": 17
+      },
+      {
+        "id": "A1.4",
+        "text": "Pickpocket tells the guard she's dropped something, gesturing to the radio.",
+        "instances": 17
+      },
+      {
+        "id": "A1.5",
+        "text": "Imitator admits there must've been a mistake and offers the pizzas for free.",
+        "instances": 17
+      },
+      {
+        "id": "A1.6",
+        "text": "Having earned her trust, the guard lets the team deliver the pizzas to the developers.",
+        "instances": 17
+      },
+      {
+        "id": "A2",
+        "text": "Imitator and Pickpocket enter the dev room with the pizza.",
+        "instances": 130
+      },
+      {
+        "id": "A2.1",
+        "text": "Imitator places the boxes on the desk and the game developers pile in.",
+        "instances": 130
+      },
+      {
+        "id": "A2.2",
+        "text": "As they're eating, Imitator surprises them with a demand for payment.",
+        "instances": 130
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Pickpocket manages to unclip a security key fob from an overweight gentleman.",
+        "instances": 83
+      },
+      {
+        "id": "A3",
+        "text": "With access to the server room acquired, they leave the devs to enjoy the pizza.",
+        "instances": 83
+      },
+      {
+        "id": "A3.1",
+        "text": "Hiding in the conference suite, Imitator tells the others to join them.",
+        "instances": 127
+      },
+      {
+        "id": "A3.2",
+        "text": "Having gained access to the stairwell, Hacker and Techie reach the fire exit.",
+        "instances": 127
+      },
+      {
+        "id": "A3.3",
+        "text": "Pickpocket notices the door is alarmed and the security office is only a few feet away.",
+        "instances": 127
+      },
+      {
+        "id": "A3.4",
+        "text": "Imitator positions themself to intercept the guards.",
+        "instances": 127
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Pickpocket ushers the team through while Imitator delays the security guards.",
+        "instances": 69
+      },
+      {
+        "id": "A4",
+        "text": "Imitator apologizes for setting off the alarm, claiming they went the wrong way.",
+        "instances": 69
+      },
+      {
+        "id": "A4.1",
+        "text": "The guards point Imitator in the right direction and tell them to leave.",
+        "instances": 113
+      },
+      {
+        "id": "A4.2",
+        "text": "Pickpocket accompanies Techie to the server room to locate the code repository.",
+        "instances": 124
+      },
+      {
+        "id": "A4.3",
+        "text": "Meanwhile, Imitator helps Hacker find a quiet terminal to prepare for the breach.",
+        "instances": 124
+      },
+      {
+        "id": "A4.4",
+        "text": "Entering the server room, Pickpocket spots a technician working late.",
+        "instances": 124
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Techie tucks the dongle into an unused USB slot beneath the cable nest.",
+        "instances": 77
+      },
+      {
+        "id": "A5",
+        "text": "Hacker connects to the dongle from his terminal while Imitator keeps watch.",
+        "instances": 115
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The system is breached, and Hacker begins unlocking the source directories.",
+        "instances": 61
+      },
+      {
+        "id": "A6",
+        "text": "Hacker packages the game engine data and uploads it to an encrypted remote archive.",
+        "instances": 95
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Techie locates the switch and toggles it to disable write protection.",
+        "instances": 58
+      },
+      {
+        "id": "A7",
+        "text": "Hacker wipes the server clean, leaving no trace of the game's codebase behind.",
+        "instances": 58
+      },
+      {
+        "id": "A7.1",
+        "text": "On the way out, Imitator overhears a courier delivering confidential concept art to reception.",
+        "instances": 58
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The receptionist isn't convinced by Imitator's story and calls in security.",
+        "instances": 21
+      },
+      {
+        "id": "A7.3",
+        "text": "The others make a break for the fire exit while Imitator is confronted.",
+        "instances": 21
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The guard is persuaded by Imitator's confidence and lets the crew through.",
+        "instances": 40
+      },
+      {
+        "id": "A2",
+        "text": "Imitator and Pickpocket enter the dev room with the pizza.",
+        "instances": 130
+      },
+      {
+        "id": "A2.1",
+        "text": "Imitator places the boxes on the desk and the game developers pile in.",
+        "instances": 130
+      },
+      {
+        "id": "A2.2",
+        "text": "As they're eating, Imitator surprises them with a demand for payment.",
+        "instances": 130
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Pickpocket ushers the team through but Imitator is apprehended.",
+        "instances": 58
+      },
+      {
+        "id": "A3.5",
+        "text": "Imitator apologizes for setting the alarm off, but the guards don't buy his explanation.",
+        "instances": 58
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Embarrassed by Imitator's emotional display, the guards let him go.",
+        "instances": 44
+      },
+      {
+        "id": "A4.1",
+        "text": "The guards point Imitator in the right direction and tell them to leave.",
+        "instances": 113
+      },
+      {
+        "id": "A4.2",
+        "text": "Pickpocket accompanies Techie to the server room to locate the code repository.",
+        "instances": 124
+      },
+      {
+        "id": "A4.3",
+        "text": "Meanwhile, Imitator helps Hacker find a quiet terminal to prepare for the breach.",
+        "instances": 124
+      },
+      {
+        "id": "A4.4",
+        "text": "Entering the server room, Pickpocket spots a technician working late.",
+        "instances": 124
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "Imitator signs for the delivery with a smile, as if he was expecting it.",
+        "instances": 37
+      },
+      {
+        "id": "A7.2",
+        "text": "With more blackmail material acquired, Imitator leads the crew toward the exit.",
+        "instances": 37
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The guard opens the top box, finds a Hawaiian pizza, and waves them through.",
+        "instances": 73
+      },
+      {
+        "id": "A2",
+        "text": "Imitator and Pickpocket enter the dev room with the pizza.",
+        "instances": 130
+      },
+      {
+        "id": "A2.1",
+        "text": "Imitator places the boxes on the desk and the game developers pile in.",
+        "instances": 130
+      },
+      {
+        "id": "A2.2",
+        "text": "As they're eating, Imitator surprises them with a demand for payment.",
+        "instances": 130
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "The guard grabs Pickpocket by the wrist and twists his arm behind him.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Hacker is locked out mid-transfer as the system severs the wireless link.",
+        "instances": 54
+      },
+      {
+        "id": "A5.1",
+        "text": "Techie is called and told to move the dongle to another port.",
+        "instances": 54
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The virus tunnels through the system's defenses, granting Hacker access to the codebase.",
+        "instances": 34
+      },
+      {
+        "id": "A6",
+        "text": "Hacker packages the game engine data and uploads it to an encrypted remote archive.",
+        "instances": 95
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "A coder catches Pickpocket and accuses him of groping her.",
+        "instances": 47
+      },
+      {
+        "id": "A2.3",
+        "text": "Imitator laughs off the accusation while making a hasty exit into the corridor.",
+        "instances": 47
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Pickpocket bumps into the man and lifts the fob, apologizing profusely for the incident.",
+        "instances": 44
+      },
+      {
+        "id": "A3.1",
+        "text": "Hiding in the conference suite, Imitator tells the others to join them.",
+        "instances": 127
+      },
+      {
+        "id": "A3.2",
+        "text": "Having gained access to the stairwell, Hacker and Techie reach the fire exit.",
+        "instances": 127
+      },
+      {
+        "id": "A3.3",
+        "text": "Pickpocket notices the door is alarmed and the security office is only a few feet away.",
+        "instances": 127
+      },
+      {
+        "id": "A3.4",
+        "text": "Imitator positions themself to intercept the guards.",
+        "instances": 127
+      },
+      {
+        "id": "A2.5",
+        "text": "With their route to the servers secured, the pair look for a quiet place to make a call.",
+        "instances": 44
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Again, the system detects Hacker's intrusion, locking him out of the terminal.",
+        "instances": 20
+      },
+      {
+        "id": "A5.2",
+        "text": "Hacker gives up, grabs a portable hard drive, and heads to the server room.",
+        "instances": 20
+      },
+      {
+        "id": "A5.3",
+        "text": "When Pickpocket lets them in, the technician becomes irate and asks what's happening.",
+        "instances": 20
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "Imitator overplays it, claiming the system's firewall has collapsed.",
+        "instances": 8
+      },
+      {
+        "id": "A5.4",
+        "text": "With his bullshit detector flashing, the technician plays along and steps out to find help.",
+        "instances": 8
+      },
+      {
+        "id": "A5.5",
+        "text": "While Hacker is setting up a direct link, security personnel swarm the room.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Techie fails to find the switch before the technician starts asking questions.",
+        "instances": 37
+      },
+      {
+        "id": "A6.1",
+        "text": "When he demands to see some ID, Techie calls in Imitator for assistance.",
+        "instances": 37
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "Suitably confused, the technician leaves to find a colleague to back him up.",
+        "instances": 23
+      },
+      {
+        "id": "A8",
+        "text": "The crew works quickly to locate and destroy as many hard drives as possible.",
+        "instances": 23
+      },
+      {
+        "id": "A8.1",
+        "text": "By the time he returns, most of the code repository is beyond recovery.",
+        "instances": 23
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The technician sees what Techie is doing and starts interrogating her.",
+        "instances": 47
+      },
+      {
+        "id": "A4.5",
+        "text": "Techie attempts to brush him off with a stream of jargon-filled gibberish.",
+        "instances": 47
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Pickpocket inserts the dongle into a vacant port on the underside of the patch panel.",
+        "instances": 38
+      },
+      {
+        "id": "A5",
+        "text": "Hacker connects to the dongle from his terminal while Imitator keeps watch.",
+        "instances": 115
+      },
+      {
+        "id": "A4.7",
+        "text": "Techie tells the technician to get back to work and let them do their jobs.",
+        "instances": 38
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "They fumble the bluff, and the technician blocks their access to the server.",
+        "instances": 14
+      },
+      {
+        "id": "A6.2",
+        "text": "Imitator and Pickpocket wrestle him away as he shouts for aid.",
+        "instances": 14
+      },
+      {
+        "id": "A9",
+        "text": "The others manage to destroy half of the hard drives before his colleagues show up.",
+        "instances": 14
+      },
+      {
+        "id": "A9.1",
+        "text": "When the development team turns up, the crew is forced to fight their way to the fire exit.",
+        "instances": 14
+      },
+      {
+        "id": "A9.2",
+        "text": "In the melee, Imitator and Hacker are dogpiled and abandoned.",
+        "instances": 14
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "A9S"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The employee notices Pickpocket's clumsy attempt and shoves him to the floor.",
+        "instances": 3
+      },
+      {
+        "id": "A2.4",
+        "text": "Hearing raised voices, the security guards come rushing over.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "Imitator convinces the techie they're specialists attending to a serious power issue.",
+        "instances": 12
+      },
+      {
+        "id": "B6",
+        "text": "Hacker asks him to go and fetch a grounding strap, pronto!",
+        "instances": 12
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "Hacker hits a wall when the system identifies the operation as a hostile request.",
+        "instances": 5
+      },
+      {
+        "id": "B6.1",
+        "text": "All project data is locked and the system awaits manual clearance from a verified admin user.",
+        "instances": 5
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The guards drag Imitator into the office to interrogate him.",
+        "instances": 14
+      },
+      {
+        "id": "A3.6",
+        "text": "Seeing Imitator in trouble, the others rush over to help.",
+        "instances": 14
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Pickpocket grabs the spray and fires a burst into the eyes of both guards.",
+        "instances": 11
+      },
+      {
+        "id": "A4.2",
+        "text": "Pickpocket accompanies Techie to the server room to locate the code repository.",
+        "instances": 124
+      },
+      {
+        "id": "A4.3",
+        "text": "Meanwhile, Imitator helps Hacker find a quiet terminal to prepare for the breach.",
+        "instances": 124
+      },
+      {
+        "id": "A4.4",
+        "text": "Entering the server room, Pickpocket spots a technician working late.",
+        "instances": 124
+      },
+      {
+        "id": "A3.8",
+        "text": "The others pile in and subdue the blinded brutes, knocking them out quickly and quietly.",
+        "instances": 11
+      },
+      {
+        "id": "A3.9",
+        "text": "Leaving the guards slumped in their office, the crew continues with its mission.",
+        "instances": 11
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "Noticing the attempt, the guard spins and punches Pickpocket with a firm sock to the jaw.",
+        "instances": 3
+      },
+      {
+        "id": "A3.7",
+        "text": "The other guard calls for backup, and her colleagues come running.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Pickpocket drops the wireless device in full view of the technician.",
+        "instances": 9
+      },
+      {
+        "id": "A4.6",
+        "text": "Spotting a prohibited item, the technician runs off shouting for security.",
+        "instances": 9
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "Hacker launches the virus and gains access to the lower-level directories.",
+        "instances": 7
+      },
+      {
+        "id": "B7",
+        "text": "Techie connects the portable drive and the source code is downloaded.",
+        "instances": 7
+      },
+      {
+        "id": "B7.1",
+        "text": "Imitator and Pickpocket pull the server apart, shattering the storage modules one by one.",
+        "instances": 7
+      },
+      {
+        "id": "B7.2",
+        "text": "The team leaves the server room to exit, unaware that some drives remain intact.",
+        "instances": 7
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B7S"
+  }
+]

@@ -1,0 +1,619 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Using sleight of hand, Muscle #1 and Muscle #2 hide their weapons.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler suggests using a testing kit instead to ensure Driz remains sober.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "To dissuade him, Imitator jokes it'll be easier to negotiate if Drizzle is high.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator asserts that applying coke to your gums is the best way to test its purity.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler says it'll work quicker if taken orally, reminding Driz he's a busy man.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler says his boss won't let him negotiate and threatens to pull out.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "The crew plays on Drizzle’s beef with Tendies to make him jealous and push for a deal.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler refuses, claiming their boss will have them killed.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator explains how the products combine to induce a state of frenzied arousal.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator explains their product is likely interacting with another medication.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A8S1",
+    "point": {
+      "x": 2300,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team escapes with the cash, having successfully ripped off their famous client.",
+      "outcome": "",
+      "rewards": {
+        "money": 10331828,
+        "respect": 105,
+        "moneyRange": {
+          "min": 10117000,
+          "max": 10619000
+        },
+        "respectRange": {
+          "min": 95,
+          "max": 116
+        }
+      }
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator insists that he doesn't have the time or tools to meet his request.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 650
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler steps in, offering Driz an exclusive product that's stashed in the car.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 2000,
+      "y": 650
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 provide covering fire to allow the crew to escape.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B7S1",
+    "point": {
+      "x": 2300,
+      "y": 622
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Under a barrage of gunfire, the team narrowly escapes with the cash and their lives.",
+      "outcome": "",
+      "rewards": {
+        "money": 8830000,
+        "respect": 82,
+        "moneyRange": {
+          "min": 8575000,
+          "max": 9295000
+        },
+        "respectRange": {
+          "min": 76,
+          "max": 92
+        },
+        "hospital": [
+          "Muscle1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle #1 grabs the guard by the collar and dares him to try that again.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 1972,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The team escapes with the cash, leaving behind a case of PCP and a pile of dead bodies.",
+      "outcome": "",
+      "rewards": {
+        "money": 9669269,
+        "respect": 94,
+        "moneyRange": {
+          "min": 9132000,
+          "max": 10260000
+        },
+        "respectRange": {
+          "min": 85,
+          "max": 104
+        },
+        "hospital": [
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle #2 pulls a gun on the guard, making it clear they're not to be messed with.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B7S2",
+    "point": {
+      "x": 1972,
+      "y": 850
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Peppered by gunfire, the team somehow manages to escape without further injury.",
+      "outcome": "",
+      "rewards": {
+        "money": 8045000,
+        "respect": 72,
+        "moneyRange": {
+          "min": 7503000,
+          "max": 8557000
+        },
+        "respectRange": {
+          "min": 66,
+          "max": 81
+        },
+        "hospital": [
+          "Hustler",
+          "Muscle1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Seeing the team is in danger, Muscle #1 and Muscle #2 give covering fire.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B8S",
+    "point": {
+      "x": 1872,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "Their lives in danger, the team is forced to flee, leaving Muscle #2 behind.",
+      "outcome": "",
+      "rewards": {
+        "money": 6946764,
+        "respect": 63,
+        "moneyRange": {
+          "min": 6468000,
+          "max": 7409000
+        },
+        "respectRange": {
+          "min": 57,
+          "max": 70
+        },
+        "hospital": [
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler disarms the rapper and takes his weapon, restraining him in a chokehold.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 872,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The team leaves with nothing to show for their effort but a cap in Imitator's ass.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1472,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Hustler and Imitator are gunned down too, leaving the mission in ruins.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator",
+          "Hustler",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4S",
+    "point": {
+      "x": 1272,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "As they reach the car, Hustler shoves Driz aside before the team zooms off.",
+      "outcome": "",
+      "rewards": {
+        "money": 6170615,
+        "respect": 53,
+        "moneyRange": {
+          "min": 5890000,
+          "max": 6568000
+        },
+        "respectRange": {
+          "min": 49,
+          "max": 58
+        }
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "The guards lay into the team hard, bringing the mission to an abrupt end.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator",
+          "Hustler",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "His bodyguard draws a gun, forcing Muscle 1 to duck behind a piano.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 500,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "As Drizzle convulses on the floor, his guards give chase. Muscle 2 returns fire.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B1F1",
+    "point": {
+      "x": 272,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Muscle 2 slams the car into reverse and flees, leaving the crew to a grim fate.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator",
+          "Hustler",
+          "Muscle1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1F2",
+    "point": {
+      "x": 672,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The team escapes in its vehicle, with one seat empty and no reward to show.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Muscle1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1F3",
+    "point": {
+      "x": 772,
+      "y": 622
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Muscle 1 dives into the car and the team races off without payment.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The team's apologies are met with silence and Drizzle's guards force them to leave.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

@@ -1,0 +1,541 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator begs the guard to let them through, claiming the order is already late.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Thinking fast, Imitator rattles off a list of possible names.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to steal the guard's radio covertly.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to pickpocket a security fob while the devs figure out who's paying.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nPickpocket",
+      "story": "Pickpocket opens the fire door as Imitator gets ready to act.",
+      "roles": [
+        "Imitator",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "After identifying the right server, Techie tries to attach the wireless dongle discreetly.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker injects a tunneling virus into the code repository server.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "With the code secured, Techie tries to find the write-protect switch.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2600,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator detours to intercept the package, hoping to acquire some extra leverage.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 2572,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Despite Imitator's arrest, the crew escape with enough material to blackmail the game studio.",
+      "outcome": "Imitator's arrest soured a perfect entry into Twisted Pixel's studio. Imitator and Pickpocket got inside with a pizza delivery. Pickpocket then lifted a key fob while Imitator kept security busy long enough to sneak the others in. Upon finding the server, Techie inserted a dongle, giving Hacker access to strip the code repository. The game engine was duplicated and erased. But on the way out, Imitator pushed their luck hunting extra blackmail and was apprehended as the others fled.",
+      "rewards": {
+        "money": 32685000,
+        "respect": 156,
+        "moneyRange": {
+          "min": 31648000,
+          "max": 33518000
+        },
+        "respectRange": {
+          "min": 144,
+          "max": 173
+        },
+        "items": {},
+        "jail": [
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator starts crying and begs security not to call his boss.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2872,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team escapes the studio with enough leverage to bleed the company dry.",
+      "outcome": "The crew ghosted into Twisted Pixel's office and secured what it needed to stiff the studio. Imitator and Pickpocket bluffed their way in with pizza, Pickpocket swiping a key fob while Imitator stalled security to smuggle the others in. Finding the server, Techie plugged in a dongle, letting Hacker raid the code repository from another terminal. The source was stolen and wiped clean. On their way out, Imitator took some top secret concept art, giving them even more leverage to bleed the company dry.",
+      "rewards": {
+        "money": 37837500,
+        "respect": 179,
+        "moneyRange": {
+          "min": 35574000,
+          "max": 39488000
+        },
+        "respectRange": {
+          "min": 160,
+          "max": 196
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Imitator backs into the elevator, leaving Pickpocket to answer for the attempted theft.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "With the dongle seated inside another slot, Hacker tries to deploy the virus once more.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Passing another employee, Pickpocket tries to discreetly snatch his key fob.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nHacker",
+      "story": "Imitator and Hacker improvise a technical reason for their presence.",
+      "roles": [
+        "Imitator",
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The entire crew is caught red-handed trying to steal the company's source code.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Pickpocket",
+          "Hacker",
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nHacker",
+      "story": "Imitator and Hacker show up to baffle the techie with jargon and waffle.",
+      "roles": [
+        "Imitator",
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2272,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The crew exits via the fire escape, ready to extort a hefty fee for the stolen data.",
+      "outcome": "The crew snuck into Twisted Pixel’s office and executed the data theft with cold precision. Imitator and Pickpocket breezed by security under the guise of a pizza delivery, snagging an employee key fob before sneaking the rest of the crew in. Finding the server, Techie slipped in a dongle, allowing Hacker to steal and upload the code. A technician showed up before the data could be wiped, but the team deflected him and destroyed the drives physically, wiping enough data to force the studio into paying out big",
+      "rewards": {
+        "money": 28891000,
+        "respect": 140,
+        "moneyRange": {
+          "min": 27668000,
+          "max": 29548000
+        },
+        "respectRange": {
+          "min": 128,
+          "max": 157
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie\nPickpocket",
+      "story": "Techie palms the dongle to Pickpocket while the technician is distracted.",
+      "roles": [
+        "Techie",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 2272,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Even with two teammates left behind, the crew escapes with enough material to extort a vast sum.",
+      "outcome": "The job was done, but at the cost of half the team behind bars. They bluffed their way in, snatched a key fob, cracked the system, and uploaded the code. Techie drew suspicion, putting the team in a tight spot. The technician demanded ID, and the team fumbled the bluff. A scuffle broke out. They wrecked half the drives and fought their way out. Imitator and Hacker were too slow and got dogpiled and arrested. But even with all the mess they left behind, the team still managed to extort the company for their payday.",
+      "rewards": {
+        "money": 24607000,
+        "respect": 124,
+        "moneyRange": {
+          "min": 23737000,
+          "max": 25640000
+        },
+        "respectRange": {
+          "min": 112,
+          "max": 136
+        },
+        "items": {},
+        "jail": [
+          "Imitator",
+          "Hacker"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Imitator and Pickpocket are detained when their pizza delivery ruse is exposed.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Pickpocket"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "With the coast clear, Hacker tries to deploy the tunneling virus directly.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "With no way to access the data, the crew has no option but to sneak out empty-handed.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to pickpocket the guard's pepper spray while he is distracted.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Backed into a corner, the crew gives up and is arrested for trespassing.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Pickpocket",
+          "Hacker",
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Unwilling to risk capture, the crew bolts for the fire escape, leaving the servers intact.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "They vanish from the scene with half the code still in the company’s hands.",
+      "outcome": "",
+      "rewards": {
+        "money": 20531000,
+        "respect": 107,
+        "moneyRange": {
+          "min": 19755000,
+          "max": 21663000
+        },
+        "respectRange": {
+          "min": 96,
+          "max": 118
+        },
+        "items": {}
+      }
+    }
+  }
+]

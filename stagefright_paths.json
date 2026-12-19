@@ -1,0 +1,635 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Ambush the mistress's car, take out her guards, and send a message to the mob boss."
+      },
+      {
+        "id": "A0",
+        "text": "Lookout positions himself atop the building overlooking the intersection."
+      },
+      {
+        "id": "A1",
+        "text": "Right on time, the mistress nears the ambush point, traveling in the back of a sedan."
+      },
+      {
+        "id": "A1.1",
+        "text": "Lookout alerts the ground team that the target is in the second vehicle."
+      },
+      {
+        "id": "A1.2",
+        "text": "Muscle #2 rams the first car as Sniper shoots out the second car's tires."
+      },
+      {
+        "id": "A1.3",
+        "text": "As both cars come to a halt, the team leaps out of the truck, guns at the ready."
+      },
+      {
+        "id": "A1.4",
+        "text": "The mistress and her guards exit the car, pistols drawn, forcing the team to take cover."
+      },
+      {
+        "id": "A1.5",
+        "text": "When Muscle #3 approaches, one bodyguard steps into the road and starts firing."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Lookout yells to distract the gangster but he remains focused."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The guard glances up, giving Muscle #1 the opening she needs to take him down."
+      },
+      {
+        "id": "A2",
+        "text": "As the team moves in on the target, the guards return fire, forcing the crew to back off."
+      },
+      {
+        "id": "A2.1",
+        "text": "With their vehicle immobilized, the guards whisk the mistress down the alleyway."
+      },
+      {
+        "id": "A2.2",
+        "text": "Muscle #2 follows the target to a cafe, only to be held hostage by a guard."
+      },
+      {
+        "id": "A2.3",
+        "text": "The mobster has Muscle #2 in a rear naked choke, warning he'll break his neck."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Sniper slams a round into the goon's temple, his head exploding like a piñata."
+      },
+      {
+        "id": "A3",
+        "text": "Muscle #2 brushes the brains off his jacket and approaches the mistress."
+      },
+      {
+        "id": "A3.1",
+        "text": "As the team closes in, another car screeches to a stop, more heavies pouring out."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The mob boss's goons gain the upper hand, subduing two members of the crew."
+      },
+      {
+        "id": "A3.6",
+        "text": "Amid the tense standoff, the mistress emerges and calls for a ceasefire."
+      },
+      {
+        "id": "B1",
+        "text": "She glides elegantly through the chaos, her voice calm as she beckons the team's leader."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "Enforcer's deception fails and the gangsters step up to defend the mistress."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C2"
+  },
+  {
+    "id": "B1-C2F",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2F",
+        "text": "The sniper misses the shot and exposes his position to the enemy."
+      },
+      {
+        "id": "B1.3",
+        "text": "Before Sniper can react, a guard drops him with a pistol shot."
+      },
+      {
+        "id": "B1.4",
+        "text": "The gangsters pile into the one working sedan just as the cops arrive."
+      },
+      {
+        "id": "B1.5",
+        "text": "With the team pinned by the police, the mistress escapes, as does Lookout."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The guard looks up but Muscle 1 reacts too late, his shots missing the mark."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "A goon charges out to confront the threat but Enforcer drops her with ease."
+      },
+      {
+        "id": "A2",
+        "text": "As the team moves in on the target, the guards return fire, forcing the crew to back off."
+      },
+      {
+        "id": "A2.1",
+        "text": "With their vehicle immobilized, the guards whisk the mistress down the alleyway."
+      },
+      {
+        "id": "A2.2",
+        "text": "Muscle #2 follows the target to a cafe, only to be held hostage by a guard."
+      },
+      {
+        "id": "A2.3",
+        "text": "The mobster has Muscle #2 in a rear naked choke, warning he'll break his neck."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "The mistress falls for it, allowing Enforcer to twist her arm into submission."
+      },
+      {
+        "id": "B2",
+        "text": "With Enforcer's gun at her temple, she warns the guards to step back."
+      },
+      {
+        "id": "B2.1",
+        "text": "One guard ignores the order and charges headlong at Enforcer."
+      },
+      {
+        "id": "B2.2",
+        "text": "Sniper acts quickly, dispatching the guard with a long-distance headshot."
+      },
+      {
+        "id": "B2.3",
+        "text": "Startled by the gunfire, Enforcer loses his grip on the mistress."
+      },
+      {
+        "id": "B2.4",
+        "text": "A guard sacrifices his life for the mistress, shoving her toward his colleagues."
+      },
+      {
+        "id": "B2.5",
+        "text": "A shootout ensues, bullets flying in all directions."
+      },
+      {
+        "id": "B2.6",
+        "text": "Police cars screech onto the scene and an officer orders everyone to cease fire."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "Muscle 1 ruthlessly guns down the two police officers."
+      },
+      {
+        "id": "B3",
+        "text": "As reinforcements arrive, Lookout alerts the team to the escalating situation."
+      },
+      {
+        "id": "B3.1",
+        "text": "Lookout orders Sniper to open fire on the second squad car."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "Sniper misses, receiving a volley of gunfire in return as she takes cover."
+      },
+      {
+        "id": "B3.2",
+        "text": "As more officers flood the scene, the team scatters, allowing the mistress to escape."
+      },
+      {
+        "id": "B3.3",
+        "text": "The sniper and lookout sneak off while the others are busted."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3F"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Lookout creates a distraction and Muscle 2 headshots the guard."
+      },
+      {
+        "id": "A2",
+        "text": "As the team moves in on the target, the guards return fire, forcing the crew to back off."
+      },
+      {
+        "id": "A2.1",
+        "text": "With their vehicle immobilized, the guards whisk the mistress down the alleyway."
+      },
+      {
+        "id": "A2.2",
+        "text": "Muscle #2 follows the target to a cafe, only to be held hostage by a guard."
+      },
+      {
+        "id": "A2.3",
+        "text": "The mobster has Muscle #2 in a rear naked choke, warning he'll break his neck."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Sniper's shot grazes the gangster's ear but he's unfazed by the near miss."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Muscle 1 blasts the goon's head open, its contents spilling like an underboiled egg."
+      },
+      {
+        "id": "A3",
+        "text": "Muscle #2 brushes the brains off his jacket and approaches the mistress."
+      },
+      {
+        "id": "A3.1",
+        "text": "As the team closes in, another car screeches to a stop, more heavies pouring out."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Two toughs are downed as Sniper's gunfire keeps a third pinned behind a vehicle."
+      },
+      {
+        "id": "A4",
+        "text": "To stop the bloodshed, the mistress emerges from hiding and calls for a ceasefire."
+      },
+      {
+        "id": "A4.1",
+        "text": "She offers to hand over her valuables if anyone can defeat her bodyguard in a fistfight."
+      },
+      {
+        "id": "A4.2",
+        "text": "Enforcer accepts the duel, seizing the chance to send a message to the mob boss."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Enforcer is caught off guard by a low blow and is finished by a savage uppercut."
+      },
+      {
+        "id": "B2.5",
+        "text": "A shootout ensues, bullets flying in all directions."
+      },
+      {
+        "id": "B2.6",
+        "text": "Police cars screech onto the scene and an officer orders everyone to cease fire."
+      },
+      {
+        "id": "A4.3",
+        "text": "With the mission falling apart, the team draws their weapons and moves in."
+      },
+      {
+        "id": "A4.4",
+        "text": "This prompts the bodyguard to drag the mistress to cover behind a wrecked sedan."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "Muscle 1 falls to a gut shot. Enforcer hits back but is taken down too."
+      },
+      {
+        "id": "B2.7",
+        "text": "With the team in disarray, the mistress and her guard make a break for the third sedan."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C2"
+  },
+  {
+    "id": "B2-C2P",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2P",
+        "text": "The shot pierces the windshield, killing the driver and causing the car to crash."
+      },
+      {
+        "id": "B2.8",
+        "text": "Risking their lives, the cops rush across the street to check on the vehicle."
+      },
+      {
+        "id": "B2.9",
+        "text": "Muscle 2 and Muscle 3 stalk toward the officers and gun them down."
+      },
+      {
+        "id": "B2.10",
+        "text": "They smash their way into the car, discovering the mistress alive but gravely wounded."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2S"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "The sniper cuts down the first cop with precision, dropping the second soon after."
+      },
+      {
+        "id": "B4",
+        "text": "Shaken by the team's merciless slaughter of the police officers, the gangsters back down."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4S"
+  },
+  {
+    "id": "B1-C2P",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2P",
+        "text": "The sniper downs two guards in quick succession, turning the tide in the team's favor."
+      },
+      {
+        "id": "B2.6",
+        "text": "Police cars screech onto the scene and an officer orders everyone to cease fire."
+      },
+      {
+        "id": "B1.6",
+        "text": "A shootout breaks out across the street as the crew tries to finish the job."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C2F",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2F",
+        "text": "Sniper's shot falls short, allowing the mistress to escape."
+      },
+      {
+        "id": "B2.11",
+        "text": "Sniper hears boots stomping up the stairway behind him—trouble has arrived."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Muscle 1 rushes the shot and misses, forcing the team to retreat."
+      },
+      {
+        "id": "A2.4",
+        "text": "With the odds already turning against them, a third sedan arrives on scene."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Enforcer dominates the fight, knocking the goon out with a sweet right cross."
+      },
+      {
+        "id": "A5",
+        "text": "With the team focused on the brawl, the mistress escapes, fleeing with one of the goons."
+      },
+      {
+        "id": "A5.1",
+        "text": "Sniper spots the mistress and adjusts his aim, finger steady on the trigger."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "As they cross the street, Sniper drops the gangster with a shot to the chest."
+      },
+      {
+        "id": "A6",
+        "text": "The team apprehends the mistress and drags her back to the car."
+      },
+      {
+        "id": "A6.1",
+        "text": "Grabbing her valuables, Muscle 1 warns they'll take a piece of her too next time."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6S"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "As Muscle 3 steps into the open, another gangster ambushes him."
+      },
+      {
+        "id": "A1.6",
+        "text": "Overzealous, the team pushes forward, with Muscle 1 taking a hit to the leg."
+      },
+      {
+        "id": "A1.7",
+        "text": "The situation deteriorates further as reinforcements from the mob arrive to take control."
+      },
+      {
+        "id": "A1.8",
+        "text": "Enforcer and Muscle 2 surrender but the goons beat them senseless anyway."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Sniper miscalculates and the bullet tears through the mistress's arm."
+      },
+      {
+        "id": "A7",
+        "text": "The gangster scurries away like a coward, leaving the mistress to an uncertain fate."
+      },
+      {
+        "id": "A7.1",
+        "text": "The team moves in and relieves the mistress of her valuables."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S"
+  }
+]

@@ -1,0 +1,925 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Distract the pastor and rob as much as you can from the church."
+      },
+      {
+        "id": "A1",
+        "text": "Arriving for the funeral service, the crew gathers outside the church."
+      },
+      {
+        "id": "A1.1",
+        "text": "Picklock leads the way as they blend into the crowd of mourners."
+      },
+      {
+        "id": "A1.2",
+        "text": "Pastor Williams greets everyone at the door, scrutinizing their demeanor intently."
+      },
+      {
+        "id": "A1.3",
+        "text": "As they take their seats, Thief spots the collection plate being passed around."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "His clumsy effort draws attention, and Thief hands the plate to Pickpocket."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The plate is deliberately tipped by Thief, allowing some cash to fall to the floor."
+      },
+      {
+        "id": "A2-R1",
+        "text": "When nobody is looking, Thief scoops up a large wad of notes."
+      },
+      {
+        "id": "A2",
+        "text": "Pastor Williams approaches the pulpit and begins his eulogy for the deceased."
+      },
+      {
+        "id": "A2.1",
+        "text": "With a heartfelt tribute complete, the grieving crowd gets up to pay their respects."
+      },
+      {
+        "id": "A2.2",
+        "text": "Pickpocket pulls out his spare cell phone and approaches the open casket."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Pickpocket puts down a small amount of cash but scoops up far more than he donated."
+      },
+      {
+        "id": "A2-R2",
+        "text": "A fistful of cash is taken by Pickpocket and discreetly palmed to Thief."
+      },
+      {
+        "id": "A2",
+        "text": "Pastor Williams approaches the pulpit and begins his eulogy for the deceased."
+      },
+      {
+        "id": "A2.1",
+        "text": "With a heartfelt tribute complete, the grieving crowd gets up to pay their respects."
+      },
+      {
+        "id": "A2.2",
+        "text": "Pickpocket pulls out his spare cell phone and approaches the open casket."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Pickpocket takes exactly as much as he donated, achieving nothing."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "A mourner slaps Pickpocket and tells him to show some respect for the dead."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Leaning in to kiss the corpse's hand, Pickpocket slips the cell phone inside its sleeve."
+      },
+      {
+        "id": "A3",
+        "text": "The casket lid is fastened shut and the pastor leads the pallbearers outside."
+      },
+      {
+        "id": "A3.1",
+        "text": "Pickpocket calls the hidden phone, halting the procession abruptly."
+      },
+      {
+        "id": "A3.2",
+        "text": "Picklock and Thief use the distraction to hide in the confessional booth."
+      },
+      {
+        "id": "A3.3",
+        "text": "Pastor Williams finds the phone and the procession continues, Pickpocket following it outside."
+      },
+      {
+        "id": "A3.4",
+        "text": "With the coast clear, Thief dons the cassock and leads Picklock to the vestry."
+      },
+      {
+        "id": "A3.5",
+        "text": "Thief disperses the lingering choristers as Picklock approaches the door."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The lock yields to Picklock, allowing the pair to enter the vestry."
+      },
+      {
+        "id": "A4",
+        "text": "Picklock pulls the door shut and stands guard while Thief gets to work."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The lock resists Picklock's attempt to pick his way in."
+      },
+      {
+        "id": "A3.6",
+        "text": "Wary of attracting suspicion, Picklock heads off to find an alternative way in."
+      },
+      {
+        "id": "A3.7",
+        "text": "Picklock finds a maintenance closet that might contain a set of keys."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Picklock's efforts are resisted as the door refuses to give up its secrets."
+      },
+      {
+        "id": "A3.8",
+        "text": "Abandoning the vestry, the pair stalk the other rooms for stealable items."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B3-C1"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "A subtle click sees the door submit to Picklock's skills."
+      },
+      {
+        "id": "A3.9",
+        "text": "Picklock searches the pegboard and finds the key to the vestry."
+      },
+      {
+        "id": "A4",
+        "text": "Picklock pulls the door shut and stands guard while Thief gets to work."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "After looking high, low, and somewhere in-between, Thief finds nothing worth taking."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The church's charity donation box is located and busted open."
+      },
+      {
+        "id": "A5-R1",
+        "text": "Thief clears out the entire charity fund without a shred of guilt."
+      },
+      {
+        "id": "A5",
+        "text": "Picklock gets a call from Pickpocket informing him that Pastor Williams is returning!"
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Picklock's effort fails and the pastor storms inside with righteous fury."
+      },
+      {
+        "id": "A5.1",
+        "text": "The pastor sees Thief's cassock and softens, but still demands an explanation."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Picklock blocks the locking mechanism with his lockpicks, frustrating the pastor."
+      },
+      {
+        "id": "A6",
+        "text": "When Pastor Williams makes for the other door, the pair slip out quickly through the side."
+      },
+      {
+        "id": "A6.1",
+        "text": "Back at the funeral, Pickpocket sees his teammates leaving."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Waiting until the casket is being lowered, Pickpocket starts dipping into people's pockets."
+      },
+      {
+        "id": "A7-R1",
+        "text": "Pickpocket rakes in six figures before deciding enough is enough."
+      },
+      {
+        "id": "A7",
+        "text": "The pickpocket backs away from the crowd and sneaks off to rejoin his teammates."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7S"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Pickpocket's attempt is noticed, but her intentions are disguised with a sobbing fit."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "A furious woman spins around and cracks Pickpocket in the head with her handbag."
+      },
+      {
+        "id": "A6.2",
+        "text": "Realizing what's happening, the crowd turns on Pickpocket, breaking both of his legs."
+      },
+      {
+        "id": "A6.3",
+        "text": "Picklock and Thief see the melee from a distance and wisely choose to leave."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "left",
+    "target": "A6S"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "A single mourner is pickpocketed while waiting to toss dirt upon the casket."
+      },
+      {
+        "id": "A7-R2",
+        "text": "Emptying their billfold, Pickpocket pockets a five-figure sum."
+      },
+      {
+        "id": "A7.1",
+        "text": "Several people start mumbling, so the cutpurse skulks off toward her teammates."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7S2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Picklock grabs the Book of Mormon and bashes Pastor Williams over the head, knocking him out."
+      },
+      {
+        "id": "A5.3",
+        "text": "The pair leave the vestry in a hurry, alerting the choristers in their haste."
+      },
+      {
+        "id": "A5.5",
+        "text": "Hearing the commotion, Pickpocket realizes it's time for him to leave."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C4"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The pastor sees Picklock coming and shoves him to the ground."
+      },
+      {
+        "id": "A5.2",
+        "text": "Grabbing a crucifix from his desk, the pastor looms toward Thief menacingly."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C4F",
+    "origin": "A5-C4",
+    "stories": [
+      {
+        "id": "A5-C4F",
+        "text": "Pickpocket tries to interfere with the casket but slips and falls into the grave."
+      },
+      {
+        "id": "A5.6",
+        "text": "The mourners notice the others and give chase to help the choirboys."
+      },
+      {
+        "id": "A5.7",
+        "text": "Picklock and Thief are set upon by the angry crowd and almost kicked to death."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5F2"
+  },
+  {
+    "id": "A5-C4P",
+    "origin": "A5-C4",
+    "stories": [
+      {
+        "id": "A5-C4P",
+        "text": "Pickpocket unclips a casket strap, causing it to tip the body out into the grave."
+      },
+      {
+        "id": "A5.8",
+        "text": "The crowd rushes to rectify the situation, allowing Pickpocket to sprint to the vehicle."
+      },
+      {
+        "id": "A5.9",
+        "text": "The trio dole out a thrashing to the choirboys, losing some cash in the scuffle."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "top",
+    "target": "A5S"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Thief gets too close to the corpse and is scolded by a verger."
+      },
+      {
+        "id": "A2.3",
+        "text": "Several mourners drag Thief away and frog-march him outside."
+      },
+      {
+        "id": "A2.4",
+        "text": "The cops are called, leaving Picklock and Pickpocket no choice but to call off the robbery."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The phone is passed, and a hysterical sobbing display from Thief masks the drop."
+      },
+      {
+        "id": "A3",
+        "text": "The casket lid is fastened shut and the pastor leads the pallbearers outside."
+      },
+      {
+        "id": "A3.1",
+        "text": "Pickpocket calls the hidden phone, halting the procession abruptly."
+      },
+      {
+        "id": "A3.2",
+        "text": "Picklock and Thief use the distraction to hide in the confessional booth."
+      },
+      {
+        "id": "A3.3",
+        "text": "Pastor Williams finds the phone and the procession continues, Pickpocket following it outside."
+      },
+      {
+        "id": "A3.4",
+        "text": "With the coast clear, Thief dons the cassock and leads Picklock to the vestry."
+      },
+      {
+        "id": "A3.5",
+        "text": "Thief disperses the lingering choristers as Picklock approaches the door."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "Picklock fails to see the choirboys approach and Thief is caught stealing."
+      },
+      {
+        "id": "B3.1",
+        "text": "The pair are barricaded in as the choirboys call for help."
+      },
+      {
+        "id": "B3.2",
+        "text": "With every exit locked or blocked, Picklock and Thief are forced to accept their fate."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B3F"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "Thief finds a donation box for the poor, but it's locked."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "top",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "The lock is too old and robust for Picklock to bypass with her picks."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "left",
+    "input": "top",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "The lock clicks open with a twist and a turn from Picklock's fingers."
+      },
+      {
+        "id": "B4-R1",
+        "text": "Several wrapped wads of cash are pilfered from the poor box."
+      },
+      {
+        "id": "B5",
+        "text": "Overhearing their antics, several choirboys wander in and start questioning the team."
+      },
+      {
+        "id": "B5.1",
+        "text": "When they see Picklock looting the poor box, a scuffle breaks out."
+      },
+      {
+        "id": "B5.2",
+        "text": "The choirboys are shoved out of the room and the door is barricaded."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "top",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "With the lock stuck and no key to be found, Thief tries to bash the box open."
+      },
+      {
+        "id": "B4.1",
+        "text": "The noise alerts the choirboys, who sneak off to inform the pastor."
+      },
+      {
+        "id": "B4.2",
+        "text": "Aided by funeral-goers and choristers, the pastor corners the thieves in the sacristy."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4F"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "Thief finds a key just as Picklock pops the lock, much to their amusement."
+      },
+      {
+        "id": "B4-R1",
+        "text": "Several wrapped wads of cash are pilfered from the poor box."
+      },
+      {
+        "id": "B5",
+        "text": "Overhearing their antics, several choirboys wander in and start questioning the team."
+      },
+      {
+        "id": "B5.1",
+        "text": "When they see Picklock looting the poor box, a scuffle breaks out."
+      },
+      {
+        "id": "B5.2",
+        "text": "The choirboys are shoved out of the room and the door is barricaded."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B5-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Despite wrecking the place, Thief still can't find anything decent."
+      },
+      {
+        "id": "A4.1",
+        "text": "The duo gives up on the vestry and heads for the alms room instead."
+      },
+      {
+        "id": "A4.2",
+        "text": "Fixed to the wall, Thief immediately spots a poor box loaded with cash."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C1"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "A chaotic and noisy search ends with Thief finding a tithe box."
+      },
+      {
+        "id": "A5-R2",
+        "text": "Thief takes most of the cash from the box, leaving only coins behind."
+      },
+      {
+        "id": "A5",
+        "text": "Picklock gets a call from Pickpocket informing him that Pastor Williams is returning!"
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "Pastor Williams plunges the crucifix into Thief's neck, puncturing his artery."
+      },
+      {
+        "id": "A5.10",
+        "text": "Picklock tries to run, but the pastor strangles him with a set of mala beads."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5F"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "Using a metal Quran stand, Thief blocks the pastor's attacks."
+      },
+      {
+        "id": "A5.4",
+        "text": "The vestry door is blocked with a chair and the pair run out, alerting the choristers."
+      },
+      {
+        "id": "A5.5",
+        "text": "Hearing the commotion, Pickpocket realizes it's time for him to leave."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C4"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Picklock's nimble fingers secure a wad of cash with minimal fuss."
+      },
+      {
+        "id": "A2-R3",
+        "text": "A small amount of cash is stolen and nimbly passed over to Thief."
+      },
+      {
+        "id": "A2",
+        "text": "Pastor Williams approaches the pulpit and begins his eulogy for the deceased."
+      },
+      {
+        "id": "A2.1",
+        "text": "With a heartfelt tribute complete, the grieving crowd gets up to pay their respects."
+      },
+      {
+        "id": "A2.2",
+        "text": "Pickpocket pulls out his spare cell phone and approaches the open casket."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "Thief tries every window and door, but none of them will budge."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "Thief finds a catch that opens the window, allowing the pair to escape."
+      },
+      {
+        "id": "B6",
+        "text": "Back at the funeral, people line up to console the grieving widow."
+      },
+      {
+        "id": "B6.1",
+        "text": "Pickpocket notices she's sporting a rather expensive handbag."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "An old gentleman sees Pickpocket's wandering hands and stabs him with a flick knife."
+      },
+      {
+        "id": "B7.1",
+        "text": "The furious widow removes her shoe and punctures Pickpocket's eyeball with the heel."
+      },
+      {
+        "id": "B7.2",
+        "text": "As the mourners take turns attacking Pickpocket, the others head for the car."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7S2"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "A deft move sees Pickpocket lift a clutch purse from the widow's coat pocket."
+      },
+      {
+        "id": "B6-C1P",
+        "text": "A deft move sees Pickpocket lift a clutch purse from the widow's coat pocket."
+      },
+      {
+        "id": "B7-R1",
+        "text": "The purse is emptied and returned, a large wad of cash added to the team's collection."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7S"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "The door yields to Picklock's picks and the pair flee across the chancel toward the exit."
+      },
+      {
+        "id": "B6",
+        "text": "Back at the funeral, people line up to console the grieving widow."
+      },
+      {
+        "id": "B6.1",
+        "text": "Pickpocket notices she's sporting a rather expensive handbag."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "Picklock takes too long, and there is trouble waiting when the door is finally unlocked."
+      },
+      {
+        "id": "B5.3",
+        "text": "Outmanned and outmaneuvered, the pair are apprehended by the church staff."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "color": "#FFFFFF",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1X"
+  }
+]

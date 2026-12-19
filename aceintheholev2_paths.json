@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Infiltrate the casino, eliminate the guards, and make it out before the situation escalates.",
+        "instances": 111
+      },
+      {
+        "id": "A1",
+        "text": "Driver transports the team to the casino, dropping them off in the parking lot.",
+        "instances": 111
+      },
+      {
+        "id": "A1.1",
+        "text": "At the employee entrance, Imitator presents his ID and is waved through security.",
+        "instances": 111
+      },
+      {
+        "id": "A1.2",
+        "text": "Imitator takes the elevator down to the service level, posing as a member of staff.",
+        "instances": 111
+      },
+      {
+        "id": "A1.2 Cont",
+        "text": "The guard at the desk also demands to see some ID. Imitator obliges and moves on.",
+        "instances": 111
+      },
+      {
+        "id": "A1.3",
+        "text": "Entering the laundry Imitator, snatches an employee uniform and gets changed.",
+        "instances": 111
+      },
+      {
+        "id": "A1.4",
+        "text": "Imitator tries to look busy until the laundry carts are needed.",
+        "instances": 111
+      },
+      {
+        "id": "A1.5",
+        "text": "A cleaner becomes suspicious and asks Imitator if he's supposed to be here.",
+        "instances": 111
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "A shaky voice betrays Imitator's nervousness and the employee calls security.",
+        "instances": 33
+      },
+      {
+        "id": "A1.6",
+        "text": "Imitator is taken away for questioning, jeopardizing the entire heist.",
+        "instances": 33
+      },
+      {
+        "id": "B2",
+        "text": "Unaware of Imitator's capture, Muscle #1 and Muscle #2 enter the casino.",
+        "instances": 33
+      },
+      {
+        "id": "B2.1",
+        "text": "They try to blend into the crowd, mingling with the hopeful patrons.",
+        "instances": 33
+      },
+      {
+        "id": "B2.2",
+        "text": "Muscle #1 heads to the bathroom to get ready for the next step.",
+        "instances": 33
+      },
+      {
+        "id": "B2.3",
+        "text": "Muscle #2 flags a guard, claiming that someone is shooting up in the restrooms.",
+        "instances": 33
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "Muscle #1 distracts the guard as Muscle #2 fells him with a rabbit punch.",
+        "instances": 20
+      },
+      {
+        "id": "B3",
+        "text": "Muscle #1 changes into the guard's uniform, pocketing his Taser and keycard.",
+        "instances": 32
+      },
+      {
+        "id": "B3.1",
+        "text": "The unconscious guard is left slumped on the toilet with the door pulled shut.",
+        "instances": 32
+      },
+      {
+        "id": "B3.2",
+        "text": "Muscle #1 calls Hacker to tell him they are ready for the next step.",
+        "instances": 32
+      },
+      {
+        "id": "B3.3",
+        "text": "Muscle #2 frogmarches Muscle #1 out of the bathroom as if he's a troublemaker.",
+        "instances": 32
+      },
+      {
+        "id": "B3.4",
+        "text": "Using the guard's security pass, the door to the service level is opened.",
+        "instances": 32
+      },
+      {
+        "id": "B3.5",
+        "text": "Hacker fires up his laptop and connects to the casino's security network.",
+        "instances": 32
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "The firewall quarantines the intrusion attempt before it reaches the sensor network.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3-C2"
+  },
+  {
+    "id": "B3-C2P",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2P",
+        "text": "The attack succeeds, allowing Hacker to simulate a vault intrusion.",
+        "instances": 11
+      },
+      {
+        "id": "B4",
+        "text": "As expected, two guards rush to the vault to investigate the breach alert.",
+        "instances": 30
+      },
+      {
+        "id": "B4 Cont",
+        "text": "One guard initiates the unlock procedure, allowing the second to proceed into the vault.",
+        "instances": 30
+      },
+      {
+        "id": "B4.1",
+        "text": "Seeing no sign of Imitator, Muscle #1 and Muscle #2 approach the vault.",
+        "instances": 30
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "The guards crumple under a lightning assault of Taser strikes and brutal violence.",
+        "instances": 19
+      },
+      {
+        "id": "B5",
+        "text": "Having eliminated security, the crew is free to start looting.",
+        "instances": 29
+      },
+      {
+        "id": "B5.1",
+        "text": "With no cart to transport the money, they stuff their pockets with bundles of cash.",
+        "instances": 29
+      },
+      {
+        "id": "B5.2",
+        "text": "Muscle #1 upends a waste bin, transforming its liner into a makeshift loot sack.",
+        "instances": 29
+      },
+      {
+        "id": "B5.3",
+        "text": "Loaded with as much cash as they can carry, the crew heads for the elevator.",
+        "instances": 29
+      },
+      {
+        "id": "B5.4",
+        "text": "Outside, Driver spots a vehicle rolling in—it's Gravestone Security!",
+        "instances": 29
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "The Gravestone vehicle careens off the road and smashes into a tree.",
+        "instances": 15
+      },
+      {
+        "id": "B6",
+        "text": "The security team abandons their damaged vehicle, staggering into the casino on foot.",
+        "instances": 15
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "Hacker programs every slot machine to flash jackpot wins on the screen.",
+        "instances": 8
+      },
+      {
+        "id": "B7",
+        "text": "The patrons erupt in chaos, scrambling to collect coins as they spill from the machines.",
+        "instances": 12
+      },
+      {
+        "id": "B7.1",
+        "text": "With Gravestone's main team occupied, a second team approaches via the elevator.",
+        "instances": 12
+      },
+      {
+        "id": "B7.2",
+        "text": "Hacker alerts Muscle #2 of the incoming danger. Muscle #1 readies his Taser.",
+        "instances": 12
+      },
+      {
+        "id": "B7.3",
+        "text": "Muscle #1 disarms the first guard with his Taser, allowing Muscle #2 to grab his gun.",
+        "instances": 12
+      },
+      {
+        "id": "B7.3 Cont",
+        "text": "Boxed inside the elevator, the remaining Gravestone guards are ruthlessly dispatched.",
+        "instances": 12
+      },
+      {
+        "id": "B7.4",
+        "text": "Stepping over the bodies, Muscle #1 and Muscle #2 ascend in the elevator.",
+        "instances": 12
+      },
+      {
+        "id": "B7.5",
+        "text": "Upon seeing the gruesome scene, the last guard backs down and lets the crew pass.",
+        "instances": 12
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "The casino's firewall blocks the attempt, alerting security to unusual network activity.",
+        "instances": 7
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "The firewall yields, allowing Hacker to trigger payouts on every slot machine.",
+        "instances": 4
+      },
+      {
+        "id": "B7",
+        "text": "The patrons erupt in chaos, scrambling to collect coins as they spill from the machines.",
+        "instances": 12
+      },
+      {
+        "id": "B7.1",
+        "text": "With Gravestone's main team occupied, a second team approaches via the elevator.",
+        "instances": 12
+      },
+      {
+        "id": "B7.2",
+        "text": "Hacker alerts Muscle #2 of the incoming danger. Muscle #1 readies his Taser.",
+        "instances": 12
+      },
+      {
+        "id": "B7.3",
+        "text": "Muscle #1 disarms the first guard with his Taser, allowing Muscle #2 to grab his gun.",
+        "instances": 12
+      },
+      {
+        "id": "B7.3 Cont",
+        "text": "Boxed inside the elevator, the remaining Gravestone guards are ruthlessly dispatched.",
+        "instances": 12
+      },
+      {
+        "id": "B7.4",
+        "text": "Stepping over the bodies, Muscle #1 and Muscle #2 ascend in the elevator.",
+        "instances": 12
+      },
+      {
+        "id": "B7.5",
+        "text": "Upon seeing the gruesome scene, the last guard backs down and lets the crew pass.",
+        "instances": 12
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "The hack succeeds as the sensors begin tracking the imaginary intruder's movements.",
+        "instances": 19
+      },
+      {
+        "id": "B4",
+        "text": "As expected, two guards rush to the vault to investigate the breach alert.",
+        "instances": 30
+      },
+      {
+        "id": "B4 Cont",
+        "text": "One guard initiates the unlock procedure, allowing the second to proceed into the vault.",
+        "instances": 30
+      },
+      {
+        "id": "B4.1",
+        "text": "Seeing no sign of Imitator, Muscle #1 and Muscle #2 approach the vault.",
+        "instances": 30
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The employee calls security, who confirm Imitator is a registered employee.",
+        "instances": 78
+      },
+      {
+        "id": "A1.7",
+        "text": "Imitator is left alone, ready to spring into action when the time is right.",
+        "instances": 78
+      },
+      {
+        "id": "A2",
+        "text": "Muscle #1 and Muscle #2 approach the casino's public entrance.",
+        "instances": 78
+      },
+      {
+        "id": "A2.1",
+        "text": "Stepping inside, the pair melt into the crowd, just two more degenerate gamblers.",
+        "instances": 78
+      },
+      {
+        "id": "A2.2",
+        "text": "Muscle #2 enters the bathroom to prepare the next stage of the plan.",
+        "instances": 78
+      },
+      {
+        "id": "A2.3",
+        "text": "Muscle #1 tells the guard he saw someone with an earpiece acting odd in the bathroom.",
+        "instances": 78
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Muscle #2 grabs the guard in a headlock and Muscle #1 beats him senseless.",
+        "instances": 43
+      },
+      {
+        "id": "A3",
+        "text": "Muscle #2 strips the guard and dresses in his uniform, stealing his Taser and keycard.",
+        "instances": 77
+      },
+      {
+        "id": "A3.1",
+        "text": "The guard is punched again and left naked and unconscious in a closed stall.",
+        "instances": 77
+      },
+      {
+        "id": "A3.2",
+        "text": "Hacker is given the 60 second countdown to activate the vault sensors.",
+        "instances": 77
+      },
+      {
+        "id": "A3.3",
+        "text": "Muscle #2 strongarms Muscle #1 out of the bathroom as if he's a troublemaker.",
+        "instances": 77
+      },
+      {
+        "id": "A3.4",
+        "text": "Muscle #2 swipes the guard’s pass and unlocks the door to the service level.",
+        "instances": 77
+      },
+      {
+        "id": "A3.5",
+        "text": "Right on cue, Hacker opens the vault security program to simulate a breach.",
+        "instances": 77
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "An unexpected system update blocks the script, leaving the vault sensors in standby mode.",
+        "instances": 33
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Error logs multiply as the system rejects Hacker's unauthorized access attempt.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "The system's failsafes activate, locking down all access attempts.",
+        "instances": 1
+      },
+      {
+        "id": "A3.6",
+        "text": "A lockdown is triggered, trapping the infiltration team as the guards close in.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The phantom intruders trigger a series of high-level security alerts.",
+        "instances": 44
+      },
+      {
+        "id": "A4",
+        "text": "As expected, two guards are immediately dispatched to investigate.",
+        "instances": 74
+      },
+      {
+        "id": "A4 Cont",
+        "text": "One guard initiates the unlock procedure, allowing the second to enter the vault.",
+        "instances": 74
+      },
+      {
+        "id": "A4.1",
+        "text": "Muscle #2 emerges from the stairwell and takes down the distracted guard with a Taser.",
+        "instances": 74
+      },
+      {
+        "id": "A4.2",
+        "text": "The guard's body is dumped in the laundry room under some sheets.",
+        "instances": 74
+      },
+      {
+        "id": "A4.3",
+        "text": "Imitator gets into position as the others approach the vault.",
+        "instances": 74
+      },
+      {
+        "id": "A4.3 Cont",
+        "text": "Muscle #2 sees one guard standing by the door, ready to initiate a lockdown.",
+        "instances": 74
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Muscle #2 Tasers one guard as Muscle #1 tackles and chokes out the second.",
+        "instances": 40
+      },
+      {
+        "id": "A5",
+        "text": "With security taken care of, Muscle #2 and Muscle #1 start looting the vault.",
+        "instances": 72
+      },
+      {
+        "id": "A5.1",
+        "text": "They fill the cart with bagged cash, stashing the excess into their pockets.",
+        "instances": 72
+      },
+      {
+        "id": "A5.2",
+        "text": "Muscle #1 strips a guard and loots his uniform before locking the vault door.",
+        "instances": 72
+      },
+      {
+        "id": "A5.3",
+        "text": "Imitator wheels the laundry cart out of the vault while the other keep watch.",
+        "instances": 72
+      },
+      {
+        "id": "A5.4",
+        "text": "Driver notices a vehicle approaching. Gravestone Security has arrived!",
+        "instances": 72
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Driver forces Gravestone's truck off the road and into a tree.",
+        "instances": 41
+      },
+      {
+        "id": "A6",
+        "text": "Driver speeds off as Gravestone sharpshooters open fire.",
+        "instances": 41
+      },
+      {
+        "id": "A6 Cont",
+        "text": "Delayed but undeterred, the security team storms the casino to confront the intruders.",
+        "instances": 41
+      },
+      {
+        "id": "A6.1",
+        "text": "As Driver pulls back around, Hacker alerts the crew of the escalating situation.",
+        "instances": 68
+      },
+      {
+        "id": "A6.2",
+        "text": "Imitator waits by the elevator as the others stand guard.",
+        "instances": 68
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The alarm goes off, locking the elevators and sending the casino's patrons into a frenzy.",
+        "instances": 38
+      },
+      {
+        "id": "A7",
+        "text": "As the panicked crowd swarms the front entrance, the security team is pushed back.",
+        "instances": 38
+      },
+      {
+        "id": "A7.1",
+        "text": "Two Gravestone guards remain by the elevator while the rest search for another way in.",
+        "instances": 38
+      },
+      {
+        "id": "A7.2",
+        "text": "Hacker alerts the team that now is the time to make their move.",
+        "instances": 38
+      },
+      {
+        "id": "A7.3",
+        "text": "The crew rushes to the elevator as Gravestone Security floods the service level.",
+        "instances": 38
+      },
+      {
+        "id": "A7.4",
+        "text": "As the doors close, Muscle #1 and Muscle #2 jump into the laundry cart.",
+        "instances": 38
+      },
+      {
+        "id": "A7.5",
+        "text": "The elevator opens and the Gravestone guards aim their weapons at Imitator.",
+        "instances": 38
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "They permit Imitator to exit the elevator with the cart, then tell her to step back.",
+        "instances": 21
+      },
+      {
+        "id": "A8",
+        "text": "As the guards peer in, Muscle #2 leaps out to Taser one of them in the face.",
+        "instances": 21
+      },
+      {
+        "id": "A8.1",
+        "text": "Muscle #1 drags the second guard into the cart and breaks his neck.",
+        "instances": 21
+      },
+      {
+        "id": "A8.2",
+        "text": "With the Gravestone operatives eliminated, the desk guard is forced to surrender.",
+        "instances": 21
+      },
+      {
+        "id": "A8.3",
+        "text": "Muscle #2 smashes him in the nose with his elbow, knocking him out.",
+        "instances": 21
+      },
+      {
+        "id": "A8.4",
+        "text": "The crew works quickly, shifting the cash-filled bags from the laundry cart to the van.",
+        "instances": 21
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "A system failure allows Hacker to finally trigger the vault's movement sensors.",
+        "instances": 5
+      },
+      {
+        "id": "A4",
+        "text": "As expected, two guards are immediately dispatched to investigate.",
+        "instances": 74
+      },
+      {
+        "id": "A4 Cont",
+        "text": "One guard initiates the unlock procedure, allowing the second to enter the vault.",
+        "instances": 74
+      },
+      {
+        "id": "A4.1",
+        "text": "Muscle #2 emerges from the stairwell and takes down the distracted guard with a Taser.",
+        "instances": 74
+      },
+      {
+        "id": "A4.2",
+        "text": "The guard's body is dumped in the laundry room under some sheets.",
+        "instances": 74
+      },
+      {
+        "id": "A4.3",
+        "text": "Imitator gets into position as the others approach the vault.",
+        "instances": 74
+      },
+      {
+        "id": "A4.3 Cont",
+        "text": "Muscle #2 sees one guard standing by the door, ready to initiate a lockdown.",
+        "instances": 74
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "One guard is Tased but the second escapes and makes a run for the console.",
+        "instances": 34
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The guard pushes past Imitator and dashes to the security console.",
+        "instances": 12
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "Muscle #2 smashes the guard's head into the console, preventing a lockdown.",
+        "instances": 10
+      },
+      {
+        "id": "A5",
+        "text": "With security taken care of, Muscle #2 and Muscle #1 start looting the vault.",
+        "instances": 72
+      },
+      {
+        "id": "A5.1",
+        "text": "They fill the cart with bagged cash, stashing the excess into their pockets.",
+        "instances": 72
+      },
+      {
+        "id": "A5.2",
+        "text": "Muscle #1 strips a guard and loots his uniform before locking the vault door.",
+        "instances": 72
+      },
+      {
+        "id": "A5.3",
+        "text": "Imitator wheels the laundry cart out of the vault while the other keep watch.",
+        "instances": 72
+      },
+      {
+        "id": "A5.4",
+        "text": "Driver notices a vehicle approaching. Gravestone Security has arrived!",
+        "instances": 72
+      },
+      {
+        "id": "A4.5",
+        "text": "The lifeless guard is dumped in the vault while Imitator keeps watch.",
+        "instances": 10
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The driver swerves clear of Driver's move and pushes on to the entrance.",
+        "instances": 31
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Driver crashes into the truck, sending its occupants tumbling out.",
+        "instances": 21
+      },
+      {
+        "id": "A6.1",
+        "text": "As Driver pulls back around, Hacker alerts the crew of the escalating situation.",
+        "instances": 68
+      },
+      {
+        "id": "A6.2",
+        "text": "Imitator waits by the elevator as the others stand guard.",
+        "instances": 68
+      },
+      {
+        "id": "A5.6",
+        "text": "With bullets pinging off their vehicle, Driver reverses to escape.",
+        "instances": 21
+      },
+      {
+        "id": "A5.7",
+        "text": "Having survived the hit and run attempt, Gravestone Security storm the casino.",
+        "instances": 21
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The guards hold position, refusing to take the bait.",
+        "instances": 17
+      },
+      {
+        "id": "A7.6",
+        "text": "Imitator asks permission to contact his supervisor, hoping to defuse the situation.",
+        "instances": 17
+      },
+      {
+        "id": "A7.7",
+        "text": "The guards allow it, keeping their weapons trained on Imitator.",
+        "instances": 17
+      },
+      {
+        "id": "A7.8",
+        "text": "Imitator takes the chance to send a covert signal to the rest of the team.",
+        "instances": 17
+      },
+      {
+        "id": "A7.9",
+        "text": "Hacker and Driver enter the casino, pretending to be security technicians.",
+        "instances": 17
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "One Gravestone guard tased. The second guard shoots Muscle #2 before being overpowered by the others.",
+        "instances": 10
+      },
+      {
+        "id": "A9",
+        "text": "As the van is being loaded, more Gravestone operatives rush from the casino and open fire.",
+        "instances": 10
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A9S"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Muscle #2 tries to surprise the guard but is winded by a punch to the gut.",
+        "instances": 35
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Muscle #1 keeps the guard pinned as Muscle #2 beats him unconscious.",
+        "instances": 19
+      },
+      {
+        "id": "A3",
+        "text": "Muscle #2 strips the guard and dresses in his uniform, stealing his Taser and keycard.",
+        "instances": 77
+      },
+      {
+        "id": "A3.1",
+        "text": "The guard is punched again and left naked and unconscious in a closed stall.",
+        "instances": 77
+      },
+      {
+        "id": "A3.2",
+        "text": "Hacker is given the 60 second countdown to activate the vault sensors.",
+        "instances": 77
+      },
+      {
+        "id": "A3.3",
+        "text": "Muscle #2 strongarms Muscle #1 out of the bathroom as if he's a troublemaker.",
+        "instances": 77
+      },
+      {
+        "id": "A3.4",
+        "text": "Muscle #2 swipes the guard’s pass and unlocks the door to the service level.",
+        "instances": 77
+      },
+      {
+        "id": "A3.5",
+        "text": "Right on cue, Hacker opens the vault security program to simulate a breach.",
+        "instances": 77
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "A permissions exploit allows Hacker to trigger the vault's movement sensors.",
+        "instances": 25
+      },
+      {
+        "id": "A4",
+        "text": "As expected, two guards are immediately dispatched to investigate.",
+        "instances": 74
+      },
+      {
+        "id": "A4 Cont",
+        "text": "One guard initiates the unlock procedure, allowing the second to enter the vault.",
+        "instances": 74
+      },
+      {
+        "id": "A4.1",
+        "text": "Muscle #2 emerges from the stairwell and takes down the distracted guard with a Taser.",
+        "instances": 74
+      },
+      {
+        "id": "A4.2",
+        "text": "The guard's body is dumped in the laundry room under some sheets.",
+        "instances": 74
+      },
+      {
+        "id": "A4.3",
+        "text": "Imitator gets into position as the others approach the vault.",
+        "instances": 74
+      },
+      {
+        "id": "A4.3 Cont",
+        "text": "Muscle #2 sees one guard standing by the door, ready to initiate a lockdown.",
+        "instances": 74
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Imitator rams the cart into the guard's shins, allowing Muscle #2 to Taser him.",
+        "instances": 22
+      },
+      {
+        "id": "A5",
+        "text": "With security taken care of, Muscle #2 and Muscle #1 start looting the vault.",
+        "instances": 72
+      },
+      {
+        "id": "A5.1",
+        "text": "They fill the cart with bagged cash, stashing the excess into their pockets.",
+        "instances": 72
+      },
+      {
+        "id": "A5.2",
+        "text": "Muscle #1 strips a guard and loots his uniform before locking the vault door.",
+        "instances": 72
+      },
+      {
+        "id": "A5.3",
+        "text": "Imitator wheels the laundry cart out of the vault while the other keep watch.",
+        "instances": 72
+      },
+      {
+        "id": "A5.4",
+        "text": "Driver notices a vehicle approaching. Gravestone Security has arrived!",
+        "instances": 72
+      },
+      {
+        "id": "A4.4",
+        "text": "Imitator keeps watch while the others hide the body.",
+        "instances": 22
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The hack fails to bypass security protocol, allowing Gravestone to move in on the crew.",
+        "instances": 30
+      },
+      {
+        "id": "A6.3",
+        "text": "Imitator offers to pose as a hostage to deceive the incoming security team.",
+        "instances": 30
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "C6-C1"
+  },
+  {
+    "id": "C6-C1P",
+    "origin": "C6-C1",
+    "stories": [
+      {
+        "id": "C6-C1P",
+        "text": "The bluff works, and Gravestone move in to secure the suspect and the loot.",
+        "instances": 22
+      },
+      {
+        "id": "C7",
+        "text": "Two Gravestone operatives remain with the crew while the others investigate the vault.",
+        "instances": 22
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C7-C1"
+  },
+  {
+    "id": "C7-C1P",
+    "origin": "C7-C1",
+    "stories": [
+      {
+        "id": "C7-C1P",
+        "text": "The guards are cold-cocked, and the crew makes a run for the elevator.",
+        "instances": 15
+      },
+      {
+        "id": "C8",
+        "text": "Bullets hammer the elevator as the doors clamp shut in the nick of time.",
+        "instances": 15
+      },
+      {
+        "id": "C8.1",
+        "text": "Imitator rams the cart into the last guard, spilling some cash along the way.",
+        "instances": 15
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C8S"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The guard twists free and locks Muscle #1 into a sleeper hold.",
+        "instances": 16
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "Muscle #2 twists and breaks the guards arm, allowing Muscle #1 to knock him out.",
+        "instances": 15
+      },
+      {
+        "id": "A3",
+        "text": "Muscle #2 strips the guard and dresses in his uniform, stealing his Taser and keycard.",
+        "instances": 77
+      },
+      {
+        "id": "A3.1",
+        "text": "The guard is punched again and left naked and unconscious in a closed stall.",
+        "instances": 77
+      },
+      {
+        "id": "A3.2",
+        "text": "Hacker is given the 60 second countdown to activate the vault sensors.",
+        "instances": 77
+      },
+      {
+        "id": "A3.3",
+        "text": "Muscle #2 strongarms Muscle #1 out of the bathroom as if he's a troublemaker.",
+        "instances": 77
+      },
+      {
+        "id": "A3.4",
+        "text": "Muscle #2 swipes the guard’s pass and unlocks the door to the service level.",
+        "instances": 77
+      },
+      {
+        "id": "A3.5",
+        "text": "Right on cue, Hacker opens the vault security program to simulate a breach.",
+        "instances": 77
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "The guard kicks out at Muscle #2, causing him to crack his head on the toilet.",
+        "instances": 1
+      },
+      {
+        "id": "A2.4",
+        "text": "Muscle #1's resistance fades and they black out in the guard's arms.",
+        "instances": 1
+      },
+      {
+        "id": "A2.5",
+        "text": "With Muscle #1 going dark, Hacker calls Imitator to abort the mission.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "C6-C1F",
+    "origin": "C6-C1",
+    "stories": [
+      {
+        "id": "C6-C1F",
+        "text": "Imitator's acting skills fall short and a tense standoff ignites.",
+        "instances": 11
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C6-C2"
+  },
+  {
+    "id": "C6-C2P",
+    "origin": "C6-C2",
+    "stories": [
+      {
+        "id": "C6-C2P",
+        "text": "The Gravestone squad leader is satisfied and his team lower their weapons.",
+        "instances": 4
+      },
+      {
+        "id": "C9",
+        "text": "Muscle #1 informs Gravestone that the money must be moved to a secondary vault.",
+        "instances": 4
+      },
+      {
+        "id": "C9.1",
+        "text": "The squad leader refuses this order and insists that his team is now in charge.",
+        "instances": 4
+      },
+      {
+        "id": "C9.2",
+        "text": "Imitator is left with Gravestone as the others take the elevator to ground level.",
+        "instances": 4
+      },
+      {
+        "id": "C9.3",
+        "text": "The crew bluffs their way out of the casino, their pockets still stuffed with cash.",
+        "instances": 4
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C9S"
+  },
+  {
+    "id": "B3-C2F",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2F",
+        "text": "The firewall rebuffs the attack and triggers a security alert.",
+        "instances": 2
+      },
+      {
+        "id": "B3.6",
+        "text": "Guards descend on the vault area, intercepting the team as they exit the stairwell.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3F"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Driver drives too fast and Hacker bangs his head hard on the dashboard",
+        "instances": 10
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "The Gravestone forces become wise to Driver's tactics and let her drive off.",
+        "instances": 3
+      },
+      {
+        "id": "A6.4",
+        "text": "While Driver pulls back around, the security team quickly flood the casino.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "C6-C1"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "The guard realizes something is up and spins around to confront Muscle #2.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C2"
+  },
+  {
+    "id": "B2-C2F",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2F",
+        "text": "A chopping blow to Muscle #1's neck drops him to the ground.",
+        "instances": 1
+      },
+      {
+        "id": "B2.4",
+        "text": "The guard kicks out at Muscle #2, sending him crashing into the vanity mirror.",
+        "instances": 1
+      },
+      {
+        "id": "B2.5",
+        "text": "The noise draws the attention of more guards, who storm into the bathroom.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "B2-C2P",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2P",
+        "text": "Muscle #1 holds the guard's arms as Muscle #2 smashes his head into the cistern.",
+        "instances": 12
+      },
+      {
+        "id": "B3",
+        "text": "Muscle #1 changes into the guard's uniform, pocketing his Taser and keycard.",
+        "instances": 32
+      },
+      {
+        "id": "B3.1",
+        "text": "The unconscious guard is left slumped on the toilet with the door pulled shut.",
+        "instances": 32
+      },
+      {
+        "id": "B3.2",
+        "text": "Muscle #1 calls Hacker to tell him they are ready for the next step.",
+        "instances": 32
+      },
+      {
+        "id": "B3.3",
+        "text": "Muscle #2 frogmarches Muscle #1 out of the bathroom as if he's a troublemaker.",
+        "instances": 32
+      },
+      {
+        "id": "B3.4",
+        "text": "Using the guard's security pass, the door to the service level is opened.",
+        "instances": 32
+      },
+      {
+        "id": "B3.5",
+        "text": "Hacker fires up his laptop and connects to the casino's security network.",
+        "instances": 32
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "Driver draws Gravestone's attention long enough to help his teammates.",
+        "instances": 6
+      },
+      {
+        "id": "A5.8",
+        "text": "Hacker comes to as Driver speeds off in a hail of gunfire",
+        "instances": 6
+      },
+      {
+        "id": "A6.1",
+        "text": "As Driver pulls back around, Hacker alerts the crew of the escalating situation.",
+        "instances": 68
+      },
+      {
+        "id": "A6.2",
+        "text": "Imitator waits by the elevator as the others stand guard.",
+        "instances": 68
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "The moment they move, Muscle #1 and Muscle #2 are cut down by Gravestone gunfire.",
+        "instances": 7
+      },
+      {
+        "id": "A10",
+        "text": "Hacker and Driver charge forward, disarming the guards in the struggle.",
+        "instances": 7
+      },
+      {
+        "id": "A10.1",
+        "text": "Imitator rams the cart into the cowering desk guard, eliminating the final threat.",
+        "instances": 7
+      },
+      {
+        "id": "A10.2",
+        "text": "On edge and wary of further trouble, the crew dashes outside toward their vehicle.",
+        "instances": 7
+      },
+      {
+        "id": "A10.3",
+        "text": "Muscle #1 and Muscle #2 are pulled from the cart and slung into the back of the van.",
+        "instances": 7
+      },
+      {
+        "id": "A10.4",
+        "text": "As the cash is loaded, more Gravestone forces burst from the casino and open fire.",
+        "instances": 7
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A10S"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "Driver's maneuver fails and the Gravestone forces emerge outside the casino.",
+        "instances": 14
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "Driver sends Gravestone running for cover as he hurtles toward them.",
+        "instances": 11
+      },
+      {
+        "id": "B5.6",
+        "text": "Driver retreats under gunfire, speeding off before the gunmen can get a clear shot.",
+        "instances": 11
+      },
+      {
+        "id": "B5.7",
+        "text": "Having survived the hit and run attempt, Gravestone's team finally enter the casino.",
+        "instances": 11
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "D6-C1"
+  },
+  {
+    "id": "D6-C1F",
+    "origin": "D6-C1",
+    "stories": [
+      {
+        "id": "D6-C1F",
+        "text": "The casino's firewall blocks the attempt, alerting security to unusual network activity.",
+        "instances": 5
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "D6-C2"
+  },
+  {
+    "id": "D6-C2P",
+    "origin": "D6-C2",
+    "stories": [
+      {
+        "id": "D6-C2P",
+        "text": "The firewall yields, triggering massive jackpot displays across all slot machines.",
+        "instances": 3
+      },
+      {
+        "id": "D7",
+        "text": "The patrons erupt in chaos, rushing to claim payouts as coins cascade from the machines.",
+        "instances": 9
+      },
+      {
+        "id": "D7.1",
+        "text": "With one team occupied, a secondary Gravestone team descend in the elevator.",
+        "instances": 9
+      },
+      {
+        "id": "D7.2",
+        "text": "Hacker alerts Muscle #2 of the incoming danger. Muscle #1 prepares his Taser.",
+        "instances": 9
+      },
+      {
+        "id": "D7.3",
+        "text": "Muscle #1 disarms the first guard with his Taser, allowing Muscle #2 to grab his gun.",
+        "instances": 9
+      },
+      {
+        "id": "D7.3 Cont",
+        "text": "With nowhere to run, the Gravestone guards are ruthlessly dispatched one by one.",
+        "instances": 9
+      },
+      {
+        "id": "D7.4",
+        "text": "Surrounded by corpses, the crew takes the elevator up to ground level.",
+        "instances": 9
+      },
+      {
+        "id": "D7.5",
+        "text": "Upon seeing the gruesome scene, the last guard backs down and lets them pass.",
+        "instances": 9
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "D7S"
+  },
+  {
+    "id": "D6-C2F",
+    "origin": "D6-C2",
+    "stories": [
+      {
+        "id": "D6-C2F",
+        "text": "A hidden protocol thwarts Hacker, locking him out of the entire network.",
+        "instances": 2
+      },
+      {
+        "id": "D6.1",
+        "text": "The service level is overrun as Gravestone storm in from every angle.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "D6F"
+  },
+  {
+    "id": "C6-C2F",
+    "origin": "C6-C2",
+    "stories": [
+      {
+        "id": "C6-C2F",
+        "text": "The scheme fails when the Gravestone squad leader orders everyone to hit the floor.",
+        "instances": 7
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C6F"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "Muscle #1 Tases one guard but the other makes a break for it.",
+        "instances": 11
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "With moments to spare, Muscle #1 pulls the guard back from the console.",
+        "instances": 10
+      },
+      {
+        "id": "B5",
+        "text": "Having eliminated security, the crew is free to start looting.",
+        "instances": 29
+      },
+      {
+        "id": "B5.1",
+        "text": "With no cart to transport the money, they stuff their pockets with bundles of cash.",
+        "instances": 29
+      },
+      {
+        "id": "B5.2",
+        "text": "Muscle #1 upends a waste bin, transforming its liner into a makeshift loot sack.",
+        "instances": 29
+      },
+      {
+        "id": "B5.3",
+        "text": "Loaded with as much cash as they can carry, the crew heads for the elevator.",
+        "instances": 29
+      },
+      {
+        "id": "B5.4",
+        "text": "Outside, Driver spots a vehicle rolling in—it's Gravestone Security!",
+        "instances": 29
+      },
+      {
+        "id": "B4.2",
+        "text": "Muscle #1 beats the guard to a pulp and drags him back inside the vault.",
+        "instances": 10
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "D6-C1P",
+    "origin": "D6-C1",
+    "stories": [
+      {
+        "id": "D6-C1P",
+        "text": "Hacker programs every slot machine to flash jackpot wins on the screen.",
+        "instances": 6
+      },
+      {
+        "id": "D7",
+        "text": "The patrons erupt in chaos, rushing to claim payouts as coins cascade from the machines.",
+        "instances": 9
+      },
+      {
+        "id": "D7.1",
+        "text": "With one team occupied, a secondary Gravestone team descend in the elevator.",
+        "instances": 9
+      },
+      {
+        "id": "D7.2",
+        "text": "Hacker alerts Muscle #2 of the incoming danger. Muscle #1 prepares his Taser.",
+        "instances": 9
+      },
+      {
+        "id": "D7.3",
+        "text": "Muscle #1 disarms the first guard with his Taser, allowing Muscle #2 to grab his gun.",
+        "instances": 9
+      },
+      {
+        "id": "D7.3 Cont",
+        "text": "With nowhere to run, the Gravestone guards are ruthlessly dispatched one by one.",
+        "instances": 9
+      },
+      {
+        "id": "D7.4",
+        "text": "Surrounded by corpses, the crew takes the elevator up to ground level.",
+        "instances": 9
+      },
+      {
+        "id": "D7.5",
+        "text": "Upon seeing the gruesome scene, the last guard backs down and lets them pass.",
+        "instances": 9
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "D7S"
+  },
+  {
+    "id": "C7-C1F",
+    "origin": "C7-C1",
+    "stories": [
+      {
+        "id": "C7-C1F",
+        "text": "The guards see it coming and drop the crew before a single blow lands.",
+        "instances": 7
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C7F"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Hacker accidentally triggers security protocols, locking him out of the system.",
+        "instances": 3
+      },
+      {
+        "id": "B6.1",
+        "text": "The service level is overrun as Gravestone forces enter from every direction.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6F"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "The guard breaks free of Imitator and triggers the emergency containment protocol.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "A bullet pierces the windshield and strikes Driver in the chest, causing him to crash.",
+        "instances": 3
+      },
+      {
+        "id": "B5.5",
+        "text": "Armed personnel take position around the car, their weapons fixed on the occupants.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5F"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "The guard reaches the console just in time to trigger a complete casino lockdown.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4F"
+  }
+]

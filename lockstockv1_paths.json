@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Infiltrate the federal jail, trigger a riot, and extract Ethan alive."
+      },
+      {
+        "id": "A1",
+        "text": "The team sneaks into the jail's parking lot and waits for the kitchen crew to arrive."
+      },
+      {
+        "id": "A1.1",
+        "text": "As the caterers pull in, the crew blocks the road and orders them to get out."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The whole team of staff is beaten senseless in a display of brutal savagery."
+      },
+      {
+        "id": "A2",
+        "text": "Their bodies are stripped and dumped in the back of the catering truck."
+      },
+      {
+        "id": "A2.1",
+        "text": "Smuggler, Muscle #1, and Muscle #2 don the caterers' uniforms and staff passes."
+      },
+      {
+        "id": "A2.2",
+        "text": "Before the team splits, Smuggler reminds Assassin that there's one last task to complete."
+      },
+      {
+        "id": "A2.3",
+        "text": "Using the lubricant, Smuggler smuggles Assassin's ecstasy in an intimate location."
+      },
+      {
+        "id": "A2.4",
+        "text": "Smuggler, Muscle #1, and Muscle #2 start transporting items to the kitchens."
+      },
+      {
+        "id": "A2.5",
+        "text": "Assassin heads to the visitor's entrance and announces he's here for a conjugal visit."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Armed with various utensils, the kitchen staff fight back bravely."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Muscle #1 and Muscle #2 surprise the staff with a brutal counterattack, downing them all."
+      },
+      {
+        "id": "A2",
+        "text": "Their bodies are stripped and dumped in the back of the catering truck."
+      },
+      {
+        "id": "A2.1",
+        "text": "Smuggler, Muscle #1, and Muscle #2 don the caterers' uniforms and staff passes."
+      },
+      {
+        "id": "A2.2",
+        "text": "Before the team splits, Smuggler reminds Assassin that there's one last task to complete."
+      },
+      {
+        "id": "A2.3",
+        "text": "Using the lubricant, Smuggler smuggles Assassin's ecstasy in an intimate location."
+      },
+      {
+        "id": "A2.4",
+        "text": "Smuggler, Muscle #1, and Muscle #2 start transporting items to the kitchens."
+      },
+      {
+        "id": "A2.5",
+        "text": "Assassin heads to the visitor's entrance and announces he's here for a conjugal visit."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The ruse fails as the catering team holds its ground and calls for help."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The guard fails to discover the drugs, Smuggler having smuggled them nice and deep."
+      },
+      {
+        "id": "A3",
+        "text": "Hacker follows, but his virus thumb drive is unexpectedly confiscated."
+      },
+      {
+        "id": "A3.1",
+        "text": "Hacker sits in the waiting room while Assassin approaches the desk clerk."
+      },
+      {
+        "id": "A3.2",
+        "text": "The clerk confirms Assassin's conjugal visit and the guard escorts him to trailer three."
+      },
+      {
+        "id": "A3.3",
+        "text": "The guard blows Assassin a kiss and closes the trailer door, leaving him to it."
+      },
+      {
+        "id": "A3.4",
+        "text": "Assassin retrieves the bag of drugs and hands it over to the inmate."
+      },
+      {
+        "id": "A3.5",
+        "text": "The inmate inspects the contents and agrees to help Assassin take out the guard."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Smuggler's poor technique leaves the drug bag dangling precariously."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The guard walks in and is choked out from behind by Assassin."
+      },
+      {
+        "id": "A4",
+        "text": "Assassin strips off the guard and puts on his uniform."
+      },
+      {
+        "id": "A4.1",
+        "text": "Returning to the waiting area, Assassin fetches Hacker and escorts him through."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hacker's virus is returned and Assassin leads him to the control room."
+      },
+      {
+        "id": "A4.3",
+        "text": "Hacker uses the dead guard's pass to unlock the door."
+      },
+      {
+        "id": "A4.4",
+        "text": "The sole technician is strangled by Assassin using a wired mouse snatched from the desk."
+      },
+      {
+        "id": "A4.5",
+        "text": "Hacker checks a terminal and sees that B-Wing has already been let out to eat."
+      },
+      {
+        "id": "A4.6",
+        "text": "Ready to start the riot, Hacker calls the others to tell them to move in."
+      },
+      {
+        "id": "A4.7",
+        "text": "Hacker watches on CCTV as the team sets up inside the kitchen."
+      },
+      {
+        "id": "A4.8",
+        "text": "Muscle #1 spots Ethan and slaps him on the back, giving the signal to ready himself."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The guard enters but sees Assassin hiding and draws his gun."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "The guard is disarmed and knocked out with an elbow strike to the nose."
+      },
+      {
+        "id": "A4",
+        "text": "Assassin strips off the guard and puts on his uniform."
+      },
+      {
+        "id": "A4.1",
+        "text": "Returning to the waiting area, Assassin fetches Hacker and escorts him through."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hacker's virus is returned and Assassin leads him to the control room."
+      },
+      {
+        "id": "A4.3",
+        "text": "Hacker uses the dead guard's pass to unlock the door."
+      },
+      {
+        "id": "A4.4",
+        "text": "The sole technician is strangled by Assassin using a wired mouse snatched from the desk."
+      },
+      {
+        "id": "A4.5",
+        "text": "Hacker checks a terminal and sees that B-Wing has already been let out to eat."
+      },
+      {
+        "id": "A4.6",
+        "text": "Ready to start the riot, Hacker calls the others to tell them to move in."
+      },
+      {
+        "id": "A4.7",
+        "text": "Hacker watches on CCTV as the team sets up inside the kitchen."
+      },
+      {
+        "id": "A4.8",
+        "text": "Muscle #1 spots Ethan and slaps him on the back, giving the signal to ready himself."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The gun goes off, drawing several guards over to the trailer."
+      },
+      {
+        "id": "A3.6",
+        "text": "The guards beat the inmate severely while dragging Assassin back outside."
+      },
+      {
+        "id": "A3.7",
+        "text": "Hacker sees the beating and alerts his teammates to the situation."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3F2"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The virus enters the system but is contained before it can deploy its payload."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The virus resists countermeasures and embeds itself within the jail's security management system."
+      },
+      {
+        "id": "A5",
+        "text": "Hacker accesses the suite and opens the doors to A-Wing, C-Wing, and D-Wing."
+      },
+      {
+        "id": "A5.1",
+        "text": "As the entire cellblock rushes to the canteen, the guards try to beat the prisoners back."
+      },
+      {
+        "id": "A5.2",
+        "text": "Furious at being denied their food, the inmates start rioting."
+      },
+      {
+        "id": "A5.3",
+        "text": "The fighting draws closer, forcing the kitchen staff to shut themselves in for safety."
+      },
+      {
+        "id": "A5.4",
+        "text": "The shutter jams and the prisoners threaten to invade the kitchen."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "A violent struggle ends with the prisoners forced back and the kitchen shutters locked down."
+      },
+      {
+        "id": "A6",
+        "text": "After taking a breather, the guard orders the staff into the safety of the supply closet."
+      },
+      {
+        "id": "A6.1",
+        "text": "The room clear, Smuggler checks on Ethan while Muscle #1 fetches the scraps bin."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The criminal hordes are too much for Muscle #1 and Muscle #2 and they are pushed back."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The team manages to get Ethan past the door guard and near to the exit."
+      },
+      {
+        "id": "A7.0",
+        "text": "Muscle #2 re-opens the shutters to divert the guard's attention."
+      },
+      {
+        "id": "A7",
+        "text": "Reaching the final door, Muscle #2 finds it has been locked down due to the riot."
+      },
+      {
+        "id": "A7.1",
+        "text": "Hacker is called and asked to provide a solution."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Ethan struggles to breathe under the weight of the scraps and bursts free from the bin."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "Ethan remains quiet inside the bin as Smuggler wheels him away from the kitchen."
+      },
+      {
+        "id": "A7.1",
+        "text": "Hacker is called and asked to provide a solution."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Upon reaching the guard, Ethan coughs and squirms, revealing his presence."
+      },
+      {
+        "id": "A6.2",
+        "text": "Muscle #1 grapples with the guard but she still manages to raise the alarm."
+      },
+      {
+        "id": "A6.3",
+        "text": "A security team arrives to back up the guards, forcing the crew into a showdown."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Hacker fails to bypass the lockdown protocol, leaving the team trapped."
+      },
+      {
+        "id": "A7.2",
+        "text": "Several guards show up and demand the team returns to the kitchen."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The lockdown protocol is overridden, allowing Hacker to open the external door."
+      },
+      {
+        "id": "A8",
+        "text": "The trio races toward the catering vehicle before anyone stops to question them."
+      },
+      {
+        "id": "A8.1",
+        "text": "Ethan is bundled inside as Assassin and Hacker arrive for the ride."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Under duress, the ecstasy bag almost drops from Assassin, forcing him to clench."
+      },
+      {
+        "id": "A2.6",
+        "text": "The guard tells Assassin he will be strip searched before being allowed in."
+      },
+      {
+        "id": "A2.7",
+        "text": "In the examination room, the guard pulls on a thick rubber glove."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Assassin holds firm and is granted entry into the visitor's area."
+      },
+      {
+        "id": "A3",
+        "text": "Hacker follows, but his virus thumb drive is unexpectedly confiscated."
+      },
+      {
+        "id": "A3.1",
+        "text": "Hacker sits in the waiting room while Assassin approaches the desk clerk."
+      },
+      {
+        "id": "A3.2",
+        "text": "The clerk confirms Assassin's conjugal visit and the guard escorts him to trailer three."
+      },
+      {
+        "id": "A3.3",
+        "text": "The guard blows Assassin a kiss and closes the trailer door, leaving him to it."
+      },
+      {
+        "id": "A3.4",
+        "text": "Assassin retrieves the bag of drugs and hands it over to the inmate."
+      },
+      {
+        "id": "A3.5",
+        "text": "The inmate inspects the contents and agrees to help Assassin take out the guard."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "Muscle #1 and Muscle #2 keep the guards at bay while Hacker works on the door."
+      },
+      {
+        "id": "A8.2",
+        "text": "The entrance is unlocked, so Smuggler pulls Ethan out and they make a run for it."
+      },
+      {
+        "id": "A8.3",
+        "text": "Assassin and Hacker meet them at the catering truck and they all pile in."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S2"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "The door remains fastened shut as the bruisers are beaten to a pulp by the guards."
+      },
+      {
+        "id": "A7.3",
+        "text": "Smuggler flees to the kitchen with Ethan and barricades the door."
+      },
+      {
+        "id": "A7.4",
+        "text": "Smuggler finds an extraction vent, but the route is blocked by a spinning fan."
+      },
+      {
+        "id": "A7.5",
+        "text": "Smuggler calls Hacker and tells her to shut the extractors down."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The prisoners are beaten back with tenderizers, allowing Muscle #1 to close the shutter."
+      },
+      {
+        "id": "A6",
+        "text": "After taking a breather, the guard orders the staff into the safety of the supply closet."
+      },
+      {
+        "id": "A6.1",
+        "text": "The room clear, Smuggler checks on Ethan while Muscle #1 fetches the scraps bin."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "A stand-off emerges as the prisoners also start tooling up."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "In the ensuing melee, Ethan is killed and the team is butchered by the inmates."
+      },
+      {
+        "id": "A5.5",
+        "text": "Hacker throws up while watching this back at the terminal."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5F"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "The fearsome foursomes battle the federal inmates and pushes them back out of the kitchens."
+      },
+      {
+        "id": "A6",
+        "text": "After taking a breather, the guard orders the staff into the safety of the supply closet."
+      },
+      {
+        "id": "A6.1",
+        "text": "The room clear, Smuggler checks on Ethan while Muscle #1 fetches the scraps bin."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A7-C3F",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3F",
+        "text": "Hacker stops the fan but the system reboots just as Ethan crawls through."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7F"
+  },
+  {
+    "id": "A7-C3P",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3P",
+        "text": "Smuggler helps Ethan through the vent safely, and they emerge outside."
+      },
+      {
+        "id": "A8.4",
+        "text": "As Assassin and Hacker go to leave, they are intercepted by a group of guards."
+      },
+      {
+        "id": "A8.5",
+        "text": "Ethan and Smuggler make it back to the caterer's truck and start the engine."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S3"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "The guards are resisted, but Smuggler and Ethan are pushed back into the kitchen."
+      },
+      {
+        "id": "A7.4",
+        "text": "Smuggler finds an extraction vent, but the route is blocked by a spinning fan."
+      },
+      {
+        "id": "A7.5",
+        "text": "Smuggler calls Hacker and tells her to shut the extractors down."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "The federal jail guards prove too tough for the team and brutalize them in the corridor."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6F"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The containment service rejects the intrusion and strengthens its quarantine around the virus."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "The security measures are thwarted, allowing the virus to infiltrate the security management system."
+      },
+      {
+        "id": "A5",
+        "text": "Hacker accesses the suite and opens the doors to A-Wing, C-Wing, and D-Wing."
+      },
+      {
+        "id": "A5.1",
+        "text": "As the entire cellblock rushes to the canteen, the guards try to beat the prisoners back."
+      },
+      {
+        "id": "A5.2",
+        "text": "Furious at being denied their food, the inmates start rioting."
+      },
+      {
+        "id": "A5.3",
+        "text": "The fighting draws closer, forcing the kitchen staff to shut themselves in for safety."
+      },
+      {
+        "id": "A5.4",
+        "text": "The shutter jams and the prisoners threaten to invade the kitchen."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Distracted by Assassin's clinical neck snap, the caterers are swiftly taken out."
+      },
+      {
+        "id": "A2",
+        "text": "Their bodies are stripped and dumped in the back of the catering truck."
+      },
+      {
+        "id": "A2.1",
+        "text": "Smuggler, Muscle #1, and Muscle #2 don the caterers' uniforms and staff passes."
+      },
+      {
+        "id": "A2.2",
+        "text": "Before the team splits, Smuggler reminds Assassin that there's one last task to complete."
+      },
+      {
+        "id": "A2.3",
+        "text": "Using the lubricant, Smuggler smuggles Assassin's ecstasy in an intimate location."
+      },
+      {
+        "id": "A2.4",
+        "text": "Smuggler, Muscle #1, and Muscle #2 start transporting items to the kitchens."
+      },
+      {
+        "id": "A2.5",
+        "text": "Assassin heads to the visitor's entrance and announces he's here for a conjugal visit."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "Assassin grabs a chair and smashes it into the guard's skull, knocking him out."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Assassin goes to grab a chair but is wrestled to the ground and subdued."
+      },
+      {
+        "id": "A2.8",
+        "text": "Hacker overhears the commotion and leaves the waiting area to inform his teammates."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Assassin ambushes the second guard with a gut punch before strangling her to death."
+      },
+      {
+        "id": "A3.9",
+        "text": "Assassin strips one of the guards and steals their pass before locking the door behind him."
+      },
+      {
+        "id": "A4.1",
+        "text": "Returning to the waiting area, Assassin fetches Hacker and escorts him through."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hacker's virus is returned and Assassin leads him to the control room."
+      },
+      {
+        "id": "A4.3",
+        "text": "Hacker uses the dead guard's pass to unlock the door."
+      },
+      {
+        "id": "A4.4",
+        "text": "The sole technician is strangled by Assassin using a wired mouse snatched from the desk."
+      },
+      {
+        "id": "A4.5",
+        "text": "Hacker checks a terminal and sees that B-Wing has already been let out to eat."
+      },
+      {
+        "id": "A4.6",
+        "text": "Ready to start the riot, Hacker calls the others to tell them to move in."
+      },
+      {
+        "id": "A4.7",
+        "text": "Hacker watches on CCTV as the team sets up inside the kitchen."
+      },
+      {
+        "id": "A4.8",
+        "text": "Muscle #1 spots Ethan and slaps him on the back, giving the signal to ready himself."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "Assassin tries to surprise the second guard but is far too slow."
+      },
+      {
+        "id": "A3.8",
+        "text": "Their fight spills out into the corridor, alerting the guards and causing Hacker to run."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3F"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "Hacker forces the system into maintenance mode and hijacks the security management system."
+      },
+      {
+        "id": "A5",
+        "text": "Hacker accesses the suite and opens the doors to A-Wing, C-Wing, and D-Wing."
+      },
+      {
+        "id": "A5.1",
+        "text": "As the entire cellblock rushes to the canteen, the guards try to beat the prisoners back."
+      },
+      {
+        "id": "A5.2",
+        "text": "Furious at being denied their food, the inmates start rioting."
+      },
+      {
+        "id": "A5.3",
+        "text": "The fighting draws closer, forcing the kitchen staff to shut themselves in for safety."
+      },
+      {
+        "id": "A5.4",
+        "text": "The shutter jams and the prisoners threaten to invade the kitchen."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "A jail-wide alert is triggered by the attempt, flooding the control area with guards."
+      },
+      {
+        "id": "A4.9",
+        "text": "Assassin and Hacker are discovered and arrested, neither putting up much of a fight."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4F"
+  },
+  {
+    "id": "A1-C3X",
+    "origin": "A1-C3",
+    "stories": [],
+    "color": "#FFFFFF",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1X"
+  }
+]

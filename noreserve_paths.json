@@ -1,0 +1,827 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Slip into the maintenance facility and snatch a working HMMWV."
+      },
+      {
+        "id": "A1",
+        "text": "The team gathers by the fenced perimeter of the repair center."
+      },
+      {
+        "id": "A1.1",
+        "text": "As they skulk through the darkness, a CCTV camera sweeps the area up ahead."
+      },
+      {
+        "id": "A1.2",
+        "text": "Engineer creeps beneath the camera and kneels to give Techie a boost."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Engineer wobbles and causes Techie to miss the camera."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "This time, Techie nails the camera with the paint, blocking its view."
+      },
+      {
+        "id": "A2",
+        "text": "Car Thief uses his bolt cutters to cut a hole in the sturdy chain-link fence."
+      },
+      {
+        "id": "A2.1",
+        "text": "Sneaking through the gap, the crew ducks behind a parked car to avoid the patrol."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Techie moves too late, drawing the guard’s attention."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Techie drags Car Thief out of sight just in time."
+      },
+      {
+        "id": "A2.5",
+        "text": "The guard continues on his way, allowing the team to enter the motor pool."
+      },
+      {
+        "id": "A3",
+        "text": "Car Thief climbs into the Humvee as the others keep watch."
+      },
+      {
+        "id": "A3 Cont",
+        "text": "Car Thief pushes the ignition switch, but nothing happens—the Humvee is dead."
+      },
+      {
+        "id": "A3.1",
+        "text": "Engineer directs Car Thief to check under the seat for the power unit."
+      },
+      {
+        "id": "A3.2",
+        "text": "Car Thief slides the seat back and finds the battery compartment empty."
+      },
+      {
+        "id": "A3.2 Cont1",
+        "text": "The crew scours the facility for a compatible battery."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Techie fits the battery but the Humvee remains dead."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Despite Engineer's efforts, the Humvee's electrics remain unresponsive."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Car Thief installs the fresh battery and the Humvee's interiors light up."
+      },
+      {
+        "id": "A3.6",
+        "text": "Climbing into the driver's seat, Car Thief gets ready to start the vehicle."
+      },
+      {
+        "id": "A3.7",
+        "text": "Car Thief notices that the needle on the fuel gaze is pinned on zero."
+      },
+      {
+        "id": "A3.8",
+        "text": "Car Thief sends Engineer to check the nearby fuel pump, but it’s locked tight."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "The cutters shear through the metal, allowing Engineer to refuel the vehicle."
+      },
+      {
+        "id": "B4.2",
+        "text": "The guard overhears the crew's activities and comes to investigate."
+      },
+      {
+        "id": "B4.3",
+        "text": "Engineer reaches for the chloroform in his pocket."
+      },
+      {
+        "id": "B4.4",
+        "text": "The jar slips from his fuel-covered hands and shatters on the floor."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "Car Thief cracks the guard's skull open with a heavy blow."
+      },
+      {
+        "id": "B5.1",
+        "text": "A voice suddenly blares out from the guard's radio to ask what's going on."
+      },
+      {
+        "id": "B5.2",
+        "text": "There's a second guard who must be subdued, but Engineer is out of chloroform."
+      },
+      {
+        "id": "B5.3",
+        "text": "Techie heads over to deal with her while the others prepare the vehicle."
+      },
+      {
+        "id": "B5.4",
+        "text": "With Techie stalking through the shadows, the guard leaves her post."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B8-C1"
+  },
+  {
+    "id": "B8-C1F",
+    "origin": "B8-C1",
+    "stories": [
+      {
+        "id": "B8-C1F",
+        "text": "The guard swings a metal ammo box at Techie, breaking her jaw."
+      },
+      {
+        "id": "B8",
+        "text": "Hearing the brawl, Car Thief and Engineer rush over to help."
+      },
+      {
+        "id": "B8.1",
+        "text": "The guard pulls out her gun and tells the crew to back off."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B8-C2"
+  },
+  {
+    "id": "B8-C2F",
+    "origin": "B8-C2",
+    "stories": [
+      {
+        "id": "B8-C2F",
+        "text": "The guard reacts fast, dropping both crewmates before they get anywhere near her."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B8F"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Engineer holds steady but a gust of wind blows paint into Techie's face."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Lifted up by Engineer, Car Thief hits the camera with a blast of paint."
+      },
+      {
+        "id": "A2",
+        "text": "Car Thief uses his bolt cutters to cut a hole in the sturdy chain-link fence."
+      },
+      {
+        "id": "A2.1",
+        "text": "Sneaking through the gap, the crew ducks behind a parked car to avoid the patrol."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "The Humvee's dashboard lights up as Engineer reconnects the battery."
+      },
+      {
+        "id": "A4",
+        "text": "A quick look at the fuel gauge tells Car Thief the gas tank is empty."
+      },
+      {
+        "id": "A4 Cont",
+        "text": "Car Thief jumps out and checks the nearby fuel pump, finding it locked."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Car Thief shears the lock clean off, allowing him to refuel the Humvee."
+      },
+      {
+        "id": "A5",
+        "text": "The guard overhears the crew's activities and comes to investigate."
+      },
+      {
+        "id": "A5.1",
+        "text": "As he enroaches on their position, Engineer pulls out her chloroform."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Pressing chloroform to his face, Engineer subdues the guard."
+      },
+      {
+        "id": "A6",
+        "text": "As the team prepares to leave, a crackle from the guard's radio stops them abruptly."
+      },
+      {
+        "id": "A6.1",
+        "text": "The gate guard checks in with her colleague, demanding a status update."
+      },
+      {
+        "id": "A6.2",
+        "text": "The second guard must be eliminated, but Engineer is out of chloroform."
+      },
+      {
+        "id": "A6.3",
+        "text": "Techie grabs a length of electrical wire and sneaks toward the gatepost."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The guard sees through the ruse and turns to grapple with Techie."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B8-C1"
+  },
+  {
+    "id": "B8-C1P",
+    "origin": "B8-C1",
+    "stories": [
+      {
+        "id": "B8-C1P",
+        "text": "The guard is knocked out after Techie smashes her face through a table."
+      },
+      {
+        "id": "B9",
+        "text": "After opening the gate, Techie returns to the Humvee."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B9S"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The battery clicks in, and the dashboard lights flicker to life."
+      },
+      {
+        "id": "A4",
+        "text": "A quick look at the fuel gauge tells Car Thief the gas tank is empty."
+      },
+      {
+        "id": "A4 Cont",
+        "text": "Car Thief jumps out and checks the nearby fuel pump, finding it locked."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Car Thief squeezes with all his might, but the lock refuses to break."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "Engineer slips and cuts through the fuel line, spilling gas everywhere."
+      },
+      {
+        "id": "B4.1",
+        "text": "The guard overhears the noise and catches the team red handed!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4F"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "On Techie's cue, they slip past the guard and into the motor pool."
+      },
+      {
+        "id": "A3",
+        "text": "Car Thief climbs into the Humvee as the others keep watch."
+      },
+      {
+        "id": "A3 Cont",
+        "text": "Car Thief pushes the ignition switch, but nothing happens—the Humvee is dead."
+      },
+      {
+        "id": "A3.1",
+        "text": "Engineer directs Car Thief to check under the seat for the power unit."
+      },
+      {
+        "id": "A3.2",
+        "text": "Car Thief slides the seat back and finds the battery compartment empty."
+      },
+      {
+        "id": "A3.2 Cont1",
+        "text": "The crew scours the facility for a compatible battery."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The guard turns and draws his gun, ordering Engineer to drop his chloroform."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "The guard notices Car Thief and steps back to cover both intruders."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "The guard is tackled to the floor and relieved of his weapon by Techie."
+      },
+      {
+        "id": "B5",
+        "text": "As the guard shouts into his radio, Engineer stomps on his head to silence him."
+      },
+      {
+        "id": "B6",
+        "text": "The crew hears a woman's voice shouting through the guard's radio."
+      },
+      {
+        "id": "B6.1",
+        "text": "Realizing a second guard is on her way, the team take up defensive positions."
+      },
+      {
+        "id": "B6.2",
+        "text": "The security guard enters the motor pool with her gun drawn, finger on the trigger."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "Car Thief lobs the bolt cutters at the guard, knocking her out cold."
+      },
+      {
+        "id": "B7",
+        "text": "With no more guards present, Techie heads to the guard post to unlock the gate."
+      },
+      {
+        "id": "B7.1",
+        "text": "As Techie returns, he notices one of the downed guards is missing."
+      },
+      {
+        "id": "B7.2",
+        "text": "The guard leaps out and smashes Techie in the back of the head with a canister."
+      },
+      {
+        "id": "B7.3",
+        "text": "As he approaches the Humvee, Car Thief floors the gas and runs the guard over."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B7S"
+  },
+  {
+    "id": "B8-C2P",
+    "origin": "B8-C2",
+    "stories": [
+      {
+        "id": "B8-C2P",
+        "text": "Engineer is shot as Car Thief smashes the guard's head with the bolt cutters."
+      },
+      {
+        "id": "B8.2",
+        "text": "Car Thief opens the gate and rushes back to fetch the Humvee."
+      },
+      {
+        "id": "B8.3",
+        "text": "Car Thief parks by the guard post and helps his injured teammates into the vehicle."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B8S"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Techie covers the lens in thick black paint, rendering the camera useless."
+      },
+      {
+        "id": "A2",
+        "text": "Car Thief uses his bolt cutters to cut a hole in the sturdy chain-link fence."
+      },
+      {
+        "id": "A2.1",
+        "text": "Sneaking through the gap, the crew ducks behind a parked car to avoid the patrol."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Techie moves too late, drawing the guard’s attention."
+      },
+      {
+        "id": "A2.2",
+        "text": "The guard's investigations intensify as he bears down upon the team."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "The guard takes the bait, rounding the corner in search of the noise."
+      },
+      {
+        "id": "A3",
+        "text": "Car Thief climbs into the Humvee as the others keep watch."
+      },
+      {
+        "id": "A3 Cont",
+        "text": "Car Thief pushes the ignition switch, but nothing happens—the Humvee is dead."
+      },
+      {
+        "id": "A3.1",
+        "text": "Engineer directs Car Thief to check under the seat for the power unit."
+      },
+      {
+        "id": "A3.2",
+        "text": "Car Thief slides the seat back and finds the battery compartment empty."
+      },
+      {
+        "id": "A3.2 Cont1",
+        "text": "The crew scours the facility for a compatible battery."
+      },
+      {
+        "id": "A2.3",
+        "text": "Seizing the moment, the crew hotfoots it into the motor pool."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "The guard isn't fooled and she clocks Car Thief's attempt to sneak up on her."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "Techie ambushes the guard from behind and chokes her out."
+      },
+      {
+        "id": "B7",
+        "text": "With no more guards present, Techie heads to the guard post to unlock the gate."
+      },
+      {
+        "id": "B7.1",
+        "text": "As Techie returns, he notices one of the downed guards is missing."
+      },
+      {
+        "id": "B7.2",
+        "text": "The guard leaps out and smashes Techie in the back of the head with a canister."
+      },
+      {
+        "id": "B7.3",
+        "text": "As he approaches the Humvee, Car Thief floors the gas and runs the guard over."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "The guard reacts quickly, dropping Techie with a shot to the chest."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5F"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Techie attacks from behind, wrapping the wire around the guard's neck to choke her out."
+      },
+      {
+        "id": "A7",
+        "text": "With no more security to deal with, Techie opens the main gate."
+      },
+      {
+        "id": "A7.1",
+        "text": "Car Thief already has the engine roaring when Techie returns."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "The fresh battery makes no difference as the Humvee refuses to play ball."
+      },
+      {
+        "id": "A3.5",
+        "text": "Invested in the technical issue, the team fails to notice the guard creeping over."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Techie's movements alert the guard and she opens fire."
+      },
+      {
+        "id": "B6.3",
+        "text": "The guard drops Techie and Engineer as Car Thief bolts for the gap in the fence."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Car Thief's face is caught on camera, exposing him to the watching guard!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Engineer's throw lands short and draws the guard toward them."
+      },
+      {
+        "id": "A2.4",
+        "text": "Fearing capture, Engineer makes a break for it, followed by the others."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  }
+]

@@ -1,0 +1,835 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Infiltrate the casino, establish our cover, and trigger the vault alarm."
+      },
+      {
+        "id": "A1",
+        "text": "Driver pulls up by the casino and parks under the ventilation duct."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Despite considerable effort, Cat Burglar fails to pry open the vent."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "With Imitator's assistance, the vent finally pops open."
+      },
+      {
+        "id": "A2",
+        "text": "Driver steps out to hoist Cat Burglar into the duct before they're spotted."
+      },
+      {
+        "id": "A2.1",
+        "text": "Driver returns to the van to prepare for the next step."
+      },
+      {
+        "id": "A2.2",
+        "text": "Cat Burglar drops down into the storeroom and sneaks silently through the kitchen."
+      },
+      {
+        "id": "A2.2 Cont",
+        "text": "On Cat Burglar's signal, Driver drives to the employee entrance."
+      },
+      {
+        "id": "A2.3",
+        "text": "Driver uses a smoke grenade to fake an issue with the van’s engine."
+      },
+      {
+        "id": "A2.4",
+        "text": "Frustrated drivers start honking, forcing the guard to leave her post and investigate."
+      },
+      {
+        "id": "A2.4 Cont0",
+        "text": "Cat Burglar takes advantage of the commotion and enters the security office."
+      },
+      {
+        "id": "A2.4 Cont",
+        "text": "Seeing smoke billowing from the engine, the guard tells Driver to pop the hood."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The guard laughs and calls out Driver on his bullshit."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The guard sighs and reluctantly waits for Driver to investigate."
+      },
+      {
+        "id": "A3",
+        "text": "Meanwhile, Cat Burglar searches the guard's workstation for a password."
+      },
+      {
+        "id": "A3.1",
+        "text": "Driver pretends to call for a tow, using the chance to update Cat Burglar."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The password works, granting Cat Burglar access to the workstation."
+      },
+      {
+        "id": "A3.6",
+        "text": "Cat Burglar edits the appointment calendar to add a server maintenance visit."
+      },
+      {
+        "id": "A4",
+        "text": "Having finished the task, Cat Burglar heads back to the kitchen."
+      },
+      {
+        "id": "A4.1",
+        "text": "She grabs a photo of the casino's fire evacuation plan, knowing it will prove useful."
+      },
+      {
+        "id": "A4.2",
+        "text": "Cat Burglar pauses in the storeroom, awaiting the signal to leave."
+      },
+      {
+        "id": "A4.3",
+        "text": "When the smoke clears, Driver feigns relief that the issue is resolved."
+      },
+      {
+        "id": "A4.4",
+        "text": "Driver starts the engine and the guard returns to her post."
+      },
+      {
+        "id": "A4.5",
+        "text": "Driver loops back around to collect Cat Burglar as the others move into position."
+      },
+      {
+        "id": "A4.6",
+        "text": "Hacker and Imitator stride in, stating they’ve been booked for a maintenance job."
+      },
+      {
+        "id": "A4.7",
+        "text": "The guard reviews the appointment log and grants them access to the server room."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Hacker's virus fails to penetrate the system's advanced security protocols."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "The database defenses finally crack, giving Hacker full access."
+      },
+      {
+        "id": "B3",
+        "text": "Hacker adds the team's identities to the casino's employee database."
+      },
+      {
+        "id": "B3.1",
+        "text": "While Hacker works, Imitator heads into the office to look for more intel."
+      },
+      {
+        "id": "B3.2",
+        "text": "During her search, Imitator encounters a technician returning to his desk."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "Imitator's calm and authoritative tone convinces the technician of her legitimacy."
+      },
+      {
+        "id": "B4",
+        "text": "The technician excuses himself to check the schedule at his station."
+      },
+      {
+        "id": "B4.1",
+        "text": "Returning to the server room, Imitator informs Hacker that they have company."
+      },
+      {
+        "id": "B4.2",
+        "text": "The crew go to leave, informing the technician that their audit is complete."
+      },
+      {
+        "id": "B4.4",
+        "text": "The technician demands documentation of their audit activities."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "Unfazed, by Hacker's attitude, the technician stomps out of the room to get help."
+      },
+      {
+        "id": "B4.5",
+        "text": "With their exit route blocked, the team look for an alternative way out."
+      },
+      {
+        "id": "B4.5 Cont",
+        "text": "Following Cat Burglar's directions, they escape through the storeroom vent."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4S"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Cat Burglar pops the vent open silently."
+      },
+      {
+        "id": "A2",
+        "text": "Driver steps out to hoist Cat Burglar into the duct before they're spotted."
+      },
+      {
+        "id": "A2.1",
+        "text": "Driver returns to the van to prepare for the next step."
+      },
+      {
+        "id": "A2.2",
+        "text": "Cat Burglar drops down into the storeroom and sneaks silently through the kitchen."
+      },
+      {
+        "id": "A2.2 Cont",
+        "text": "On Cat Burglar's signal, Driver drives to the employee entrance."
+      },
+      {
+        "id": "A2.3",
+        "text": "Driver uses a smoke grenade to fake an issue with the van’s engine."
+      },
+      {
+        "id": "A2.4",
+        "text": "Frustrated drivers start honking, forcing the guard to leave her post and investigate."
+      },
+      {
+        "id": "A2.4 Cont0",
+        "text": "Cat Burglar takes advantage of the commotion and enters the security office."
+      },
+      {
+        "id": "A2.4 Cont",
+        "text": "Seeing smoke billowing from the engine, the guard tells Driver to pop the hood."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The guard refuses and tells Driver she's heading inside to call a tow truck."
+      },
+      {
+        "id": "A3.3",
+        "text": "Cat Burglar is discovered while trying to access the guard's terminal."
+      },
+      {
+        "id": "A3.4",
+        "text": "Cat Burglar explains they're merely a technician applying an important system update."
+      },
+      {
+        "id": "A3.5",
+        "text": "The guard demands to see Cat Burglar's ID badge."
+      },
+      {
+        "id": "A3.5 Cont",
+        "text": "When they claims to have misplaced their pass, Cat Burglar is escorted off the premises."
+      },
+      {
+        "id": "B1",
+        "text": "Realizing their mission has gone awry, Driver returns to the others."
+      },
+      {
+        "id": "B1.1",
+        "text": "After devising a new plan, Driver lifts Hacker up into the vent."
+      },
+      {
+        "id": "B1.1 Cont",
+        "text": "He sneaks to the server room while Imitator heads to the employee entrance."
+      },
+      {
+        "id": "B1.2",
+        "text": "Imitator flashes her pass and says she's booked for a server maintenance job."
+      },
+      {
+        "id": "B1.2 Cont",
+        "text": "The guard checks the system and insists there is no record of an appointment today."
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "Hacker answers the call and convinces the guard to let his teammate through."
+      },
+      {
+        "id": "B2",
+        "text": "The teammates reunite in the server room and get to work."
+      },
+      {
+        "id": "B2.1",
+        "text": "Hacker finds the security server and accesses it using a terminal."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "The technician remains unconvinced and insists on calling his supervisor."
+      },
+      {
+        "id": "B3.3",
+        "text": "Imitator alerts Hacker to the situation, directing him to take action."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3-C2"
+  },
+  {
+    "id": "B3-C2F",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2F",
+        "text": "Despite Hacker's efforts, the call goes through."
+      },
+      {
+        "id": "B3.6",
+        "text": "After confirming the intrusion with his boss, the technician rushes to alert security."
+      },
+      {
+        "id": "B3.7",
+        "text": "When the security guard arrives the crew try to fight their way out, failing miserably."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3F"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The virus takes root, allowing Hacker to plant the team's false credentials."
+      },
+      {
+        "id": "A5",
+        "text": "Hacker then gains access to the casino vault's high-level security system."
+      },
+      {
+        "id": "A5.1",
+        "text": "Finding the alarm can't be disabled, Hacker opts to trigger it deliberately."
+      },
+      {
+        "id": "A5.2",
+        "text": "Imitator loiters in the corridor, ready to observe the security team's response."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Hacker's packet injection triggers a system alert, drawing security to investigate."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The guard calls Imitator's bluff and contacts the IT supervisor for confirmation."
+      },
+      {
+        "id": "A5.3",
+        "text": "The IT supervisor arrives, confirming no maintenance was scheduled."
+      },
+      {
+        "id": "A5.4",
+        "text": "The guard restrains Imitator and raises a full intruder alert."
+      },
+      {
+        "id": "A5.5",
+        "text": "Casino security storm the server room, catching Hacker at the terminal."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "Wary after the earlier intrusion, the guard decides to double check with her supervisor."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C2"
+  },
+  {
+    "id": "B1-C2F",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2F",
+        "text": "The guard pulls a gun out and tells Imitator to stop."
+      },
+      {
+        "id": "B1.3",
+        "text": "Sensing she's a hothead, Imitator turns heel and runs out of the casino."
+      },
+      {
+        "id": "B1.4",
+        "text": "When Hacker emerges to see what's happened, the guard demands their ID at gunpoint."
+      },
+      {
+        "id": "B1.5",
+        "text": "Hacker's lack of identification sees them arrested for trespassing."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The guard backs down and tells Driver to call a tow truck."
+      },
+      {
+        "id": "A3",
+        "text": "Meanwhile, Cat Burglar searches the guard's workstation for a password."
+      },
+      {
+        "id": "A3.1",
+        "text": "Driver pretends to call for a tow, using the chance to update Cat Burglar."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "With a cold tone, Hacker tells the techie the findings are above his paygrade."
+      },
+      {
+        "id": "B5",
+        "text": "The cowed technician backs off, allowing the team to leave."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5S"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The password fails, triggering an alert on the guard's phone."
+      },
+      {
+        "id": "A3.3",
+        "text": "Cat Burglar is discovered while trying to access the guard's terminal."
+      },
+      {
+        "id": "A3.4",
+        "text": "Cat Burglar explains they're merely a technician applying an important system update."
+      },
+      {
+        "id": "A3.5",
+        "text": "The guard demands to see Cat Burglar's ID badge."
+      },
+      {
+        "id": "A3.5 Cont",
+        "text": "When they claims to have misplaced their pass, Cat Burglar is escorted off the premises."
+      },
+      {
+        "id": "B1",
+        "text": "Realizing their mission has gone awry, Driver returns to the others."
+      },
+      {
+        "id": "B1.1",
+        "text": "After devising a new plan, Driver lifts Hacker up into the vent."
+      },
+      {
+        "id": "B1.1 Cont",
+        "text": "He sneaks to the server room while Imitator heads to the employee entrance."
+      },
+      {
+        "id": "B1.2",
+        "text": "Imitator flashes her pass and says she's booked for a server maintenance job."
+      },
+      {
+        "id": "B1.2 Cont",
+        "text": "The guard checks the system and insists there is no record of an appointment today."
+      },
+      {
+        "id": "A3.2",
+        "text": "The guard heads back to her post to investigate the breach attempt."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B3-C2P",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2P",
+        "text": "Hacker reroutes signals, blocking the outgoing call through the server's network."
+      },
+      {
+        "id": "B3.4",
+        "text": "Still suspicious, the technician steps away to speak to the front desk guard."
+      },
+      {
+        "id": "B3.5",
+        "text": "Wary of being stopped, the crew take an alternate escape route out through the vent."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4S"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "The intrusion is blocked by an adaptive firewall algorithm."
+      },
+      {
+        "id": "B2.2",
+        "text": "Running out of options, Hacker pulls Imitator in to help."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C2"
+  },
+  {
+    "id": "B2-C2P",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2P",
+        "text": "Imitator's timed network disruption lets Hacker breach the database's core."
+      },
+      {
+        "id": "B3",
+        "text": "Hacker adds the team's identities to the casino's employee database."
+      },
+      {
+        "id": "B3.1",
+        "text": "While Hacker works, Imitator heads into the office to look for more intel."
+      },
+      {
+        "id": "B3.2",
+        "text": "During her search, Imitator encounters a technician returning to his desk."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B1-C2P",
+    "origin": "B1-C2",
+    "stories": [
+      {
+        "id": "B1-C2P",
+        "text": "Swayed by Imitator's confident bluff, the guard escorts her to the server room."
+      },
+      {
+        "id": "B2",
+        "text": "The teammates reunite in the server room and get to work."
+      },
+      {
+        "id": "B2.1",
+        "text": "Hacker finds the security server and accesses it using a terminal."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C2F",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2F",
+        "text": "Imitator's mistimed cable pull triggers an immediate system alert."
+      },
+      {
+        "id": "B2.3",
+        "text": "Responding to the alert, several guards enter the server room."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The ruse succeeds when Imitator invites the guard in to check for himself."
+      },
+      {
+        "id": "A5.6",
+        "text": "With the guard’s trust secured, he asks the team if they've passed the inspection."
+      },
+      {
+        "id": "A6.3",
+        "text": "Imitator reminds the guard that protocol requires him to escort them to the exit."
+      },
+      {
+        "id": "A6.4",
+        "text": "The guard leads them out, unaware he's been manipulated."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6S"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Hacker's packet injection succeeds, mimicking a vault breach."
+      },
+      {
+        "id": "A6",
+        "text": "The guards react to the alert, revealing their movements and the vault’s location."
+      },
+      {
+        "id": "A6.1",
+        "text": "Another guard confronts Imitator and demands to know his duties and clearance level."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Suspicious of Imitator's demeanor, the guard pushes inside and confronts Hacker."
+      },
+      {
+        "id": "A6.3",
+        "text": "Imitator reminds the guard that protocol requires him to escort them to the exit."
+      },
+      {
+        "id": "A6.4",
+        "text": "The guard leads them out, unaware he's been manipulated."
+      },
+      {
+        "id": "A6.2",
+        "text": "The hacker explains he was conducting an authorized security response test."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6S"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Imitator's confident tech-speak and forged credentials convince the guard to move on."
+      },
+      {
+        "id": "A7",
+        "text": "Hacker erases all traces of their activity and heads for the exit."
+      },
+      {
+        "id": "A7.1",
+        "text": "Hacker and Imitator walk out unchallenged and rejoin the team at their vehicle."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "A loud clang echoes as the vent pings open, catching the ear of a nearby guard."
+      },
+      {
+        "id": "A1.2",
+        "text": "As the guard gets closer, Driver panics and lobs a smoke grenade."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

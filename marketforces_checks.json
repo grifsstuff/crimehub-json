@@ -1,0 +1,542 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout",
+      "story": "Lookout scans the area for undercover cops, wary of interference.",
+      "roles": [
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator reveals the crew is here on business, offering the cop a cut of the take.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Sensing hesitation, Enforcer takes charge and begins to intimidate the seller.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator leans in, voice low and menacing, to ask if the seller loves her family.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle twists the seller's arm behind her back, threatening to snap it.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Arsonist",
+      "story": "Goaded by the crew, Arsonist douses the place in fuel and strikes a match.",
+      "roles": [
+        "Arsonist"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle uses his body to block the entrance, ensuring no interference.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nLookout",
+      "story": "Enforcer and Lookout band together to stop the intruders from entering.",
+      "roles": [
+        "Enforcer",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1372,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Enforcer and Muscle are left to face the music as the others escape.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Enforcer",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Arsonist",
+      "story": "Arsonist smashes some moonshine bottles, pours over gas, and strikes a match.",
+      "roles": [
+        "Arsonist"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tries to intimidate the meddler, blocking him from entering the store.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nLookout",
+      "story": "Enforcer and Lookout work together to keep the intruders at bay.",
+      "roles": [
+        "Enforcer",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator quickly takes the lead, offering the cop a 5% cut of the cash.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Negotiator",
+      "story": "Negotiator insists that it isn't their cash to give as it belongs to Duke.",
+      "roles": [
+        "Negotiator"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 1972,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Enforcer settles with the cops and leads the team out, its earnings depleted.",
+      "outcome": "",
+      "rewards": {
+        "money": 7106444,
+        "respect": 78,
+        "moneyRange": {
+          "min": 6809000,
+          "max": 7283000
+        },
+        "respectRange": {
+          "min": 65,
+          "max": 89
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Feeling smug, Enforcer attempts to assert dominance, emboldened by the crew.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle warns him that bad things happen to honest cops.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A8-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "With an exasperated expression, Muscle gestures sharply for the cop to leave.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team members depart with their pockets full and the bazaar owners shaken.",
+      "outcome": "",
+      "rewards": {
+        "money": 8453868,
+        "respect": 93,
+        "moneyRange": {
+          "min": 7979000,
+          "max": 8704000
+        },
+        "respectRange": {
+          "min": 72,
+          "max": 112
+        }
+      }
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Arsonist",
+      "story": "Arsonist splashes out a glug of gasoline and tries to nourish the piss-poor fire.",
+      "roles": [
+        "Arsonist"
+      ]
+    }
+  },
+  {
+    "id": "B5S",
+    "point": {
+      "x": 1672,
+      "y": 797
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "The team pays up and quickly leaves the scene to avoid further consequences.",
+      "outcome": "",
+      "rewards": {
+        "money": 4691974,
+        "respect": 50,
+        "moneyRange": {
+          "min": 4393000,
+          "max": 4899000
+        },
+        "respectRange": {
+          "min": 38,
+          "max": 64
+        }
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Reluctant to provoke the T.C.P.D., the team follows Muscle without a word.",
+      "outcome": "",
+      "rewards": {
+        "money": 7775690,
+        "respect": 87,
+        "moneyRange": {
+          "min": 7328000,
+          "max": 8016000
+        },
+        "respectRange": {
+          "min": 64,
+          "max": 100
+        }
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The team beats down the fire with their hands, then drags Arsonist to hospital.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Arsonist"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5S",
+    "point": {
+      "x": 1672,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With things getting out of hand, the team scrambles to avoid being arrested.",
+      "outcome": "",
+      "rewards": {
+        "money": 5407000,
+        "respect": 58,
+        "moneyRange": {
+          "min": 5308000,
+          "max": 5506000
+        },
+        "respectRange": {
+          "min": 44,
+          "max": 70
+        }
+      }
+    }
+  },
+  {
+    "id": "A4S",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "The team departs before its reputation is tarnished any further.",
+      "outcome": "",
+      "rewards": {
+        "money": 5981133,
+        "respect": 68,
+        "moneyRange": {
+          "min": 5869000,
+          "max": 6092000
+        },
+        "respectRange": {
+          "min": 51,
+          "max": 78
+        }
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "As the cops help the wounded seller, the crew uses intimidation to escape the angry mob.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "A swarm of cops descends on the crew, arresting every last one of them.",
+      "outcome": "",
+      "notes": "No materials are spent for this ending",
+      "rewards": {
+        "jail": [
+          "Enforcer",
+          "Negotiator",
+          "Lookout",
+          "Muscle",
+          "Arsonist"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The team is caught off guard as the cops spring into action, arresting them in a flash.",
+      "outcome": "",
+      "notes": "No materials are spent for this ending",
+      "rewards": {
+        "jail": [
+          "Enforcer",
+          "Negotiator",
+          "Lookout",
+          "Muscle",
+          "Arsonist"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,535 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber 1",
+      "story": "Intent on making a dramatic entrance, Bomber 1 attaches a C4 explosive to the wall.",
+      "roles": [
+        "Bomber1"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber 1\nBomber 2",
+      "story": "Bomber 1 and Bomber 2 work together to completely rewire the C4.",
+      "roles": [
+        "Bomber1",
+        "Bomber2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "The Humvee crashes into the wall but gets stuck halfway through.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1",
+      "story": "Robber 1 attempts to pry open the display case with her jemmy.",
+      "roles": [
+        "Robber1"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 2",
+      "story": "Robber 2 grabs the jemmy and tries to access the case with brute force.",
+      "roles": [
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 3",
+      "story": "As the guards squeeze past the vehicle, Robber 3 realizes he has a clear shot.",
+      "roles": [
+        "Robber3"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber 2",
+      "story": "Bomber 2 sneaks around the Humvee to surprise the guard.",
+      "roles": [
+        "Bomber2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 3",
+      "story": "Robber 3 observes them covertly using the mirror, preparing to signal the attack.",
+      "roles": [
+        "Robber3"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 2",
+      "story": "With the plastic explosive set, Robber 2 lobs it toward the guards.",
+      "roles": [
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 2",
+      "story": "Robber 2 moves forward to take out the last remaining guard.",
+      "roles": [
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A6S2",
+    "point": {
+      "x": 1672,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "With bullets pinging off the vehicle, the Humvee shields the crew as they roar to safety.",
+      "outcome": "",
+      "rewards": {
+        "money": 77146925,
+        "respect": 332,
+        "moneyRange": {
+          "min": 71291000,
+          "max": 80151000
+        },
+        "respectRange": {
+          "min": 302,
+          "max": 364
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver steps over to see if he can help Bomber 1 figure out what's wrong.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "Robber 1 and Robber 2 use their hands to try to rip the whole thing from the wall.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 3\nDriver",
+      "story": "Robber 3 and Driver flank the enemy from the rear, taking them by surprise.",
+      "roles": [
+        "Robber3",
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Completely outnumbered, Robber 1 and Bomber 1 surrender to the auction house guards.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Robber2",
+          "Robber3",
+          "Driver",
+          "Bomber2"
+        ],
+        "jail": [
+          "Robber1",
+          "Bomber1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Hammering the accelerator, Driver tries to brute force his way through the gap.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Driver",
+      "story": "Driver quickly restarts the engine and backs the vehicle away from the wall.",
+      "roles": [
+        "Driver"
+      ]
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1",
+      "story": "Lurking nearby, Robber 1 has one last chance to nail the guard.",
+      "roles": [
+        "Robber1"
+      ]
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With Bomber 1 the only armed member remaining, the crew are forced to surrender.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Robber1",
+          "Driver",
+          "Bomber2"
+        ],
+        "jail": [
+          "Robber2",
+          "Robber3",
+          "Bomber1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 2000,
+      "y": 372
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team piles into the Humvee and tears out as security swarm the area.",
+      "outcome": "An injury to Driver marred what was an otherwise successful operation at the auction house. Multiple guards were cleared out as the team snatched countless precious artifacts. The reinforcements were handled expertly, but Driver took a hit during the final exchange. Robber 2 stepped in, dropping the shooter and securing the exit. With Driver and the haul loaded up, the crew escaped as security flooded the area.",
+      "rewards": {
+        "money": 89956000,
+        "respect": 376,
+        "moneyRange": {
+          "min": 84000000,
+          "max": 93411000
+        },
+        "respectRange": {
+          "min": 341,
+          "max": 415
+        },
+        "hospital": [
+          "Driver"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber 2",
+      "story": "Bomber 2 also hears footsteps coming from the floor above and readies the bomb.",
+      "roles": [
+        "Bomber2"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team escapes the carnage with a stunning haul of valuable loot.",
+      "outcome": "The auction house was blindsided as the team made off with a fortune in rare goods. Following an explosive entrance, the crew dropped the guards and grabbed everything of value in sight. Reinforcements were cut down with sharp, coordinated moves, and Bomber 2 blew up the staircase as more guards advanced. With the loot loaded, Driver backed the vehicle out and drove the team to freedom.",
+      "rewards": {
+        "money": 128458585,
+        "respect": 466,
+        "moneyRange": {
+          "min": 118218000,
+          "max": 133720000
+        },
+        "respectRange": {
+          "min": 427,
+          "max": 516
+        }
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Leaving Bomber 2 behind, the crew makes off with a huge amount of stolen treasure.",
+      "outcome": "",
+      "rewards": {
+        "money": 103340578,
+        "respect": 432,
+        "moneyRange": {
+          "min": 98633000,
+          "max": 106330000
+        },
+        "respectRange": {
+          "min": 390,
+          "max": 468
+        },
+        "hospital": [
+          "Bomber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Surrounded by security, the crew has no choice but to give themselves up.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Driver"
+        ],
+        "jail": [
+          "Robber1",
+          "Robber2",
+          "Robber3",
+          "Bomber1",
+          "Bomber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Realizing the guards are trained professionals, the team willingly hands themselves over.",
+      "outcome": "Driver will be booking extra driving lessons after stalling the Humvee twice during a botched auction house heist. Bomber 1's C4 blast opened a path, but Driver failed to get the vehicle through. Backing up for another attempt, Driver stalled again, giving security time to close in. Bomber 2 was shot while drawing a weapon, and the rest of the crew wisely decided to give themselves up.",
+      "rewards": {
+        "hospital": [
+          "Bomber2"
+        ],
+        "jail": [
+          "Robber1",
+          "Robber2",
+          "Robber3",
+          "Driver",
+          "Bomber1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F2",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "With more security incoming, the crew climbs aboard the Humvee and leaves empty-handed.",
+      "outcome": "Three teammates were downed as the crew escaped the auction house with nothing more than a stain on their reputation. Crashing through the wall in a Humvee, they quickly started grabbing up treasure. When two guards arrived, Bomber 2 and Driver were wounded in a chaotic ambush attempt. When more security turned up, a tense stand-off saw Robber 1 shot as the team bargained its way out in exchange for the loot.",
+      "rewards": {
+        "hospital": [
+          "Robber1",
+          "Driver",
+          "Bomber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The team drives off, making a hasty escape from the scene.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

@@ -1,0 +1,727 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Make an example of stubborn business owners and force them to pay Duke's protection money."
+      },
+      {
+        "id": "A1",
+        "text": "The team arrives at the market ready to crack some skulls and extract what's owed."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Lookout rumbles a plainclothes cop lurking nearby."
+      },
+      {
+        "id": "A2",
+        "text": "Negotiator stalks toward the officer and fixes him with a cold, menacing stare."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The cop accepts the deal, agreeing to turn a blind eye as the gang conducts its shakedown."
+      },
+      {
+        "id": "A3",
+        "text": "The team enters the bazaar, telling the moonshine seller her protection payment is due."
+      },
+      {
+        "id": "A3.1",
+        "text": "The threat is clear–comply or the store won't exist this time tomorrow."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The debtor ignores Enforcer's demands and continues with her business."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The vendor spits in Negotiator's face, curses at her, and shouts for help."
+      },
+      {
+        "id": "A3.2",
+        "text": "Despite her plea, nobody comes to the shopkeeper's aid."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Shrieking in pain, the seller relents and agrees to pay the protection money."
+      },
+      {
+        "id": "A4-R5",
+        "text": "The seller scrapes together what she has but it only covers 25% of the amount demanded."
+      },
+      {
+        "id": "B4",
+        "text": "Arsonist is pissed off and threatens to set the whole store on fire."
+      },
+      {
+        "id": "A4-R4",
+        "text": "The seller falls short and is only able to cover half of the amount demanded."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Flames engulf the moonshine and Arsonist cackles as he bolts from the store."
+      },
+      {
+        "id": "B5",
+        "text": "The debtor calls for help to put out the fire."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "Two do-gooders gang up on Muscle, shoving him away and rushing to the fire."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "The will of the people wins and the flames are stomped out by the spirited saviors."
+      },
+      {
+        "id": "B5.4",
+        "text": "In a fit of rage, the crew unleashes a savage beating on one of the intruders."
+      },
+      {
+        "id": "B5.5",
+        "text": "Alerted to the fracas, the cops sprint to aid the civilian before a body bag is needed."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5F"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The seller, feeling threatened, agrees to pay the protection demands."
+      },
+      {
+        "id": "A4-R1",
+        "text": "She hands over most of the amount demanded, but she's about 10% short."
+      },
+      {
+        "id": "A4",
+        "text": "Arsonist isn't satisfied and wants to send a message by torching this store."
+      },
+      {
+        "id": "A4-R2",
+        "text": "The seller hands over three-quarters of the cash requested, claiming it's all she's got."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The mixture of gas and moonshine ignites, causing a small blaze to break out."
+      },
+      {
+        "id": "A5",
+        "text": "A passer-by notices the flames and tries to intervene."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Two do-gooders gang up on Muscle, shoving her away and rushing to the fire."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The crew wrestles the vigilantes out of the store, shoving them to the ground."
+      },
+      {
+        "id": "A6.2",
+        "text": "Muscle forces the shopkeeper to watch as her stock burns before her eyes."
+      },
+      {
+        "id": "A6.3",
+        "text": "With no way to stop the blaze, the concerned citizens disperse."
+      },
+      {
+        "id": "A6.4",
+        "text": "Terrified by what they’ve just seen, the other sellers quickly offer up their payments."
+      },
+      {
+        "id": "A6-R3",
+        "text": "The team collects what's owed, with everyone grateful for the protection of Duke."
+      },
+      {
+        "id": "A7",
+        "text": "With tensions high, the cop runs over, keen to secure his payout before things escalate."
+      },
+      {
+        "id": "A7.1",
+        "text": "The cop's hand hovers over his radio, conflicted between fear and duty."
+      },
+      {
+        "id": "A6-R4",
+        "text": "A few store owners come up short, blaming slow business. The take is less than expected."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The officer rejects the proposal, demanding a 10% cut."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "The cop folds his arms and raises his eyebrows, reaffirming his stance."
+      },
+      {
+        "id": "A7.2",
+        "text": "Suddenly, more undercover cops emerge, with every one of them wanting a cut."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Lookout fails to detect any sign of a police presence."
+      },
+      {
+        "id": "A1.1",
+        "text": "The team forms a conspicuous group among the crowd, intent on making its presence felt."
+      },
+      {
+        "id": "A1.1 Cont",
+        "text": "An undercover police officer crashes the party and demands to know what's going on."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Enforcer’s commanding presence gets results; the cop is suddenly all ears."
+      },
+      {
+        "id": "A2.1",
+        "text": "Negotiator saunters over with a grin, eager to strike a deal."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The officer balks at being offered a kickback."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Intimidated by Muscle’s tough demeanor, the cop accepts the kickback."
+      },
+      {
+        "id": "A3",
+        "text": "The team enters the bazaar, telling the moonshine seller her protection payment is due."
+      },
+      {
+        "id": "A3.1",
+        "text": "The threat is clear–comply or the store won't exist this time tomorrow."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "Unwilling to defy Duke, the cop backs down and accepts a 5% share."
+      },
+      {
+        "id": "A8",
+        "text": "The cop snatches his money, counting it openly before the watching crowd."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8-C1"
+  },
+  {
+    "id": "A8-C1P",
+    "origin": "A8-C1",
+    "stories": [
+      {
+        "id": "A8-C1P",
+        "text": "Chastened, the cop stuffs the cash in his pocket and walks away, avoiding eye contact."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Fear etched on her face, the seller agrees to pay for protection."
+      },
+      {
+        "id": "A4",
+        "text": "Arsonist isn't satisfied and wants to send a message by torching this store."
+      },
+      {
+        "id": "A4-R3",
+        "text": "The seller hands over two-thirds of the cash, nervously insisting it’s all she's got."
+      },
+      {
+        "id": "A4-R2",
+        "text": "The seller hands over three-quarters of the cash requested, claiming it's all she's got."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The gasoline-alcohol mix barely catches–this is some low-quality moonshine."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "The fire finally ignites and begins to spread rapidly."
+      },
+      {
+        "id": "B5",
+        "text": "The debtor calls for help to put out the fire."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "They wrestle the vigilantes out of the store and shove them to the ground."
+      },
+      {
+        "id": "B5.1",
+        "text": "The flames rapidly consume the liquor store, turning it into an unstoppable inferno."
+      },
+      {
+        "id": "B5.2",
+        "text": "For their own safety, the owner and Muscle have no choice but to flee."
+      },
+      {
+        "id": "B5.3",
+        "text": "The cop approaches, demanding an extra kickback to cover up the team’s destruction."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5S"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Muscle holds the would-be heroes back, letting the fire engulf the store."
+      },
+      {
+        "id": "A7",
+        "text": "With tensions high, the cop runs over, keen to secure his payout before things escalate."
+      },
+      {
+        "id": "A7.1",
+        "text": "The cop's hand hovers over his radio, conflicted between fear and duty."
+      },
+      {
+        "id": "A6",
+        "text": "With no one to help, the store owner is left to tackle the fire by herself."
+      },
+      {
+        "id": "A6.1",
+        "text": "Terrified by what they've just seen, the other sellers quickly offer up their payments."
+      },
+      {
+        "id": "A6-R1",
+        "text": "Several store owners cough up the cash for next month's protection payments too!"
+      },
+      {
+        "id": "A6-R2",
+        "text": "The store owners don't have much but the team manages to collect more than expected."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "Afraid to haggle with psychopaths, the cop reluctantly accepts the deal."
+      },
+      {
+        "id": "A8",
+        "text": "The cop snatches his money, counting it openly before the watching crowd."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8-C1"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "Some do-gooders try to break through but Muscle holds them back."
+      },
+      {
+        "id": "B5.1",
+        "text": "The flames rapidly consume the liquor store, turning it into an unstoppable inferno."
+      },
+      {
+        "id": "B5.2",
+        "text": "For their own safety, the owner and Muscle have no choice but to flee."
+      },
+      {
+        "id": "B5.3",
+        "text": "The cop approaches, demanding an extra kickback to cover up the team’s destruction."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B5S"
+  },
+  {
+    "id": "A8-C1F",
+    "origin": "A8-C1",
+    "stories": [
+      {
+        "id": "A8-C1F",
+        "text": "The cop loudly claims he's been short-changed and demands more, or he'll call for backup."
+      },
+      {
+        "id": "A8.1",
+        "text": "Muscle hands over the cash then storms off, frustrated at the officer's greed."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S2"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "The fire ignites a small pool of gas but burns out rapidly, failing to light the store."
+      },
+      {
+        "id": "B4.1",
+        "text": "Losing patience, Arsonist gets heavy-handed with the accelerant."
+      },
+      {
+        "id": "B4.2",
+        "text": "With the flick of a match, the flames flare up and spiral out of control."
+      },
+      {
+        "id": "B4.3",
+        "text": "Arsonist screams as the flames consume him, while the others flee in terror."
+      },
+      {
+        "id": "B4.4",
+        "text": "Panicking, Arsonist charges toward the team, scattering the protection money."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B4F"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "One plucky individual manages to slip through and extinguish the fire."
+      },
+      {
+        "id": "A5.1",
+        "text": "Smelling weakness, the other store owners confront the crew."
+      },
+      {
+        "id": "A5.2",
+        "text": "The police officer intervenes to prevent further conflict as tensions escalate."
+      },
+      {
+        "id": "A5.3",
+        "text": "In the melee, some of the extorted cash falls from Enforcer's pocket."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5S"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The owner kicks the gas can from Arsonist's hand and stamps out the flames."
+      },
+      {
+        "id": "A4.1",
+        "text": "Bucked up by her success, the store owner puffs out her chest and berates the team."
+      },
+      {
+        "id": "A4.2",
+        "text": "Enforcer agitatedly assures her that they will return to collect what is owed."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4S"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "The seller laughs like a maniac, cackling even as Muscle fully breaks her arm."
+      },
+      {
+        "id": "A3.3",
+        "text": "Having observed the brutal punishment, a trio of cops descends on the crew."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The cop radios for backup, refusing to yield to such an overt threat."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The cop stands firm against the intimidation, demanding the crew disperse."
+      },
+      {
+        "id": "A1.2",
+        "text": "Muscle slaps the cop and starts barking like a dog, hoping to scare him off."
+      },
+      {
+        "id": "A1.3",
+        "text": "Emerging from the crowd, two undercover officers make themselves known."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

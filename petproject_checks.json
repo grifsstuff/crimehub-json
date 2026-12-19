@@ -1,0 +1,496 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "With the alarm out of action, Picklock tries to pick the front door lock.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Kidnapper pulls out some Dog Treats and tosses it toward the Mastiff.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Kidnapper tells the crew to crouch down to seem less of a threat.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Kidnapper presents another snack and retreats, hoping to lure the dogs.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle makes some exciting noises to lure the dogs out for playtime.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "With treats as bait, Muscle captures the Shih Tzu in his net.",
+      "roles": []
+    }
+  },
+  {
+    "id": "C1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Kidnapper and Picklock try to corner the dog.",
+      "roles": []
+    }
+  },
+  {
+    "id": "C1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "The team takes cover, waiting for the police to leave before escaping empty-handed.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Kidnapper tosses several treats into the back of the van.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle swings a Net over the Mastiff while it's distracted.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle pursues the Shih Tzu, creeping up slowly to avoid spooking it.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Picklock tries to coax the dog from beneath the vehicle.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Picklock races to the gate in a desperate attempt to stop it closing.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle becomes impatient and tries to ram the gate with the van.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A7F",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "With the homeowners distracted, the team crashes through the fence to escape.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A7S1",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "Picklock returns and the team escapes with its canine cargo intact.",
+      "outcome": "",
+      "rewards": {
+        "money": 774000,
+        "respect": 36,
+        "moneyRange": {
+          "min": 732000,
+          "max": 809000
+        },
+        "respectRange": {
+          "min": 32,
+          "max": 40
+        }
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle pushes forward and tries to kick the door through.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Picklock has another attempt at picking the lock.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "The team makes a swift exit with two healthy dogs and a slightly battered van.",
+      "outcome": "",
+      "rewards": {
+        "money": 688307,
+        "respect": 33,
+        "moneyRange": {
+          "min": 654000,
+          "max": 726000
+        },
+        "respectRange": {
+          "min": 29,
+          "max": 36
+        }
+      }
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle pulls out some Dog Treats and beckons the Mastiff over.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Kidnapper attempts to retrieve the lifeless little dog before it drowns.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "The team cuts its losses and departs, leaving the Mastiff to mourn its companion.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B3S",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "The crew piles into the van and escapes the house with one slightly concussed little dog.",
+      "outcome": "",
+      "rewards": {
+        "money": 453200,
+        "respect": 24,
+        "moneyRange": {
+          "min": 422000,
+          "max": 484000
+        },
+        "respectRange": {
+          "min": 21,
+          "max": 27
+        }
+      }
+    }
+  },
+  {
+    "id": "C3S",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "With the area clear of cops, the team is free to leave with just one dog in tow.",
+      "outcome": "",
+      "rewards": {
+        "money": 528230,
+        "respect": 27,
+        "moneyRange": {
+          "min": 491000,
+          "max": 565000
+        },
+        "respectRange": {
+          "min": 24,
+          "max": 35
+        }
+      }
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle impatiently tries to scare the dog out by bashing the van.",
+      "roles": []
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "With Muscle losing blood, the crew reluctantly abandons the job.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "",
+      "story": "Muscle attempts to subdue the Mastiff with a headlock.",
+      "roles": []
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "The team scrambles into the van, leaving the dogs and Kidnapper behind.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2272,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "",
+      "story": "The team returns to the van and leaves the scene with one dog and a guilty conscience.",
+      "outcome": "",
+      "rewards": {
+        "money": 607250,
+        "respect": 29,
+        "moneyRange": {
+          "min": 570000,
+          "max": 648000
+        },
+        "respectRange": {
+          "min": 26,
+          "max": 30
+        }
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "",
+      "story": "Unwilling to take the risk, the crew decides to abandon the job.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

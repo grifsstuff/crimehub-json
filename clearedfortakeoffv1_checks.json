@@ -1,0 +1,766 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nPickpocket",
+      "story": "Lookout signals for Pickpocket to pickpocket the worker's pass.",
+      "roles": [
+        "Lookout",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nTechie",
+      "story": "Imitator and Techie try to convince her to access the passenger database.",
+      "roles": [
+        "Imitator",
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator makes a fake phone call to the customs agency.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nTechie",
+      "story": "Imitator tries to occupy the supervisor while Techie tracks the suitcase.",
+      "roles": [
+        "Imitator",
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nPickpocket",
+      "story": "Imitator tries to spill coffee on the courier while Pickpocket disarms one of the guards.",
+      "roles": [
+        "Imitator",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Inside the prayer room, Assassin tries to assassinate the guard quietly.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1350,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator approaches the courier and interrogates him about the attaché case.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1600,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Pickpocket",
+      "story": "Pickpocket tries to pickpocket the guard to allow Assassin to dispatch him silently.",
+      "roles": [
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 1900,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie\nInterrogator",
+      "story": "Techie tries to figure out a solution while Interrogator questions the courier.",
+      "roles": [
+        "Techie",
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nPickpocket",
+      "story": "Another employee heads for the door, giving the duo a second opportunity to strike.",
+      "roles": [
+        "Lookout",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1350,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator tries a softer approach, calming the courier while remaining stern.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nTechie\nLookout",
+      "story": "Imitator drones on while Techie sneaks off and Lookout keeps watch.",
+      "roles": [
+        "Imitator",
+        "Techie",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nLookout",
+      "story": "Entering the departure lounge, Imitator and Lookout start hunting for the courier.",
+      "roles": [
+        "Imitator",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Changing tack, Assassin tries to take out a worker by the exit while Lookout keeps watch.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator gets in the woman's face and tries to force her to reveal her login details.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1600,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin emerges from the stalls and tries to kill the security officer.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1900,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator threatens the courier with the saw and demands access to the case.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1900,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin grabs the saw and begins cutting the man's hand off while Interrogator watches.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator\nTechie\nAssassin",
+      "story": "Interrogator holds the courier while Techie and Assassin amputate his hand.",
+      "roles": [
+        "Interrogator",
+        "Techie",
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A7-C3",
+    "point": {
+      "x": 2200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator\nInterrogator",
+      "story": "Imitator and Interrogator divert security while their teammates work on the case.",
+      "roles": [
+        "Imitator",
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1600,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "A savage fight erupts as Assassin tries to overcome the courier's guard.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Techie",
+      "story": "Techie grabs the drill and tries to deactivate the case's security measures.",
+      "roles": [
+        "Techie"
+      ]
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nInterrogator",
+      "story": "Assassin attempts to strangle the guard while Interrogator blocks the door.",
+      "roles": [
+        "Assassin",
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1600,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Interrogator",
+      "story": "Interrogator picks up the saw and tries to intervene.",
+      "roles": [
+        "Interrogator"
+      ]
+    }
+  },
+  {
+    "id": "B7-C2",
+    "point": {
+      "x": 1900,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Imitator",
+      "story": "Imitator enters to try and convince the courier he's here to help.",
+      "roles": [
+        "Imitator"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1600,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nAssassin\nPickpocket",
+      "story": "Lookout and Assassin try to help Pickpocket overpower the guard.",
+      "roles": [
+        "Lookout",
+        "Assassin",
+        "Pickpocket"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2500,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "With the case secured, the crew leaves the airport having passed the mission with flying colors.",
+      "outcome": "",
+      "rewards": {
+        "money": 203774500,
+        "respect": 343,
+        "moneyRange": {
+          "min": 193415000,
+          "max": 209919000
+        },
+        "respectRange": {
+          "min": 313,
+          "max": 380
+        }
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2500,
+      "y": 372
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "With time to work, the team manages to open the case at the expense of some of the intel.",
+      "outcome": "",
+      "rewards": {
+        "money": 173985000,
+        "respect": 321,
+        "moneyRange": {
+          "min": 166403000,
+          "max": 182262000
+        },
+        "respectRange": {
+          "min": 286,
+          "max": 344
+        },
+        "hospital": [
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A8S3",
+    "point": {
+      "x": 2500,
+      "y": 572
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Imitator and Assassin are forced to surrender, sacrificing themselves for the mission.",
+      "outcome": "",
+      "rewards": {
+        "money": 157374000,
+        "respect": 284,
+        "moneyRange": {
+          "min": 151741000,
+          "max": 165858000
+        },
+        "respectRange": {
+          "min": 250,
+          "max": 306
+        },
+        "jail": [
+          "Assassin",
+          "Imitator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B8S",
+    "point": {
+      "x": 2197,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "The team slinks out of the airport quietly, having stolen a stash of valuable intelligence.",
+      "outcome": "",
+      "rewards": {
+        "money": 141661500,
+        "respect": 246,
+        "moneyRange": {
+          "min": 133882000,
+          "max": 148214000
+        },
+        "respectRange": {
+          "min": 223,
+          "max": 267
+        }
+      }
+    }
+  },
+  {
+    "id": "B8S2",
+    "point": {
+      "x": 2197,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "The team grabs the remaining intel and departs, leaving a charred courier's corpse in their wake.",
+      "outcome": "",
+      "rewards": {
+        "money": 113345500,
+        "respect": 204,
+        "moneyRange": {
+          "min": 105731000,
+          "max": 121268000
+        },
+        "respectRange": {
+          "min": 191,
+          "max": 228
+        }
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1322,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Both teammates are shot, leaving the others without a prayer of completing the mission.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin",
+          "Interrogator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "With the courier beyond their reach, the team's mission comes to an abrupt halt.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Their activities documented, the crew makes a hasty exit from the airport.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Most of the team is arrested as their intel interception is interrupted by the law.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Imitator",
+          "Interrogator",
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1572,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The whole crew is obliterated, a single well-trained operative having bested them all.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin",
+          "Imitator",
+          "Interrogator",
+          "Lookout",
+          "Pickpocket",
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The courier escapes with the intel, his guards leaving Assassin and Interrogator battered.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin",
+          "Interrogator"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7F",
+    "point": {
+      "x": 2172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Trapped in the restroom, the team surrenders, their mission ending with the worst-case scenario.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Imitator",
+          "Interrogator"
+        ],
+        "jail": [
+          "Assassin",
+          "Lookout",
+          "Pickpocket",
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7F",
+    "point": {
+      "x": 1872,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #9",
+      "story": "Trapped in the prayer room, the team has nowhere to go, their mission foiled at the final moment.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "Imitator",
+          "Interrogator",
+          "Lookout",
+          "Pickpocket",
+          "Techie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1572,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "The mission collapses as the courier escapes, the intel remaining secure inside the case.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin",
+          "Lookout",
+          "Pickpocket",
+          "Interrogator",
+          "Techie"
+        ]
+      }
+    }
+  }
+]

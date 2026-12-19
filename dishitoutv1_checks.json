@@ -1,0 +1,701 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer pulls out his wire cutters and tries to access the junction through the fence.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer reaches through once more and tries to deactivate the sensor.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Assassin tries to poison the guard dogs’ water supply before the patrol returns.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 1",
+      "story": "Saboteur #1 identifies the weak spot and tries to secure the thermite to the strut.",
+      "roles": [
+        "Saboteur1"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 1",
+      "story": "Saboteur #1 reseats the charge in a fresh location, hoping it will hold.",
+      "roles": [
+        "Saboteur1"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 1\nSaboteur 2",
+      "story": "Saboteur #1 and Saboteur #2 try to apply the fresh thermite charge to the steel strut.",
+      "roles": [
+        "Saboteur1",
+        "Saboteur2"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1000,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nMuscle",
+      "story": "Assassin and Muscle work together to double-team the guard quietly.",
+      "roles": [
+        "Assassin",
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 1000,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tries to take the guard down alone.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "As the guard’s flashlight passes over the damaged strut, Muscle moves in for the kill.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nMuscle",
+      "story": "Assassin rushes to help Muscle take down the guard.",
+      "roles": [
+        "Assassin",
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 2",
+      "story": "Saboteur #2 climbs up high into position to set the thermite.",
+      "roles": [
+        "Saboteur2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle bursts in brandishing the bolt cutters to intimidate the technicians.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer tries to move the dish to redistribute its weight onto the weakened side.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin",
+      "story": "Once the light goes out, Assassin sneaks over for another attempt.",
+      "roles": [
+        "Assassin"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 1\nEngineer",
+      "story": "Saboteur #1 and Engineer try to compromise the strut by removing several bolts.",
+      "roles": [
+        "Saboteur1",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1700,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tries to ram one of the support struts and force the dish to collapse.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1700,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Everyone",
+      "story": "The whole team assaults the guards in a desperate attempt to finish the mission.",
+      "roles": [
+        "Assassin",
+        "Muscle",
+        "Saboteur1",
+        "Saboteur2"
+      ]
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1400,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 2\nEngineer",
+      "story": "Saboteur #2 takes the extractor and tries to help Engineer.",
+      "roles": [
+        "Saboteur2",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nMuscle",
+      "story": "Assassin rushes in to aid Muscle and beat the technicians down.",
+      "roles": [
+        "Assassin",
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Assassin\nMuscle",
+      "story": "Assassin and Muscle hold the doors shut while Engineer moves the dish.",
+      "roles": [
+        "Assassin",
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A7-C3",
+    "point": {
+      "x": 2000,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer makes one final attempt to move the dish as the others brace the door.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B5-C3",
+    "point": {
+      "x": 1400,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 2",
+      "story": "Saboteur #2 tries to wrestle the extractor free and cut the final bolt with the bolt cutters.",
+      "roles": [
+        "Saboteur2"
+      ]
+    }
+  },
+  {
+    "id": "B3-C2",
+    "point": {
+      "x": 600,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 1\nSaboteur 2",
+      "story": "Saboteur #1 realigns the charge according to Saboteur #2's instructions and prepares to ignite.",
+      "roles": [
+        "Saboteur1",
+        "Saboteur2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Saboteur 1\nEngineer",
+      "story": "Saboteur #1 rushes over to help Engineer.",
+      "roles": [
+        "Saboteur1",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2300,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "While the guards gather at the cliff to gawk at the spectacle, the team escapes the facility.",
+      "outcome": "",
+      "rewards": {
+        "money": 48252000,
+        "respect": 223,
+        "moneyRange": {
+          "min": 47212000,
+          "max": 49468000
+        },
+        "respectRange": {
+          "min": 202,
+          "max": 243
+        }
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2300,
+      "y": 372
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The three teammates make it out of the facility as security surrounds those left behind.",
+      "outcome": "",
+      "rewards": {
+        "money": 41055000,
+        "respect": 195,
+        "moneyRange": {
+          "min": 39649000,
+          "max": 42056000
+        },
+        "respectRange": {
+          "min": 180,
+          "max": 220
+        },
+        "jail": [
+          "Assassin",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A8S3",
+    "point": {
+      "x": 2300,
+      "y": 572
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The crew is charged with domestic terrorism, their sabotage task failed successfully.",
+      "outcome": "",
+      "rewards": {
+        "money": 38144000,
+        "respect": 176,
+        "moneyRange": {
+          "min": 35841000,
+          "max": 39152000
+        },
+        "respectRange": {
+          "min": 165,
+          "max": 185
+        },
+        "jail": [
+          "Assassin",
+          "Engineer",
+          "Muscle",
+          "Saboteur1",
+          "Saboteur2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7S2",
+    "point": {
+      "x": 2000,
+      "y": 1172
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "The remaining teammates dash for the fence, their destructive message broadcast far and wide.",
+      "outcome": "",
+      "rewards": {
+        "money": 31726500,
+        "respect": 152,
+        "moneyRange": {
+          "min": 30511000,
+          "max": 34326000
+        },
+        "respectRange": {
+          "min": 140,
+          "max": 170
+        },
+        "hospital": [
+          "Engineer",
+          "Saboteur1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 2000,
+      "y": 972
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "One teammate light, the crew bolts for the fence, leaving destruction in their wake.",
+      "outcome": "",
+      "rewards": {
+        "money": 26844000,
+        "respect": 133,
+        "moneyRange": {
+          "min": 24772000,
+          "max": 29578000
+        },
+        "respectRange": {
+          "min": 120,
+          "max": 147
+        },
+        "hospital": [
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 972,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Surrounded by armed security, the others raise their hands and give up.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Saboteur1",
+          "Saboteur2"
+        ],
+        "jail": [
+          "Assassin",
+          "Engineer",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1672,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Multiple rounds are pumped into Saboteur #1 and Engineer, ending their escape attempt.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin",
+          "Engineer",
+          "Muscle",
+          "Saboteur1",
+          "Saboteur2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1372,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Saboteur #2 and Engineer are shot in the back as the others escape through the fence.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Engineer",
+          "Saboteur2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 572,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The others dash out across the grass to the safety of the forest, leaving their teammates behind.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin",
+          "Saboteur1",
+          "Saboteur2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The rest of the crew flees through the fence, having made a real dog's dinner of the mission.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Assassin"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Surrounded and subdued, the team gives up, their sabotage attempt cut off at the knees.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Assassin",
+          "Engineer",
+          "Muscle",
+          "Saboteur1",
+          "Saboteur2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1X",
+    "point": {
+      "x": 197,
+      "y": 800
+    },
+    "type": "unknown"
+  },
+  {
+    "id": "A7X",
+    "point": {
+      "x": 1997,
+      "y": 800
+    },
+    "type": "unknown"
+  }
+]

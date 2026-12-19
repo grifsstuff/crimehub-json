@@ -1,0 +1,831 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Raid the underground auction, secure as much loot as you can, and make it out alive."
+      },
+      {
+        "id": "A1",
+        "text": "The Humvee is parked by the side of the auction house and the team spills out."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The bomb fails to detonate, leaving Bomber 1 scratching his head."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Finally, the bomb explodes, sending a shockwave that cracks the auction house wall."
+      },
+      {
+        "id": "A2",
+        "text": "Driver reverses the Humvee into position, ready to punch through the broken wall."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Driver maneuvers the vehicle through the rubble and breaks into the auction house"
+      },
+      {
+        "id": "A3",
+        "text": "Once the team has moved in, Driver blocks the opening with the vehicle."
+      },
+      {
+        "id": "A3.1",
+        "text": "Bomber 1 acts swiftly, grabbing the jewel-encrusted dagger left on the stage."
+      },
+      {
+        "id": "A3.1 Cont",
+        "text": "Meanwhile, Robber 2 and Robber 3 use chairs to wedge the main entrance shut."
+      },
+      {
+        "id": "A3.2",
+        "text": "The rest of the team searches backstage, locating a display case of Fabergé eggs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The lock breaks but gets stuck, blocking access to the valuable items inside."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Robber 2 smashes the case open, damaging one of the three Fabergé eggs inside."
+      },
+      {
+        "id": "A4",
+        "text": "As the loot is hauled to the Humvee, Driver signals that they've got company."
+      },
+      {
+        "id": "A4.1",
+        "text": "The crew swiftly gets into position to ambush the security team."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Robber 3 hits one guard but misses the other, forcing him to retreat."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Climbing onto the vehicle, Bomber 2 drops the guard with a headshot."
+      },
+      {
+        "id": "A4.5",
+        "text": "Having eliminated the threat, half of the crew keep watch while the others go looting."
+      },
+      {
+        "id": "A4.4",
+        "text": "Inside the holding room, the crew stumbles upon a treasure trove of valuable items."
+      },
+      {
+        "id": "A4-R2",
+        "text": "Robber 2 busts into a trunk and discovers a trove of priceless rubies."
+      },
+      {
+        "id": "A5",
+        "text": "Hearing a noise from the back of the auction house, Robber 3 goes to investigate."
+      },
+      {
+        "id": "A5.1",
+        "text": "Using a small mirror, Robber 3 looks around the corner and spots two armed guards."
+      },
+      {
+        "id": "A5.2",
+        "text": "Robber 3 rushes back to alert the crew of the looming threat."
+      },
+      {
+        "id": "A5.3",
+        "text": "The crew positions themselves to ambush the approaching security team."
+      },
+      {
+        "id": "A4-R1",
+        "text": "Robber 1 pries open a jewel case and steals a handful of flawless diamonds."
+      },
+      {
+        "id": "A4-R3",
+        "text": "Bomber 1 wrenches a briefcase open, finding a cache of gleaming gold bars."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Robber 2 tosses his flash grenade early, allowing the guards to shield their eyes."
+      },
+      {
+        "id": "A5.4",
+        "text": "Bomber 2 primes his C4 and passes it to Robber 2 to enact plan B."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The bomb explodes on time, turning the guards into a mist of blood and bone."
+      },
+      {
+        "id": "A6.1",
+        "text": "The team charges forward to engage the remaining guards but Driver is struck down."
+      },
+      {
+        "id": "A6.2",
+        "text": "Bomber 2 drags Driver to safety as Robber 3 lays down suppressing fire."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The guard spots Robber 2 coming and blasts him in the chest."
+      },
+      {
+        "id": "A6.5",
+        "text": "Robber 3 seizes the opportunity and puts several bullets into the guard's chest."
+      },
+      {
+        "id": "A6.6",
+        "text": "Robber 3 and Bomber 2 carry their injured teammates to the Humvee."
+      },
+      {
+        "id": "A6.7",
+        "text": "Shorthanded by injuries, the others grab as much of the remaining loot as they can."
+      },
+      {
+        "id": "A6.8",
+        "text": "They climb aboard the Hummer and Bomber 2 reverses out of the auction house."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6S2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Tension spreads among the team as the bomb fails to detonate once more."
+      },
+      {
+        "id": "A1.2",
+        "text": "Robber 1 pulls a gun on the bombers and tells them she is losing patience."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "After Bomber 1's mistakes are fixed the bomb detonates, cracking the wall open."
+      },
+      {
+        "id": "A2",
+        "text": "Driver reverses the Humvee into position, ready to punch through the broken wall."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The glass case resists Robber 2's attempts to smash it open."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "After some effort, the display comes loose and falls to the floor."
+      },
+      {
+        "id": "A4",
+        "text": "As the loot is hauled to the Humvee, Driver signals that they've got company."
+      },
+      {
+        "id": "A4.1",
+        "text": "The crew swiftly gets into position to ambush the security team."
+      },
+      {
+        "id": "A3.3",
+        "text": "Among the shattered glass, Robber 1 picks out intact Fabergé eggs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Robber 3 takes down both guards with unerring precision."
+      },
+      {
+        "id": "A4.4",
+        "text": "Inside the holding room, the crew stumbles upon a treasure trove of valuable items."
+      },
+      {
+        "id": "A4-R2",
+        "text": "Robber 2 busts into a trunk and discovers a trove of priceless rubies."
+      },
+      {
+        "id": "A5",
+        "text": "Hearing a noise from the back of the auction house, Robber 3 goes to investigate."
+      },
+      {
+        "id": "A5.1",
+        "text": "Using a small mirror, Robber 3 looks around the corner and spots two armed guards."
+      },
+      {
+        "id": "A5.2",
+        "text": "Robber 3 rushes back to alert the crew of the looming threat."
+      },
+      {
+        "id": "A5.3",
+        "text": "The crew positions themselves to ambush the approaching security team."
+      },
+      {
+        "id": "A4.3",
+        "text": "Half the team presses on with the raid while the others keep watch for more guards."
+      },
+      {
+        "id": "A4-R1",
+        "text": "Robber 1 pries open a jewel case and steals a handful of flawless diamonds."
+      },
+      {
+        "id": "A4-R3",
+        "text": "Bomber 1 wrenches a briefcase open, finding a cache of gleaming gold bars."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "On Robber 3's cue, Robber 2 blinds two attackers with a flash grenade."
+      },
+      {
+        "id": "A6",
+        "text": "Bomber 1 moves in and drops both guards with quick, lethal shots."
+      },
+      {
+        "id": "A6 Cont",
+        "text": "The team presses forward to surround the retreating guards."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Driver puts down one guard but is accidentally shot by Robber 3!"
+      },
+      {
+        "id": "A6.2",
+        "text": "Bomber 2 drags Driver to safety as Robber 3 lays down suppressing fire."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The bomb detonates and creates a significant fracture in the side of the building."
+      },
+      {
+        "id": "A2",
+        "text": "Driver reverses the Humvee into position, ready to punch through the broken wall."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The glass case pops open, granting access to three Fabergé eggs."
+      },
+      {
+        "id": "A4",
+        "text": "As the loot is hauled to the Humvee, Driver signals that they've got company."
+      },
+      {
+        "id": "A4.1",
+        "text": "The crew swiftly gets into position to ambush the security team."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The bomb fails to explode and the security forces press forward."
+      },
+      {
+        "id": "A5.5",
+        "text": "A brief shootout ends with four of the crew bleeding profusely on the ground."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Driver struggles to free the vehicle, blocking the team's entry."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The engine sputters and stalls, leaving the vehicle firmly wedged in the gap."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "Driver gains momentum and manages to crash through the rubble."
+      },
+      {
+        "id": "A3",
+        "text": "Once the team has moved in, Driver blocks the opening with the vehicle."
+      },
+      {
+        "id": "A3.1",
+        "text": "Bomber 1 acts swiftly, grabbing the jewel-encrusted dagger left on the stage."
+      },
+      {
+        "id": "A3.1 Cont",
+        "text": "Meanwhile, Robber 2 and Robber 3 use chairs to wedge the main entrance shut."
+      },
+      {
+        "id": "A3.2",
+        "text": "The rest of the team searches backstage, locating a display case of Fabergé eggs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Tires screeching, the Humvee barges through the debris and into the auction house."
+      },
+      {
+        "id": "A3",
+        "text": "Once the team has moved in, Driver blocks the opening with the vehicle."
+      },
+      {
+        "id": "A3.1",
+        "text": "Bomber 1 acts swiftly, grabbing the jewel-encrusted dagger left on the stage."
+      },
+      {
+        "id": "A3.1 Cont",
+        "text": "Meanwhile, Robber 2 and Robber 3 use chairs to wedge the main entrance shut."
+      },
+      {
+        "id": "A3.2",
+        "text": "The rest of the team searches backstage, locating a display case of Fabergé eggs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Bomber 2 is spotted while climbing over the Humvee and is shot in the face."
+      },
+      {
+        "id": "A4.6",
+        "text": "Driver takes aim and tries to rescue the situation."
+      },
+      {
+        "id": "A4.7",
+        "text": "The guard strikes Driver before she can even get a shot away."
+      },
+      {
+        "id": "A4.8",
+        "text": "Wise to the team's amateur approach, the guard tells the others to give themselves up."
+      },
+      {
+        "id": "A4.9",
+        "text": "Robber 3 and Robber 2 walk out, drop their guns, and put their hands in the air."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "The guard notices Robber 1 and shoots him in the throat."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "With the guard focused on Robber 3, Robber 2 sneaks up and blows his brains out."
+      },
+      {
+        "id": "A6.3",
+        "text": "Bomber 2 carries Driver to the Humvee as the others collect the loot."
+      },
+      {
+        "id": "A6.4",
+        "text": "Some items are left behind as they hurry to make their escape."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6S"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The last remaining guards are executed in cold blood."
+      },
+      {
+        "id": "A7",
+        "text": "Fearing further interference, Bomber 2 is told to rig the staircase with explosives."
+      },
+      {
+        "id": "A7.1",
+        "text": "The rest of the crew fills the Humvee with their loot and prepares to leave."
+      },
+      {
+        "id": "A7.2",
+        "text": "Robber 3 checks their exit route and sees more guards on their way."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "Timing it perfectly, Bomber 2 blows up the staircase as the security team descends."
+      },
+      {
+        "id": "A8",
+        "text": "Bomber 2 dashes to the Humvee as Driver starts the engine."
+      },
+      {
+        "id": "A8.1",
+        "text": "Driver crushes a guard beneath her wheels as she backs out of the building."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Bomber 2 sets off the explosion late, allowing two guards to make it downstairs."
+      },
+      {
+        "id": "A8.2",
+        "text": "One guard recovers and gets a shot off, striking Bomber 2 in the head."
+      },
+      {
+        "id": "A8.3",
+        "text": "Driver sees the guards approaching and starts the engine."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S2"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "No matter how they pull, the case stays anchored in place."
+      },
+      {
+        "id": "A3.4",
+        "text": "With fierce determination, Robber 1 and Robber 2 strike the case relentlessly."
+      },
+      {
+        "id": "A3.5",
+        "text": "Amid the racket, Driver's warning about the incoming guards goes unheard."
+      },
+      {
+        "id": "A3.6",
+        "text": "Driver fires at the guards but is taken out within seconds."
+      },
+      {
+        "id": "A3.7",
+        "text": "Robber 2 and Robber 3 are surprised by another security team entering from the right."
+      },
+      {
+        "id": "A3.8",
+        "text": "Robber 1 and Bomber 2 finally realize something is up, but it's already too late."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Driver stalls again, causing the engine to cut out completely."
+      },
+      {
+        "id": "A2.2",
+        "text": "Two squads of armed guards descend on the team to deal with the situation."
+      },
+      {
+        "id": "A2.3",
+        "text": "Bomber 2 goes for his weapon but is gunned down in an instant."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "As the guard goes to apprehend the crew, Robber 1 blasts the back of his head wide open."
+      },
+      {
+        "id": "A4.10",
+        "text": "Robber 1 goes to grab some loot while Robber 2 starts the Humvee."
+      },
+      {
+        "id": "A4.11",
+        "text": "The Hummer's engine drowns out the sound of more guards approaching."
+      },
+      {
+        "id": "A4.12",
+        "text": "Bomber 1 is taken hostage as Robber 2 is forced out of the vehicle at gunpoint."
+      },
+      {
+        "id": "A4.13",
+        "text": "Robber 1 rushes back to see a tense standoff unfolding."
+      },
+      {
+        "id": "A4.14",
+        "text": "Robber 1 threatens to smash the valuable Faberge eggs unless given safe passage."
+      },
+      {
+        "id": "A4.15",
+        "text": "When the guards laugh, Robber 1 then offers to swap the treasure for her teammates."
+      },
+      {
+        "id": "A4.16",
+        "text": "The offer is refused, so Robber 1 pelts the guard with the egg and is shot."
+      },
+      {
+        "id": "A4.17",
+        "text": "Robber 1 lobs the eggs at the guard, taking a bullet in return."
+      },
+      {
+        "id": "A4.18",
+        "text": "Thinking fast, Bomber 1 plunges the jeweled dagger into the other guard's thigh."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4F2"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "The bomb remains inert and Robber 1 fully loses his shit."
+      },
+      {
+        "id": "A1.3",
+        "text": "After firing shots at the wall, he shoots his gun into the air in a rage."
+      },
+      {
+        "id": "A1.4",
+        "text": "Driver spots two security guards approaching from the north."
+      },
+      {
+        "id": "A1.5",
+        "text": "Robber 1 turns his gun on the guards, wounding one of them."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

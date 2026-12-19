@@ -1,0 +1,941 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer opens the cabinet and attempts to cut the museum's feed.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 try to take the guards down using the blackout as cover.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1\nLooter 2",
+      "story": "Looter #1 steadies the ladder while Looter #2 tries to cut through the window.",
+      "roles": [
+        "Looter1",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nLooter 2",
+      "story": "Engineer inspects the main display case and guides Looter #2 on where to cut.",
+      "roles": [
+        "Engineer",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter #1 looks for a way to open the case carefully.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 goads the guards while Muscle #2 covers the floor with the liquid.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nMuscle 1",
+      "story": "Engineer and Muscle #1 rush to unfurl the razor wire across the road.",
+      "roles": [
+        "Engineer",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2400,
+      "y": 450
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Two motorcycle cops pull up, so Muscle #1 and Muscle #2 step out to meet them.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1\nMuscle 1",
+      "story": "Looter #1 asks Muscle #1 to help him smash the case open",
+      "roles": [
+        "Looter1",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "C6-C1",
+    "point": {
+      "x": 1800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 brace themselves for a brutal brawl with the guards.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nLooter 2",
+      "story": "Pulling a backup blade from the carry case, Looter #2 and Engineer try again.",
+      "roles": [
+        "Engineer",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer digs past the wiring to try and remove the large cartridge fuses.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer ditches subtlety and starts ripping out wires left, right, and center.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "In the dim light, Muscle #1 and Muscle #2 try to double-team the guards one by one.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1300,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter #1 grabs the angle grinder and tries to break open a display case.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1300,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Dropping the tool, Looter #1 tries to find a simpler way into the secure glass case.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1600,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nLooter 2",
+      "story": "Engineer and Looter #2 try to break into the wall display.",
+      "roles": [
+        "Engineer",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 1900,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 try to hold the guards off for as long as possible.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1\nLooter 2",
+      "story": "Looter #2 goes for another cut while Looter #1 continues holding the ladder.",
+      "roles": [
+        "Looter1",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "C6-C2",
+    "point": {
+      "x": 1800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2",
+      "story": "Looter #2 points the angle grinder toward the guards to threaten them into backing off.",
+      "roles": [
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "A7-C3",
+    "point": {
+      "x": 2400,
+      "y": 700
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 2\nMuscle 1",
+      "story": "Looter #2 tries to distract the cops while Muscle #1 sneaks around to attack them.",
+      "roles": [
+        "Looter2",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "B7-C2",
+    "point": {
+      "x": 1900,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1\nLooter 2",
+      "story": "Brandishing their stolen cutlasses, Looter #1 and Looter #2 join the fray.",
+      "roles": [
+        "Looter1",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1600,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1\nLooter 2",
+      "story": "Looter #1 and Looter #2 try to open the cabinet without damaging the contents.",
+      "roles": [
+        "Looter1",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "B6-C3",
+    "point": {
+      "x": 1600,
+      "y": 1400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1\nLooter 2",
+      "story": "Looter #1 and Looter #2 work together to break the case open.",
+      "roles": [
+        "Looter1",
+        "Looter2"
+      ]
+    }
+  },
+  {
+    "id": "B7-C3",
+    "point": {
+      "x": 1900,
+      "y": 1400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 try to delay the guards by pulling over a heavy display case.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B5-C3",
+    "point": {
+      "x": 1300,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter 1",
+      "story": "Looter #1 fits another blade to the angle grinder and tries to cut it again.",
+      "roles": [
+        "Looter1"
+      ]
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2700,
+      "y": 415
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "By the time the squad cars show up, the crew has already made its escape.",
+      "outcome": "",
+      "rewards": {
+        "respect": 260,
+        "respectRange": {
+          "min": 236,
+          "max": 287
+        },
+        "items": {
+          "Priceless Painting": {
+            "id": 1508,
+            "samples": 67,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 67
+            }
+          },
+          "Vairocana Buddha Sculpture": {
+            "id": 454,
+            "samples": 23,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "pools": {
+              "pool2": 23
+            }
+          },
+          "Ganesha Sculpture": {
+            "id": 453,
+            "samples": 22,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 22
+            }
+          },
+          "Shabti Sculpture": {
+            "id": 458,
+            "samples": 22,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 22
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "C6S",
+    "point": {
+      "x": 2100,
+      "y": 572
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Having secured the valuable painting, the team shoots off with two teammates in custody.",
+      "outcome": "",
+      "rewards": {
+        "respect": 206,
+        "respectRange": {
+          "min": 182,
+          "max": 223
+        },
+        "jail": [
+          "Muscle1",
+          "Muscle2"
+        ],
+        "items": {
+          "Priceless Painting": {
+            "id": 1508,
+            "samples": 126,
+            "quantityMin": 1,
+            "quantityMax": 1
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2700,
+      "y": 165
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team races off with the museum's treasures, their path to freedom clear.",
+      "outcome": "",
+      "rewards": {
+        "respect": 293,
+        "respectRange": {
+          "min": 261,
+          "max": 319
+        },
+        "items": {
+          "Priceless Painting": {
+            "id": 1508,
+            "samples": 106,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 106
+            }
+          },
+          "Ganesha Sculpture": {
+            "id": 453,
+            "samples": 40,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "pools": {
+              "pool2": 40
+            }
+          },
+          "Shabti Sculpture": {
+            "id": 458,
+            "samples": 37,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 37
+            }
+          },
+          "Vairocana Buddha Sculpture": {
+            "id": 454,
+            "samples": 29,
+            "quantityMin": 8,
+            "quantityMax": 8,
+            "pools": {
+              "pool2": 29
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "B8S",
+    "point": {
+      "x": 2200,
+      "y": 965
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "The team drives off hurriedly as several vehicles pile up behind them.",
+      "outcome": "",
+      "rewards": {
+        "respect": 174,
+        "respectRange": {
+          "min": 156,
+          "max": 191
+        },
+        "items": {
+          "Naval Cutlass": {
+            "id": 615,
+            "samples": 116,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 116
+            }
+          },
+          "Companion Script : Ali": {
+            "id": 457,
+            "samples": 41,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 41
+            }
+          },
+          "Companion Script : Ubay": {
+            "id": 456,
+            "samples": 38,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 38
+            }
+          },
+          "Companion Script : Abdullah": {
+            "id": 455,
+            "samples": 37,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 37
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A8S3",
+    "point": {
+      "x": 2700,
+      "y": 672
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Engineer and Looter #1 make off with the painting, leaving their teammates behind.",
+      "outcome": "",
+      "rewards": {
+        "respect": 235,
+        "respectRange": {
+          "min": 209,
+          "max": 254
+        },
+        "jail": [
+          "Looter2",
+          "Muscle1",
+          "Muscle2"
+        ],
+        "items": {
+          "Priceless Painting": {
+            "id": 1508,
+            "samples": 37,
+            "quantityMin": 1,
+            "quantityMax": 1
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "B8S2",
+    "point": {
+      "x": 2200,
+      "y": 1330
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #6",
+      "story": "Muscle #1 and Muscle #2 are arrested as their teammates make off with the loot.",
+      "outcome": "",
+      "rewards": {
+        "respect": 145,
+        "respectRange": {
+          "min": 130,
+          "max": 158
+        },
+        "jail": [
+          "Muscle1",
+          "Muscle2"
+        ],
+        "items": {
+          "Naval Cutlass": {
+            "id": 615,
+            "samples": 13,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 13
+            }
+          },
+          "Flail": {
+            "id": 397,
+            "samples": 14,
+            "quantityMin": 5,
+            "quantityMax": 5,
+            "pools": {
+              "pool1": 14
+            }
+          },
+          "Medieval Helmet": {
+            "id": 538,
+            "samples": 35,
+            "quantityMin": 4,
+            "quantityMax": 4,
+            "pools": {
+              "pool1": 35
+            }
+          },
+          "Companion Script : Ali": {
+            "id": 457,
+            "samples": 21,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 21
+            }
+          },
+          "Companion Script : Ubay": {
+            "id": 456,
+            "samples": 26,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 26
+            }
+          },
+          "Companion Script : Abdullah": {
+            "id": 455,
+            "samples": 15,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "pools": {
+              "pool2": 15
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Unable to cut the museum's power, the crew calls it quits and quietly disperses from the area.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "Muscle #1 and Muscle #2 are subdued and arrested, the museum heist botched from the start.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Engineer bundles his injured teammates into the van, their dreams of riches cut down.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Looter1",
+          "Looter2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7F",
+    "point": {
+      "x": 2700,
+      "y": 950
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "The remaining teammates give themselves up, their dreams of riches now mere history.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Engineer",
+          "Looter1",
+          "Looter2",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7F",
+    "point": {
+      "x": 1872,
+      "y": 1600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "The whole crew is detained at the scene, their museum theft thwarted.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Engineer",
+          "Looter1",
+          "Looter2",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C6F",
+    "point": {
+      "x": 1772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "As the mission collapses, the guards secure the room and capture the whole team.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Engineer",
+          "Looter1",
+          "Looter2",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1272,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The crew admits defeat and dashes for the window, thwarted by panes of toughened glass.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Looter1"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1572,
+      "y": 1600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The rest of the crew is caught off guard, penned in, and arrested.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Engineer",
+          "Looter1",
+          "Looter2",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  }
+]

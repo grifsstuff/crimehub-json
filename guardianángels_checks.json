@@ -1,0 +1,530 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler claims they're here to prep the plane for auction.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer uses his engineering knowhow to narrow down the search.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer enters the office and starts questioning the guard.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "With only a drop of fuel remaining, Engineer attempts to start the right engine.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 950,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "As the cops enter the plane, Enforcer gives Engineer the signal.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler confronts the cartel, demanding a better payday for their exertions.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "B6S",
+    "point": {
+      "x": 1372,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "The crew slips away with full pockets and no complaints from the cartel.",
+      "outcome": "",
+      "rewards": {
+        "money": 4884720,
+        "respect": 71,
+        "moneyRange": {
+          "min": 4503000,
+          "max": 5294000
+        },
+        "respectRange": {
+          "min": 65,
+          "max": 79
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nEngineer",
+      "story": "Enforcer is brought in to aid Engineer and quicken the search.",
+      "roles": [
+        "Enforcer",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler tries to trick the guard into revealing what he really knows.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler steps in to negotiate a deal with the police officers.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer tries to grab one of the cops and take him hostage with a nail gun.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 1972,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team speeds off with the couriers, receiving a large share of the loot as reward.",
+      "outcome": "",
+      "rewards": {
+        "money": 8434642,
+        "respect": 104,
+        "moneyRange": {
+          "min": 8113000,
+          "max": 8898000
+        },
+        "respectRange": {
+          "min": 93,
+          "max": 113
+        },
+        "items": {}
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Wary of escalating the situation, the crew decides to back down and leave without payment.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer tells the courier to drop the lighter and burn everything.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer tries to override the hangar’s motorized gate controls.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A6-C3",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler gives the cops a choice between letting the crew go or watching the cash burn.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A9S",
+    "point": {
+      "x": 1972,
+      "y": 672
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "A last-minute deal sees the team walk away with more than half of the smuggled cash.",
+      "outcome": "",
+      "rewards": {
+        "money": 6389142,
+        "respect": 81,
+        "moneyRange": {
+          "min": 5965000,
+          "max": 6748000
+        },
+        "respectRange": {
+          "min": 74,
+          "max": 88
+        },
+        "items": {},
+        "hospital": [
+          "Enforcer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer insists that [Faction Name] is not a faction to be messed with.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 1972,
+      "y": 372
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Having secured most of the cash, the crew beats a hasty exit.",
+      "outcome": "",
+      "rewards": {
+        "money": 7166481,
+        "respect": 91,
+        "moneyRange": {
+          "min": 6794000,
+          "max": 7644000
+        },
+        "respectRange": {
+          "min": 84,
+          "max": 102
+        },
+        "items": {},
+        "hospital": [
+          "Enforcer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer steps forward to assert his authority, demanding they be let in.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nEngineer",
+      "story": "Enforcer and Engineer split up, each working with one of the couriers.",
+      "roles": [
+        "Enforcer",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nHustler",
+      "story": "Enforcer and Hustler charge at the cops to attack them.",
+      "roles": [
+        "Enforcer",
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer gestures toward Engineer's drill as proof they're here to work.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "With airport security on its way, the crew abandons the mission to avoid a firefight.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Enforcer makes a narrow escape, the only positive from a disaster of a mission.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A6F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "The crew is left behind as the couriers escape with a half share of their smuggled fortune.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Enforcer",
+          "Hustler",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1372,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The corrupt cops and couriers divide the loot among themselves, leaving the team to bleed out.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Enforcer",
+          "Hustler",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "After several mistakes, the team is told to leave, the couriers deciding to handle it themselves.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Enforcer"
+        ]
+      }
+    }
+  }
+]

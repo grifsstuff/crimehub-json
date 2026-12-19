@@ -1,0 +1,783 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Blend into the crowd, wait for the flash mob to start, then help yourself to some loot!"
+      },
+      {
+        "id": "A0",
+        "text": "The crew makes its way into the mall, acting natural to avoid raising the alarm."
+      },
+      {
+        "id": "A1",
+        "text": "Waiting for the flash mob to begin, the team window shops while scouting the area."
+      },
+      {
+        "id": "A1.1",
+        "text": "Suspicious-looking groups enter the mall from all directions—the flash mobbers are here."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "As the flash mob moves into place, the crew loiters with intent."
+      },
+      {
+        "id": "A2",
+        "text": "Cell phones start ringing out across the mall."
+      },
+      {
+        "id": "A2.1",
+        "text": "Looter #1 checks his phone. The message reads, “Let the games begin!”"
+      },
+      {
+        "id": "A2.2",
+        "text": "The flash mob descends on the mall, knocking over displays and harassing shoppers."
+      },
+      {
+        "id": "A2.3",
+        "text": "Amid the chaos, the team snatches some fancy perfumes from a nearby stall."
+      },
+      {
+        "id": "A2.3 Cont",
+        "text": "Looter #1 wants a new timepiece and suggests they hit the watch store."
+      },
+      {
+        "id": "A2.3 Cont2",
+        "text": "The swollen crowd causes a bottleneck to form in the center of the mall."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "As Looter #2 pushes forward, the opening narrows and the team’s path is blocked."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Despite Looter #4's aggressive tactics, there's no way through the mass of people."
+      },
+      {
+        "id": "A2.4",
+        "text": "Changing tack, the team heads to the luxury home furnishings outlet."
+      },
+      {
+        "id": "A2.5",
+        "text": "There's an array of expensive silverware stored inside a locked glass cabinet."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "The cabinet topples to the floor and shatters, allowing the team to boost its contents."
+      },
+      {
+        "id": "A2.6",
+        "text": "Their pockets full of expensive tableware, the team moves on in search of more plunder."
+      },
+      {
+        "id": "A3",
+        "text": "The team arrives at the watch store. The lights are on but there are no shoppers inside."
+      },
+      {
+        "id": "A3.1",
+        "text": "Looter #2 tries to open the store door but it's been locked from the inside."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The door resists Looter #3's effort, its hinges creaking without giving way."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The lock is too sturdy and the planter shatters in Looter #4's hands."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "The Jemmy rebounds off the glass and strikes Looter #2 in the head."
+      },
+      {
+        "id": "A3.5",
+        "text": "Looter #2 snaps at Looter #1 and demands that he hand over the Jemmy."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C4"
+  },
+  {
+    "id": "A3-C4F",
+    "origin": "A3-C4",
+    "stories": [
+      {
+        "id": "A3-C4F",
+        "text": "Looter #2 fails to break the display window—the glass must be toughened."
+      },
+      {
+        "id": "A3.7",
+        "text": "The team loses patience and decides to move to another store."
+      },
+      {
+        "id": "D1.1",
+        "text": "Looter #3 spots some luxury handbags on display."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "D1-C1"
+  },
+  {
+    "id": "D1-C1P",
+    "origin": "D1-C1",
+    "stories": [
+      {
+        "id": "D1-C1P",
+        "text": "Seeing Looter #3's psychotic expression, the shopkeeper opens up the display case."
+      },
+      {
+        "id": "D3",
+        "text": "The team loots numerous expensive handbags from the display."
+      },
+      {
+        "id": "D3.1",
+        "text": "With their hands full, the team runs to the getaway car with their stolen loot."
+      },
+      {
+        "id": "D3.2",
+        "text": "Overloaded, Looter #2 and Looter #4 drop some handbags along the way."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "D3S"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "With each strike, the lock weakens until it finally gives way with a satisfying crack."
+      },
+      {
+        "id": "A4",
+        "text": "The shopkeepers rush to the door, pushing the team back outside."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The shopkeepers hold steady. Looter #2 looks frustrated."
+      },
+      {
+        "id": "A4.1",
+        "text": "Looter #1 notices some hand sanitizer in a dispenser near the entrance."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Flames engulf Looter #1's loot bag, forcing  her to drop it with a shriek."
+      },
+      {
+        "id": "A4F",
+        "text": "Looter #4 tries to stamp out the flames but he catches fire too!"
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The door shatters due to the force and the shopkeepers back away."
+      },
+      {
+        "id": "A5",
+        "text": "The shopkeepers run and hide behind the counter to avoid confrontation."
+      },
+      {
+        "id": "A5.1",
+        "text": "With no one to stop them, the team spreads out and starts looting watches."
+      },
+      {
+        "id": "A5.2",
+        "text": "Hearing a radio crackle, Looter 4 steps out of the boutique and runs into a guard."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The guard's considerable breadbasket absorbs the punch and he stands firm."
+      },
+      {
+        "id": "A5.3",
+        "text": "Surprisingly nimble, the guard counters deftly, seizing Looter 4 in a chokehold."
+      },
+      {
+        "id": "A5.4",
+        "text": "The team exits the boutique and finds Looter 4 grappling with the guard."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The assault on the guard renders him unconscious."
+      },
+      {
+        "id": "A5.5",
+        "text": "As the team rushes to the car, a second guard comes to investigate the commotion."
+      },
+      {
+        "id": "A5.6",
+        "text": "Wielding a baton, the guard charges at the crew, making them drop some valuable loot."
+      },
+      {
+        "id": "A7.4",
+        "text": "Realizing it's a 4-on-1 situation, the guard backs down."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S2"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "A store owner notices Looter 2 staring at the flash mob and secures her door."
+      },
+      {
+        "id": "A1.2",
+        "text": "The flash mob descends on the team's position. There's little room to move."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Despite Looter 2's best efforts, the door holds firm."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The door cracks around the lock, allowing the team to gain entry."
+      },
+      {
+        "id": "A2.3 Cont",
+        "text": "Looter #1 wants a new timepiece and suggests they hit the watch store."
+      },
+      {
+        "id": "A2.3 Cont2",
+        "text": "The swollen crowd causes a bottleneck to form in the center of the mall."
+      },
+      {
+        "id": "A1.4",
+        "text": "Opportunistic shoppers flood in, snatching up the goods and leaving little for the crew."
+      },
+      {
+        "id": "A1.9",
+        "text": "Wary of things getting out of hand, the team bounces and looks for another venue to hit."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "Using her instincts, Looter 2 guides the team through the throng of people."
+      },
+      {
+        "id": "A3",
+        "text": "The team arrives at the watch store. The lights are on but there are no shoppers inside."
+      },
+      {
+        "id": "A3.1",
+        "text": "Looter #2 tries to open the store door but it's been locked from the inside."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "After several attempts, the door comes off its hinges and the team enters the store."
+      },
+      {
+        "id": "A2.3 Cont",
+        "text": "Looter #1 wants a new timepiece and suggests they hit the watch store."
+      },
+      {
+        "id": "A2.3 Cont2",
+        "text": "The swollen crowd causes a bottleneck to form in the center of the mall."
+      },
+      {
+        "id": "A1.9",
+        "text": "Wary of things getting out of hand, the team bounces and looks for another venue to hit."
+      },
+      {
+        "id": "A1.3",
+        "text": "With the store to themselves, the team robs a large haul of high-quality merchandise."
+      },
+      {
+        "id": "A1.8",
+        "text": "As Looter 2 empties the register, opportunistic shoppers join in the looting."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The door gives way with a crack, allowing the team to enter the watch store."
+      },
+      {
+        "id": "A4",
+        "text": "The shopkeepers rush to the door, pushing the team back outside."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The guard doubles over, unable to intervene as he struggles to breathe."
+      },
+      {
+        "id": "A7",
+        "text": "The team exits the boutique, seeing Looter 4 dragging the guard toward the store."
+      },
+      {
+        "id": "A7.1",
+        "text": "Grabbing one limb each, the gang dumps the guard in the boutique and makes for the exit."
+      },
+      {
+        "id": "A7.2",
+        "text": "As the crew climbs into the car, another security guard approaches."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "An explosive left hook connects with the guard's nose, shattering it into a bloody mess."
+      },
+      {
+        "id": "A7.3",
+        "text": "As the guard clutches her face, Looter 2 enters the car and signals to leave."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The guard headbutts Looter 1, freeing himself from the arm lock."
+      },
+      {
+        "id": "A5.7",
+        "text": "A second guard joins the fray and downs Looter 3 with a baton strike to the knee."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Looter 1 shatters the window completely, causing the shopkeepers to bolt."
+      },
+      {
+        "id": "D1.1",
+        "text": "Looter #3 spots some luxury handbags on display."
+      },
+      {
+        "id": "A3.4",
+        "text": "With unfettered access to the display, the team cleans out every luxury watch in sight."
+      },
+      {
+        "id": "D1",
+        "text": "Having filled their pockets, the team moves on to another vendor."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "D1-C1"
+  },
+  {
+    "id": "D1-C1F",
+    "origin": "D1-C1",
+    "stories": [
+      {
+        "id": "D1-C1F",
+        "text": "The shopkeeper refuses to play ball, so Looter 3 smashes his shin with the tool."
+      },
+      {
+        "id": "D2",
+        "text": "A store assistant intervenes and challenges Looter 3 to a fight."
+      },
+      {
+        "id": "D2.1",
+        "text": "He dodges Looter 3's attacks and gets in a few punches before being subdued."
+      },
+      {
+        "id": "D2.2",
+        "text": "Noticing the fracas, several shoppers join in, forcing the team to drop the loot and run."
+      }
+    ],
+    "output": "left",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "D2F"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Looter 4's approach makes the crowd part, allowing the team to proceed."
+      },
+      {
+        "id": "A3",
+        "text": "The team arrives at the watch store. The lights are on but there are no shoppers inside."
+      },
+      {
+        "id": "A3.1",
+        "text": "Looter #2 tries to open the store door but it's been locked from the inside."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Looter 2's jab misses, allowing the guard to retrieve some watches in the melee."
+      },
+      {
+        "id": "A7.4",
+        "text": "Realizing it's a 4-on-1 situation, the guard backs down."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7S2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "The sanitizer's high alcohol content causes the door to burst into flames."
+      },
+      {
+        "id": "B1",
+        "text": "The shopkeepers barge through the burning door and run away."
+      },
+      {
+        "id": "B1.1",
+        "text": "As the fire spreads, the team fans out and starts looting watches."
+      },
+      {
+        "id": "B1.2",
+        "text": "The fire causes the doorway to collapse, blocking the team's only way out."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "The cabinet bounces off the toughened glass window, having no effect."
+      },
+      {
+        "id": "B3",
+        "text": "A group of flash mobbers notices the team's predicament as they exit the mall."
+      },
+      {
+        "id": "B3.1",
+        "text": "They work to remove the debris, creating a small opening for the crew to slip through."
+      },
+      {
+        "id": "B3.2",
+        "text": "The team is able to squeeze through one by one but is forced to leave some loot behind."
+      }
+    ],
+    "output": "left",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3S"
+  },
+  {
+    "id": "A3-C4P",
+    "origin": "A3-C4",
+    "stories": [
+      {
+        "id": "A3-C4P",
+        "text": "Looter 2 creates a hole in the glass wide enough to reach through."
+      },
+      {
+        "id": "D1.1",
+        "text": "Looter #3 spots some luxury handbags on display."
+      },
+      {
+        "id": "D1",
+        "text": "Having filled their pockets, the team moves on to another vendor."
+      },
+      {
+        "id": "A3.6",
+        "text": "Through the gap, Looter 2 grabs a selection of watches, giving them to the crew."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "D1-C1"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "The cabinet topples over but fails to open. Looter 2 spits on the floor in anger."
+      },
+      {
+        "id": "A2.7",
+        "text": "After wasting too much time, Looter 1 insists they look for a different vendor."
+      },
+      {
+        "id": "A2.8",
+        "text": "Exiting the store, the crew runs into the guards as they're rounding up flash mobbers."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "The window shatters on impact, allowing the team to exit through the frame."
+      },
+      {
+        "id": "B2",
+        "text": "Fleeing the inferno, the team makes a hasty retreat to the getaway car."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B2S"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Somehow, the door and its frame remain intact. Looter 3 curses loudly."
+      },
+      {
+        "id": "A1.5",
+        "text": "The flash mobbers notice what's going on and become irate."
+      },
+      {
+        "id": "A1.6",
+        "text": "Looter 3 swings his Jemmy to ward them off, but the crowd draws in."
+      },
+      {
+        "id": "A1.7",
+        "text": "Vastly outnumbered, the team is forced to surrender themselves to the mob."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

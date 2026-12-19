@@ -1,0 +1,755 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 draw their weapons and try to take down the guards.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "Sniper tries to pick off the guards while Muscle #2 charges forward.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout\nEngineer",
+      "story": "Lookout uses his binoculars to track the convoy and help Engineer time the drop.",
+      "roles": [
+        "Lookout",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber",
+      "story": "Bomber primes the remote detonator and tries to blow the road behind.",
+      "roles": [
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper\nLookout",
+      "story": "Sniper and Lookout open fire, allowing Muscle #1 and Muscle #2 to move in.",
+      "roles": [
+        "Sniper",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nBomber",
+      "story": "Engineer and Bomber set the shaped charge on the weakest part of the door frame.",
+      "roles": [
+        "Engineer",
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nBomber",
+      "story": "Engineer and Bomber work at the locking clamps, trying to wrench the door open.",
+      "roles": [
+        "Engineer",
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper\nLookout",
+      "story": "Sniper and Lookout try to fend off the SWAT team as the others flee.",
+      "roles": [
+        "Sniper",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2600,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #2 deploys tear gas against the attackers while Muscle #1 opens fire.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2872,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "The team escapes with three cesium canisters, having deceived the authorities with an elaborate getaway.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 1841,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 1664,
+          "max": 2001
+        },
+        "items": {
+          "Cesium-137": {
+            "id": 336,
+            "quantityMin": 3,
+            "quantityMax": 3,
+            "samples": 12
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle #1 runs out firing wildly to give Muscle #2 another chance to stop the door.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper\nLookout",
+      "story": "Lookout spots for Sniper, hoping to keep the guards contained.",
+      "roles": [
+        "Sniper",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "A4-C3",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 emerge from their positions to engage the guards directly.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Realizing their teammates are in danger, Muscle #1 and Muscle #2 join the fray.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper\nLookout\nMuscle 1\nMuscle 2",
+      "story": "The crew uses tear gas and suppressing fire to allow their teammates to escape.",
+      "roles": [
+        "Sniper",
+        "Lookout",
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B7S",
+    "point": {
+      "x": 2272,
+      "y": 372
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "A valuable haul of radioactive material is secured, the team having paid a steep price in blood.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 1262,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 1194,
+          "max": 1374
+        },
+        "items": {
+          "Cesium-137": {
+            "id": 336,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "samples": 12
+          }
+        },
+        "itemsType": "single",
+        "hospital": [
+          "Sniper",
+          "Lookout",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Under heavy fire, the rest of the crew bolts, leaving their teammates to face the consequences.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "Sniper prepares to fire a warning shot to force the driver to move.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The convoy escapes the crew's trap, their carefully orchestrated plan now in tatters.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B5-C1",
+    "point": {
+      "x": 1400,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nBomber",
+      "story": "Engineer and Bomber try to breach the truck's door with their makeshift explosive.",
+      "roles": [
+        "Engineer",
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper\nLookout",
+      "story": "Under heavy fire, Lookout distracts the SWAT to give Sniper an opening.",
+      "roles": [
+        "Sniper",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1700,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Lookout",
+      "story": "Risking life and limb, Lookout goads the SWAT team by running out into the open.",
+      "roles": [
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "B7-C2",
+    "point": {
+      "x": 2000,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper\nLookout",
+      "story": "With the SWAT agents closing in, Sniper and Lookout open fire.",
+      "roles": [
+        "Sniper",
+        "Lookout"
+      ]
+    }
+  },
+  {
+    "id": "B7F",
+    "point": {
+      "x": 1972,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "Engineer and Bomber collapse in a cloud of failure and radioactive waste.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Sniper",
+          "Lookout",
+          "Engineer",
+          "Bomber",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7-C2",
+    "point": {
+      "x": 2600,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Bomber",
+      "story": "Bomber makes a break for it with the cesium as the others open fire.",
+      "roles": [
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 2872,
+      "y": 397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "An almost perfect execution sees the team make off with two canisters of cesium.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 1556,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 1518,
+          "max": 1625
+        },
+        "items": {
+          "Cesium-137": {
+            "id": 336,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "samples": 4
+          }
+        },
+        "itemsType": "single"
+      }
+    }
+  },
+  {
+    "id": "A7-C3",
+    "point": {
+      "x": 2600,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle #1 and Muscle #2 reload, hoping to do a better job covering Engineer.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A8S3",
+    "point": {
+      "x": 2872,
+      "y": 572
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "Engineer escapes by a hair's breadth, the SWAT team unable to follow.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 1464,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 1324,
+          "max": 1600
+        },
+        "items": {
+          "Cesium-137": {
+            "id": 336,
+            "quantityMin": 2,
+            "quantityMax": 2,
+            "samples": 5
+          }
+        },
+        "itemsType": "single",
+        "hospital": [
+          "Bomber",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Sniper",
+      "story": "As the truck reverses, Sniper tries to buy Bomber some time by shooting out a tire.",
+      "roles": [
+        "Sniper"
+      ]
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Sniper and Lookout are shot as the others escape in a hijacked vehicle.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Sniper",
+          "Lookout"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A7F",
+    "point": {
+      "x": 2572,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "The team's cesium heist ends in failure, their elaborate mission undone at the last hurdle.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Engineer",
+          "Bomber"
+        ],
+        "jail": [
+          "Sniper",
+          "Lookout",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "Outmanned and outgunned, the rest of the team scatters, the mission a total failure.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Sniper",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5-C2",
+    "point": {
+      "x": 1400,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nBomber",
+      "story": "Engineer and Bomber inspect the device and try to force a detonation.",
+      "roles": [
+        "Engineer",
+        "Bomber"
+      ]
+    }
+  },
+  {
+    "id": "B7S2",
+    "point": {
+      "x": 2272,
+      "y": 572
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #5",
+      "story": "A chaotic scene is left behind as Engineer makes off with a single cesium canister.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 1017,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 1013,
+          "max": 1021
+        },
+        "items": {
+          "Cesium-137": {
+            "id": 336,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "samples": 2
+          }
+        },
+        "itemsType": "single",
+        "hospital": [
+          "Sniper",
+          "Lookout",
+          "Bomber",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B5F",
+    "point": {
+      "x": 1372,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "With the cesium compromised and radiation leaking, the heist attempt is quickly abandoned.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1672,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "A vicious firefight sees the whole crew gunned down, their grand plans unraveled in an instant.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Sniper"
+        ],
+        "hospital": [
+          "Lookout",
+          "Bomber",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  }
+]

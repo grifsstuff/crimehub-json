@@ -1,0 +1,1239 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Attack the stock exchange, breach the control room, and obtain the data while trading is suspended."
+      },
+      {
+        "id": "A0",
+        "text": "The crew arrives at the stock exchange in two separate vehicles."
+      },
+      {
+        "id": "A1",
+        "text": "Cat Burglar leads Ethan and the tech team east to find the window cleaner's platform."
+      },
+      {
+        "id": "A1.1",
+        "text": "As expected, the area is protected by a security guard, so they lay low by a coffee truck."
+      },
+      {
+        "id": "A1.2",
+        "text": "Outside the main entrance, Muscle retrieves his grenade launcher from the car."
+      },
+      {
+        "id": "A1.3",
+        "text": "Negotiator leads the assault team toward the T.C.S.E.'s main entrance."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Muscle launches a grenade at the stock exchange entrance."
+      },
+      {
+        "id": "A2",
+        "text": "The grenade obliterates the doorway, wiping out the security team inside."
+      },
+      {
+        "id": "A2.1",
+        "text": "Stockbrokers panic as the trading floor erupts into chaos."
+      },
+      {
+        "id": "A2.2",
+        "text": "The team strolls through the wreckage and starts gunning down random traders."
+      },
+      {
+        "id": "A2.3",
+        "text": "Some traders fight back, so the team attempts to corral them."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Muscle takes too long to load the grenade and a bystander tries to intervene."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The traders back down as Kidnapper promises to spare their lives."
+      },
+      {
+        "id": "A3",
+        "text": "Hostages secured, Muscle picks one and tells him to move forward."
+      },
+      {
+        "id": "A3.1",
+        "text": "Muscle holds him still while Kidnapper hands him the nail bomb."
+      },
+      {
+        "id": "A3.2",
+        "text": "Negotiator connects the igniter cord, the bomb set to detonate if the hostage lets go."
+      },
+      {
+        "id": "A3.3",
+        "text": "Having drawn attention, Negotiator makes a call to the cops to invite them to negotiate."
+      },
+      {
+        "id": "A3.4",
+        "text": "The tech team takes advantage and scales the building using the cleaning platform."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Kidnapper fails to placate their captives and they get drawn into a firefight."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Faced with the prospect of watching her die, the brokers relent."
+      },
+      {
+        "id": "A3",
+        "text": "Hostages secured, Muscle picks one and tells him to move forward."
+      },
+      {
+        "id": "A3.1",
+        "text": "Muscle holds him still while Kidnapper hands him the nail bomb."
+      },
+      {
+        "id": "A3.2",
+        "text": "Negotiator connects the igniter cord, the bomb set to detonate if the hostage lets go."
+      },
+      {
+        "id": "A3.3",
+        "text": "Having drawn attention, Negotiator makes a call to the cops to invite them to negotiate."
+      },
+      {
+        "id": "A3.4",
+        "text": "The tech team takes advantage and scales the building using the cleaning platform."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "The stockbrokers stand firm and refuse to let Negotiator sway them."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Engineer finds an air vent but Cat Burglar struggles to remove the cover."
+      },
+      {
+        "id": "A3.5",
+        "text": "In his frustration, Cat Burglar rips the cover free and knocks Engineer off the platform."
+      },
+      {
+        "id": "B4",
+        "text": "Cat Burglar climbs into the exposed vent, drops into an office, and lets the others in."
+      },
+      {
+        "id": "B4.1",
+        "text": "With the floor evacuated, they locate the operations room without trouble."
+      },
+      {
+        "id": "B4.2",
+        "text": "Hacker accesses a terminal and confirms that the T.C.S.E. has halted all trading."
+      },
+      {
+        "id": "B4.3",
+        "text": "Without Engineer's PSU to manipulate the power supply, Ethan calls over Cat Burglar."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "Engineer boosts Cat Burglar up to an air vent, allowing him to remove the cover."
+      },
+      {
+        "id": "A4",
+        "text": "After dropping into an office, Cat Burglar opens a window to let the others in."
+      },
+      {
+        "id": "A4.1",
+        "text": "The team finds the operations room empty, its technicians already evacuated."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hacker takes a seat at the terminal and confirms that the T.C.S.E. has halted trading."
+      },
+      {
+        "id": "A4.3",
+        "text": "Ethan shows Engineer the power distribution unit and opens the panel."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Engineer brushes a live contact and jolts back, dropping the PSU."
+      },
+      {
+        "id": "A4.4",
+        "text": "Hacker grabs an extinguisher as Ethan kicks Engineer away from the live rail."
+      },
+      {
+        "id": "A4.5",
+        "text": "Engineer's charred body has set off the fire alarm, so Ethan demands it be moved elsewhere."
+      },
+      {
+        "id": "A4.6",
+        "text": "With Engineer's PSU destroyed, Ethan looks for another way to manipulate the power."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Engineer slots the low-voltage PSU into the panel, the system holding steady."
+      },
+      {
+        "id": "A5",
+        "text": "With the PSU installed, Ethan tells Engineer to remove a different power unit on his mark."
+      },
+      {
+        "id": "A5.1",
+        "text": "Ethan opens another server and instructs Hacker to load the virus once he's restarted."
+      },
+      {
+        "id": "A5.2",
+        "text": "The mark is given, Engineer pulls a PSU, and Ethan restarts during the power dip."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Squirming through the narrow space, Cat Burglar finds the power distribution panel."
+      },
+      {
+        "id": "B5",
+        "text": "Ethan tells Cat Burglar to flip the primary isolation switch on his mark."
+      },
+      {
+        "id": "B5.1",
+        "text": "Ethan opens one of the servers and tells Hacker to deploy the virus once he's restarted."
+      },
+      {
+        "id": "B5.2",
+        "text": "The mark is given, Cat Burglar flips the switch, and Ethan restarts during the power dip."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "Cat Burglar flips the wrong breaker and almost causes a system lockdown."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "Pawing around in the dark, Cat Burglar accidentally touches a live feed."
+      },
+      {
+        "id": "B4.4",
+        "text": "A fire breaks out beneath the floor, triggering an alarm."
+      },
+      {
+        "id": "B4.5",
+        "text": "Hearing the fire alarm, the police commander orders his men to engage."
+      },
+      {
+        "id": "B4.6",
+        "text": "A brutal firefight sees the assault team shot down along with several hostages."
+      },
+      {
+        "id": "B4.7",
+        "text": "Reaching level 19, the SWAT eliminates the rest of the team without negotiation."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4F"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "In the narrow space, Cat Burglar locates the right set of breakers."
+      },
+      {
+        "id": "B5",
+        "text": "Ethan tells Cat Burglar to flip the primary isolation switch on his mark."
+      },
+      {
+        "id": "B5.1",
+        "text": "Ethan opens one of the servers and tells Hacker to deploy the virus once he's restarted."
+      },
+      {
+        "id": "B5.2",
+        "text": "The mark is given, Cat Burglar flips the switch, and Ethan restarts during the power dip."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B5-C1"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The angry citizen confronts Muscle and tries to snatch the launcher."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The man backs down and watches in horror as Muscle lets fire."
+      },
+      {
+        "id": "A2",
+        "text": "The grenade obliterates the doorway, wiping out the security team inside."
+      },
+      {
+        "id": "A2.1",
+        "text": "Stockbrokers panic as the trading floor erupts into chaos."
+      },
+      {
+        "id": "A2.2",
+        "text": "The team strolls through the wreckage and starts gunning down random traders."
+      },
+      {
+        "id": "A2.3",
+        "text": "Some traders fight back, so the team attempts to corral them."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Muscle finally unleashes a grenade attack upon the stock exchange."
+      },
+      {
+        "id": "A2",
+        "text": "The grenade obliterates the doorway, wiping out the security team inside."
+      },
+      {
+        "id": "A2.1",
+        "text": "Stockbrokers panic as the trading floor erupts into chaos."
+      },
+      {
+        "id": "A2.2",
+        "text": "The team strolls through the wreckage and starts gunning down random traders."
+      },
+      {
+        "id": "A2.3",
+        "text": "Some traders fight back, so the team attempts to corral them."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Two of the guards rush out and drop Muscle just as he's about to fire."
+      },
+      {
+        "id": "A1.4",
+        "text": "Held at gunpoint, Kidnapper and Negotiator surrender to the armed guards."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1F"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The virus burrows into the system and exposes a huge backlog of buy and sell orders."
+      },
+      {
+        "id": "A5-R1",
+        "text": "Using Cat Burglar's hard drive, Ethan logs 98.98% of the orders before being shut out."
+      },
+      {
+        "id": "A6",
+        "text": "Hacker takes possession of the drive as Engineer updates the assault team."
+      },
+      {
+        "id": "A6.1",
+        "text": "The hostages are marched toward the entrance where the cops are waiting outside."
+      },
+      {
+        "id": "A6.2",
+        "text": "Backed by sharpshooters, the police negotiator asks the team for their terms."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Hacker's virus fails to deploy as the power drops precariously close to the limit."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The T.C.P.D. accepts an offer to swap half the hostages in exchange for a chopper."
+      },
+      {
+        "id": "A7",
+        "text": "The assault team forces the captives into the elevators."
+      },
+      {
+        "id": "A7.1",
+        "text": "Reaching the roof, they reconvene with the others and await their helicopter transport."
+      },
+      {
+        "id": "A7.2",
+        "text": "When the helicopter lands, two SWAT teams emerge from the elevators."
+      },
+      {
+        "id": "A7.3",
+        "text": "The police negotiator steps forward to handle the handoff."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Kidnapper plays hardball but the negotiator rejects her outrageous demands."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The hostage panics and threatens to blow himself up, believing his fate is already sealed."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The bomb carrier is reassured and told to walk slowly toward the police officers."
+      },
+      {
+        "id": "A8",
+        "text": "Using the hostages as a shield, the crew backs toward the chopper."
+      },
+      {
+        "id": "A8.1",
+        "text": "When the SWAT inch forward, Muscle aims their grenade launcher and they back off."
+      },
+      {
+        "id": "A8.2",
+        "text": "Muscle keeps the launcher aimed at the hostages as they're pulled aboard."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "Hacker's virus is contained by the system as the power drops rapidly."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "The virus infiltrates the system and exposes some pending buy and sell orders."
+      },
+      {
+        "id": "B5-R1",
+        "text": "Ethan is able to copy 65.25% of the orders onto the drive before being shut out."
+      },
+      {
+        "id": "B6",
+        "text": "Hacker takes possession of the drive as Cat Burglar updates the assault team."
+      },
+      {
+        "id": "B6.1",
+        "text": "As Negotiator takes the call, SWAT surprises the crew by advancing into the building."
+      },
+      {
+        "id": "B6.2",
+        "text": "A standoff erupts as the commander demands to know what's happening on level 19."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "The commander orders his men to back off and asks what Kidnapper wants."
+      },
+      {
+        "id": "B7",
+        "text": "Kidnapper requests safe passage to their vehicle in exchange for half the hostages."
+      },
+      {
+        "id": "B7.1",
+        "text": "The deal is agreed, and the tech team is informed of the new escape plan."
+      },
+      {
+        "id": "B7.2",
+        "text": "Several hostages are released as a gesture of goodwill."
+      },
+      {
+        "id": "B7.3",
+        "text": "The others are marched at gunpoint toward the crew's escape vehicle."
+      },
+      {
+        "id": "B7.4",
+        "text": "The team is ambushed by sharpshooters, causing pandemonium as the wired hostage explodes."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "The attempt fails and the commander orders the crew to release the hostages immediately."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "The sight of a traumatized civilian convinces the commander to back down."
+      },
+      {
+        "id": "B7",
+        "text": "Kidnapper requests safe passage to their vehicle in exchange for half the hostages."
+      },
+      {
+        "id": "B7.1",
+        "text": "The deal is agreed, and the tech team is informed of the new escape plan."
+      },
+      {
+        "id": "B7.2",
+        "text": "Several hostages are released as a gesture of goodwill."
+      },
+      {
+        "id": "B7.3",
+        "text": "The others are marched at gunpoint toward the crew's escape vehicle."
+      },
+      {
+        "id": "B7.4",
+        "text": "The team is ambushed by sharpshooters, causing pandemonium as the wired hostage explodes."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Negotiator pushes the hostage too hard and he trips, blowing himself up."
+      },
+      {
+        "id": "B6.3",
+        "text": "As the assault team lies maimed, SWAT moves in and secures the trading floor."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6F"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "The hostages squirms free, allowing SWAT to take down Kidnapper and Negotiator."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7-C2"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "With two civilians secured, the team regains the upper hand."
+      },
+      {
+        "id": "B8",
+        "text": "Ethan, Hacker, Cat Burglar, and Kidnapper get into the escape vehicle."
+      },
+      {
+        "id": "B8.1",
+        "text": "The hostages are forced into the trunk as Muscle aims his launcher at the SWAT team."
+      },
+      {
+        "id": "B8.2",
+        "text": "Facing destruction, the commander orders SWAT to let the team leave."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S"
+  },
+  {
+    "id": "B7-C2F",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2F",
+        "text": "Cat Burglar tries to sneak behind a stall but is shot before Muscle can reload."
+      },
+      {
+        "id": "B7.5",
+        "text": "The SWAT team drops Muscle before encircling Ethan and Hacker."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B7F"
+  },
+  {
+    "id": "B7-C2P",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2P",
+        "text": "Cat Burglar sneaks behind a stall and distracts the SWAT team, drawing their fire."
+      },
+      {
+        "id": "B8.3",
+        "text": "Muscle launches a grenade toward a nearby car, obliterating half of the SWAT forces."
+      },
+      {
+        "id": "B8.4",
+        "text": "Cat Burglar reaches the car and starts the engine as the others follow, leaving chaos behind."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B8S2"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "The virus escapes containment and releases a cache of pending buy and sell orders."
+      },
+      {
+        "id": "B5-R2",
+        "text": "Ethan manages to grab 59.17% of the orders before the system shuts down."
+      },
+      {
+        "id": "B6",
+        "text": "Hacker takes possession of the drive as Cat Burglar updates the assault team."
+      },
+      {
+        "id": "B6.1",
+        "text": "As Negotiator takes the call, SWAT surprises the crew by advancing into the building."
+      },
+      {
+        "id": "B6.2",
+        "text": "A standoff erupts as the commander demands to know what's happening on level 19."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "The hack fails, locking Hacker out of the system entirely."
+      },
+      {
+        "id": "B5.3",
+        "text": "Furious at their ineptitude, Ethan grabs Hacker's weapon and blows his brains out."
+      },
+      {
+        "id": "B5.4",
+        "text": "Taking Cat Burglar as a hostage, they ride the elevator down to the trading floor."
+      },
+      {
+        "id": "B5.5",
+        "text": "Ethan negotiates his way outside and hands himself over to the cops."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5F"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The police negotiator smells blood and tells Negotiator the negotiations are over."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The cops accept Negotiator's offer to release half of the hostages in return for a chopper."
+      },
+      {
+        "id": "A7",
+        "text": "The assault team forces the captives into the elevators."
+      },
+      {
+        "id": "A7.1",
+        "text": "Reaching the roof, they reconvene with the others and await their helicopter transport."
+      },
+      {
+        "id": "A7.2",
+        "text": "When the helicopter lands, two SWAT teams emerge from the elevators."
+      },
+      {
+        "id": "A7.3",
+        "text": "The police negotiator steps forward to handle the handoff."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The vibe coding fails, so Ethan orders Engineer to reseat the PSU."
+      },
+      {
+        "id": "A5.3",
+        "text": "Full power is restored, but Hacker notes that an alert has appeared on screen."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5-C3"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "The virus tunnels into the system, revealing a backlog of buy and sell orders."
+      },
+      {
+        "id": "A5-R2",
+        "text": "Ethan logs 87.79% of the orders onto Cat Burglar's drive before the control terminal shuts down."
+      },
+      {
+        "id": "A6",
+        "text": "Hacker takes possession of the drive as Engineer updates the assault team."
+      },
+      {
+        "id": "A6.1",
+        "text": "The hostages are marched toward the entrance where the cops are waiting outside."
+      },
+      {
+        "id": "A6.2",
+        "text": "Backed by sharpshooters, the police negotiator asks the team for their terms."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C3F",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3F",
+        "text": "The power levels dip too much as Hacker's virus fails to deploy yet again."
+      },
+      {
+        "id": "A5.4",
+        "text": "A full system lockdown takes place, preventing further attempts to access the exchange."
+      },
+      {
+        "id": "A5.5",
+        "text": "Their mission ruined, the tech crew informs the others and heads for the window platform."
+      },
+      {
+        "id": "A5.6",
+        "text": "A SWAT team is waiting for the crew as they descend to the ground."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A5F"
+  },
+  {
+    "id": "A5-C3P",
+    "origin": "A5-C3",
+    "stories": [
+      {
+        "id": "A5-C3P",
+        "text": "The team synchronizes perfectly, allowing Hacker to deploy the virus."
+      },
+      {
+        "id": "A5-R3",
+        "text": "During a brief window, Ethan copies 70.68% of the order logs onto Cat Burglar's drive."
+      },
+      {
+        "id": "A6",
+        "text": "Hacker takes possession of the drive as Engineer updates the assault team."
+      },
+      {
+        "id": "A6.1",
+        "text": "The hostages are marched toward the entrance where the cops are waiting outside."
+      },
+      {
+        "id": "A6.2",
+        "text": "Backed by sharpshooters, the police negotiator asks the team for their terms."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "When the threat fails to land, Muscle flings the woman off the building to her death."
+      },
+      {
+        "id": "A7.4",
+        "text": "The SWAT team immediately opens fire, causing panic as Kidnapper is dropped."
+      },
+      {
+        "id": "A7.5",
+        "text": "The bomb carrier rushes toward the team in an attempt to sacrifice himself."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "The bomb holder calms down but presents the team with a serious dilemma."
+      },
+      {
+        "id": "A8.3",
+        "text": "To assure the hostages' safety, he insists that two of the crew stay behind or he'll detonate."
+      },
+      {
+        "id": "A8.4",
+        "text": "Kidnapper and Negotiator reluctantly agree, walking forward to join the hostages."
+      },
+      {
+        "id": "A8.5",
+        "text": "The others climb aboard the chopper, Engineer taking the controls."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S2"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "When Muscle breaks a woman's arm, the traders finally give in."
+      },
+      {
+        "id": "A3",
+        "text": "Hostages secured, Muscle picks one and tells him to move forward."
+      },
+      {
+        "id": "A3.1",
+        "text": "Muscle holds him still while Kidnapper hands him the nail bomb."
+      },
+      {
+        "id": "A3.2",
+        "text": "Negotiator connects the igniter cord, the bomb set to detonate if the hostage lets go."
+      },
+      {
+        "id": "A3.3",
+        "text": "Having drawn attention, Negotiator makes a call to the cops to invite them to negotiate."
+      },
+      {
+        "id": "A3.4",
+        "text": "The tech team takes advantage and scales the building using the cleaning platform."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "Muscle goes too far and snaps a man's neck."
+      },
+      {
+        "id": "A2.4",
+        "text": "Sensing their lives are in danger, the stockbrokers fight back ferociously."
+      },
+      {
+        "id": "A2.5",
+        "text": "Muscle reloads the launcher and prepares to fire as the others take cover."
+      },
+      {
+        "id": "A2.6",
+        "text": "Two brokers sneak up on Muscle and relieve him of his weapon."
+      },
+      {
+        "id": "A2.7",
+        "text": "Outnumbered by the traders, Kidnapper and Negotiator give themselves up."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "When the threat doesn't land, Muscle goes rogue and executes the hostage."
+      },
+      {
+        "id": "A6.3",
+        "text": "The commander gives the cops the order to open fire, gunning down the assault team."
+      },
+      {
+        "id": "A6.4",
+        "text": "SWAT storm the building and capture the tech team by the control room."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6F"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "The threat works, allowing Negotiator to exchange a rooftop chopper for half the hostages."
+      },
+      {
+        "id": "A7",
+        "text": "The assault team forces the captives into the elevators."
+      },
+      {
+        "id": "A7.1",
+        "text": "Reaching the roof, they reconvene with the others and await their helicopter transport."
+      },
+      {
+        "id": "A7.2",
+        "text": "When the helicopter lands, two SWAT teams emerge from the elevators."
+      },
+      {
+        "id": "A7.3",
+        "text": "The police negotiator steps forward to handle the handoff."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C3P",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3P",
+        "text": "Muscle obliterates the bomber, Cat Burglar, and several hostages with a grenade strike."
+      },
+      {
+        "id": "A8.6",
+        "text": "The team piles into the chopper and Engineer tries to take off quickly."
+      },
+      {
+        "id": "A8.7",
+        "text": "Muscle is shot while trying to reload, telling the others to leave him."
+      },
+      {
+        "id": "A8.8",
+        "text": "The SWAT team peppers the helicopter with shots, hitting Negotiator in the shoulder."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S3"
+  },
+  {
+    "id": "A7-C3F",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3F",
+        "text": "The hostage shrugs off the attack and detonates the nail bomb next to the helicopter."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7F"
+  }
+]

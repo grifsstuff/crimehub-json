@@ -1,0 +1,999 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Pose as an influencer, con your way into the showroom, and steal a high-end supercar."
+      },
+      {
+        "id": "A0",
+        "text": "The team arrives, stating they’re booked for a video shoot featuring the supercar."
+      },
+      {
+        "id": "A1",
+        "text": "After checking the booking schedule, the salesperson finds nothing."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The salesperson reiterates that he has no record of this booking being made."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Scared of being called out online, the salesperson gives in, telling them to be quick."
+      },
+      {
+        "id": "A2",
+        "text": "The team begins blocking out the first shot."
+      },
+      {
+        "id": "A2 Cont1",
+        "text": "Car Thief asks if the car's headlights can be turned on to illuminate the scene."
+      },
+      {
+        "id": "A2 Cont2",
+        "text": "The salesperson complies, fetching the key fob from a locked cabinet."
+      },
+      {
+        "id": "A2.1",
+        "text": "The car's lights are turned on and Imitator starts snapping some photographs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The salesperson agrees to the request after being offered a part in the video."
+      },
+      {
+        "id": "A3",
+        "text": "Car Thief orders a caramel macchiato blended with a hazelnut soya latte."
+      },
+      {
+        "id": "A3.1",
+        "text": "Imitator requests a black coffee with two tea bags and milk added."
+      },
+      {
+        "id": "A3.2",
+        "text": "Puzzled by their orders, the salesperson walks off, returning the key fob to the drawer."
+      },
+      {
+        "id": "A3.3",
+        "text": "Hustler #1 and Hustler #2 arrive to distract the other employee."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Car Thief fails to locate any tracking devices on the car."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Car Thief finds a GPS tracker secreted under the car's dashboard."
+      },
+      {
+        "id": "A4",
+        "text": "The salesperson returns to clarify the team's bizarre drinks orders."
+      },
+      {
+        "id": "A4.1",
+        "text": "With the car heavily monitored, the tracker can't be removed without causing a scene."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hustler #1 stokes competition by declaring interest in the vehicle."
+      },
+      {
+        "id": "A4.3",
+        "text": "Hustler #2 suggests that they purchase the car with their recent lottery winnings."
+      },
+      {
+        "id": "A4.4",
+        "text": "The salesperson leaps on this opportunity and invites them to the sales lounge."
+      },
+      {
+        "id": "A4.5",
+        "text": "As negotiations begin, Hustler #1 insults the salesperson's expertise."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The salesperson reluctantly heads out to fetch his colleague."
+      },
+      {
+        "id": "A5",
+        "text": "Left alone, Car Thief returns to the car to access the GPS tracker."
+      },
+      {
+        "id": "A5.1",
+        "text": "Meanwhile, Imitator enters the office to swipe the supercar's key fob."
+      },
+      {
+        "id": "A5.2",
+        "text": "Imitator finds the locked cabinet and punches it open to retrieve the key fob."
+      },
+      {
+        "id": "A5.3",
+        "text": "Left alone, Car Thief returns his attention to the GPS tracker."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Car Thief detaches the tracking device and destroys it with a stomp of his boot."
+      },
+      {
+        "id": "A6",
+        "text": "While his colleague finalizes the purchase, the other salesperson returns to the supercar."
+      },
+      {
+        "id": "A6.1",
+        "text": "Hustler #1 chases after him, hoping to buy the team more time."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The salesperson ignores Hustler #1, having spotted the others inside the supercar."
+      },
+      {
+        "id": "A6.3",
+        "text": "He pounds on the car window, ordering the team to step out immediately."
+      },
+      {
+        "id": "A6.4",
+        "text": "As Car Thief starts the car with the fob, the salesperson leaps onto the hood!"
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "The salesperson rolls off the hood, leaps to his feet, and latches onto the car once more."
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "The salesperson loses his grip and tumbles onto the road."
+      },
+      {
+        "id": "A9-R3",
+        "text": "Eager to escape, Car Thief floors the accelerator, hitting a pillar on the way out."
+      },
+      {
+        "id": "A9-R1",
+        "text": "Eager to escape, Car Thief floors the accelerator, hitting a pillar on the way out."
+      },
+      {
+        "id": "A9-R2",
+        "text": "Eager to escape, Car Thief floors the accelerator, hitting a pillar on the way out."
+      },
+      {
+        "id": "A9",
+        "text": "Eager to escape, Car Thief floors the accelerator, hitting a pillar on the way out."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A9S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The irate salesperson curses at Car Thief, telling him to do his worst."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The second salesperson agrees to the request, saying it'll be good for business."
+      },
+      {
+        "id": "A2",
+        "text": "The team begins blocking out the first shot."
+      },
+      {
+        "id": "A2 Cont1",
+        "text": "Car Thief asks if the car's headlights can be turned on to illuminate the scene."
+      },
+      {
+        "id": "A2 Cont2",
+        "text": "The salesperson complies, fetching the key fob from a locked cabinet."
+      },
+      {
+        "id": "A2.1",
+        "text": "The car's lights are turned on and Imitator starts snapping some photographs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The salesperson refuses Imitator's request as he isn't allowed to leave the lot."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The salesperson softens and agrees to take their drink orders."
+      },
+      {
+        "id": "A3",
+        "text": "Car Thief orders a caramel macchiato blended with a hazelnut soya latte."
+      },
+      {
+        "id": "A3.1",
+        "text": "Imitator requests a black coffee with two tea bags and milk added."
+      },
+      {
+        "id": "A3.2",
+        "text": "Puzzled by their orders, the salesperson walks off, returning the key fob to the drawer."
+      },
+      {
+        "id": "A3.3",
+        "text": "Hustler #1 and Hustler #2 arrive to distract the other employee."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The detector locates a GPS tracking device somewhere near the driver's side."
+      },
+      {
+        "id": "A4",
+        "text": "The salesperson returns to clarify the team's bizarre drinks orders."
+      },
+      {
+        "id": "A4.1",
+        "text": "With the car heavily monitored, the tracker can't be removed without causing a scene."
+      },
+      {
+        "id": "A4.2",
+        "text": "Hustler #1 stokes competition by declaring interest in the vehicle."
+      },
+      {
+        "id": "A4.3",
+        "text": "Hustler #2 suggests that they purchase the car with their recent lottery winnings."
+      },
+      {
+        "id": "A4.4",
+        "text": "The salesperson leaps on this opportunity and invites them to the sales lounge."
+      },
+      {
+        "id": "A4.5",
+        "text": "As negotiations begin, Hustler #1 insults the salesperson's expertise."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "Try as he might, Car Thief can't detach the tracker from the car's wiring."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Imitator uses targeted force to remove the tracking device."
+      },
+      {
+        "id": "A5.4",
+        "text": "The tracker is thrown to the floor and crushed by Imitator's boot."
+      },
+      {
+        "id": "B3",
+        "text": "With the vehicle now untraceable, the team gets in the car and readies to leave."
+      },
+      {
+        "id": "B3.1",
+        "text": "Car Thief starts the engine and it bursts into life with an almighty roar."
+      },
+      {
+        "id": "B3.2",
+        "text": "This draws the attention of a security guard, who storms over and thumps on the window."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "Noticing Imitator's nervousness, the guard rips the door open and drags her out."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B3S2"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Imitator is a little too charismatic and the salesperson starts flirting."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "He apologizes and calms down, using the team’s refreshment request as an excuse to leave."
+      },
+      {
+        "id": "A3",
+        "text": "Car Thief orders a caramel macchiato blended with a hazelnut soya latte."
+      },
+      {
+        "id": "A3.1",
+        "text": "Imitator requests a black coffee with two tea bags and milk added."
+      },
+      {
+        "id": "A3.2",
+        "text": "Puzzled by their orders, the salesperson walks off, returning the key fob to the drawer."
+      },
+      {
+        "id": "A3.3",
+        "text": "Hustler #1 and Hustler #2 arrive to distract the other employee."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "The guard buys it but insists Imitator waits for him to check with the office."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3S"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The salesperson flies off the hood and onto the road, cracking his skull on the asphalt."
+      },
+      {
+        "id": "A8-R1",
+        "text": "Car Thief speeds away from the showroom as the others emerge to investigate."
+      },
+      {
+        "id": "A8-R3",
+        "text": "Car Thief speeds away from the showroom as the others emerge to investigate."
+      },
+      {
+        "id": "A8",
+        "text": "Car Thief speeds away from the showroom as the others emerge to investigate."
+      },
+      {
+        "id": "A8-R2",
+        "text": "Car Thief speeds away from the showroom as the others emerge to investigate."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Charmed by Imitator, the salesperson gives in and leads them to the car."
+      },
+      {
+        "id": "A2",
+        "text": "The team begins blocking out the first shot."
+      },
+      {
+        "id": "A2 Cont1",
+        "text": "Car Thief asks if the car's headlights can be turned on to illuminate the scene."
+      },
+      {
+        "id": "A2 Cont2",
+        "text": "The salesperson complies, fetching the key fob from a locked cabinet."
+      },
+      {
+        "id": "A2.1",
+        "text": "The car's lights are turned on and Imitator starts snapping some photographs."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Unwilling to split his commission, the salesperson resists this suggestion."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The salesperson continues to refuse, accusing the team of being prejudiced."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "Not wanting to lose a sale, the salesperson relents and fetches his colleague."
+      },
+      {
+        "id": "B2",
+        "text": "With both salespeople busy with the negotiation, the team gets back to work."
+      },
+      {
+        "id": "B2 Cont1",
+        "text": "Car Thief returns his attention to the GPS tracker."
+      },
+      {
+        "id": "B2 Cont2",
+        "text": "Meanwhile, Imitator heads to the office to snatch the supercar's key fob."
+      },
+      {
+        "id": "B2 Cont3",
+        "text": "Imitator finds the locked cabinet and kicks it open, retrieving the fob."
+      },
+      {
+        "id": "B2 Cont4",
+        "text": "Try as he might, Car Thief can't manage to pry the tracker from the dashboard."
+      },
+      {
+        "id": "B2.1",
+        "text": "Car Thief tries to remove the tracker in haste, triggering the car's alarm."
+      },
+      {
+        "id": "B2.2",
+        "text": "The salesperson rushes out to check on the car, pursued by Hustler #1."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "The salesperson insists he'll only be a minute and tells Hustler #1 to calm down."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2-C2"
+  },
+  {
+    "id": "B2-C2P",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2P",
+        "text": "The salesperson rushes to Hustler #2's aid."
+      },
+      {
+        "id": "B3",
+        "text": "With the vehicle now untraceable, the team gets in the car and readies to leave."
+      },
+      {
+        "id": "B3.1",
+        "text": "Car Thief starts the engine and it bursts into life with an almighty roar."
+      },
+      {
+        "id": "B3.2",
+        "text": "This draws the attention of a security guard, who storms over and thumps on the window."
+      },
+      {
+        "id": "B2.5",
+        "text": "The negotiations are put on hold as everyone focuses on Hustler #2's health."
+      },
+      {
+        "id": "B2.6",
+        "text": "Car Thief covertly destroys the tracker before Hustler #2 recovers."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Dejected, the salesperson wanders off to get his colleague."
+      },
+      {
+        "id": "B2",
+        "text": "With both salespeople busy with the negotiation, the team gets back to work."
+      },
+      {
+        "id": "B2 Cont1",
+        "text": "Car Thief returns his attention to the GPS tracker."
+      },
+      {
+        "id": "B2 Cont2",
+        "text": "Meanwhile, Imitator heads to the office to snatch the supercar's key fob."
+      },
+      {
+        "id": "B2 Cont3",
+        "text": "Imitator finds the locked cabinet and kicks it open, retrieving the fob."
+      },
+      {
+        "id": "B2 Cont4",
+        "text": "Try as he might, Car Thief can't manage to pry the tracker from the dashboard."
+      },
+      {
+        "id": "B2.1",
+        "text": "Car Thief tries to remove the tracker in haste, triggering the car's alarm."
+      },
+      {
+        "id": "B2.2",
+        "text": "The salesperson rushes out to check on the car, pursued by Hustler #1."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C2F",
+    "origin": "B2-C2",
+    "stories": [
+      {
+        "id": "B2-C2F",
+        "text": "The salesperson claims he isn’t medically trained and summons security to help."
+      },
+      {
+        "id": "B2.3",
+        "text": "Alarmed by the security guards, Car Thief and Imitator survey the scene."
+      },
+      {
+        "id": "B2.3 Cont",
+        "text": "They fail to notice another guard behind them, who catches them with the RF detector."
+      },
+      {
+        "id": "B2.4",
+        "text": "The guard strongarms Car Thief toward the office as the second guard comes to help."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "He stops to apologize to Hustler #1, buying the team more time to remove the tracker."
+      },
+      {
+        "id": "B3",
+        "text": "With the vehicle now untraceable, the team gets in the car and readies to leave."
+      },
+      {
+        "id": "B3.1",
+        "text": "Car Thief starts the engine and it bursts into life with an almighty roar."
+      },
+      {
+        "id": "B3.2",
+        "text": "This draws the attention of a security guard, who storms over and thumps on the window."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The salesperson returns to the office, lured by the prospect of hijacking the sale."
+      },
+      {
+        "id": "A7",
+        "text": "Car Thief uses the key fob to start the car before driving off discreetly."
+      },
+      {
+        "id": "A7-R3",
+        "text": "Buzzed by the crew, Hustler 2 realizes it's time to go and fakes a change of heart."
+      },
+      {
+        "id": "A7-R2",
+        "text": "Buzzed by the crew, Hustler 2 realizes it's time to go and fakes a change of heart."
+      },
+      {
+        "id": "A7-R1",
+        "text": "Buzzed by the crew, Hustler 2 realizes it's time to go and fakes a change of heart."
+      },
+      {
+        "id": "A7.1",
+        "text": "Buzzed by the crew, Hustler 2 realizes it's time to go and fakes a change of heart."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Imitator removes it but his clumsy effort triggers the car's security alarm."
+      },
+      {
+        "id": "C1",
+        "text": "Hearing the noise, the salespeople rush out to investigate."
+      },
+      {
+        "id": "C1.1",
+        "text": "Car Thief dumps the tracker in his pocket and exits the car."
+      },
+      {
+        "id": "C1.2",
+        "text": "When questioned by the salesperson, Imitator feigns ignorance."
+      },
+      {
+        "id": "C1.4",
+        "text": "As the security guards approach, Hustler 1 and Hustler 2 make a run for it."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C1F"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "The salesperson shrugs off Hustler 2's threat and lets him walk away."
+      },
+      {
+        "id": "A4.6",
+        "text": "Hustler 2 tries a new approach and starts complaining to the second salesperson."
+      },
+      {
+        "id": "A4.7",
+        "text": "Car Thief seizes the chance and tries to detach the GPS tracker covertly."
+      },
+      {
+        "id": "A4.8",
+        "text": "The salesperson notices what's going on and confronts Car Thief."
+      },
+      {
+        "id": "A4.9",
+        "text": "Car Thief and Imitator laugh off the incident and walk out of the lot."
+      },
+      {
+        "id": "A4.10",
+        "text": "When the salesperson goes to follow, Hustler 2 intervenes, demanding attention."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "Car Thief reverses into a building, leaving himself and Imitator stunned."
+      },
+      {
+        "id": "A6.5",
+        "text": "Hearing the crash, the other salesperson rushes out into the lot to investigate."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "After combing every inch of the car's interior, Car Thief's efforts are fruitless."
+      },
+      {
+        "id": "A3.4",
+        "text": "Imitator asks for the detector, unaware that the salesperson has returned."
+      },
+      {
+        "id": "A3.5",
+        "text": "Caught with the device, Imitator leaps into the car, and Car Thief follows."
+      },
+      {
+        "id": "A3.6",
+        "text": "The salespeople rush over and trap the team before Imitator can start the engine."
+      },
+      {
+        "id": "A3.7",
+        "text": "With their teammates captured, Hustler 1 and Hustler 2 slope off quietly."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "The salesperson loses his cool and shoves Car Thief hard."
+      },
+      {
+        "id": "A2.2",
+        "text": "Car Thief falls backward into the car's side mirror, breaking it on impact."
+      },
+      {
+        "id": "A2.3",
+        "text": "The salesperson blames Car Thief and demands he pay for the damage."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "The salesperson laughs in Imitator 's face and tells them to leave."
+      },
+      {
+        "id": "A1.1",
+        "text": "Unaware of their teammates' failure, HUSTLER 1 and HUSTLER 2 enter the lot."
+      },
+      {
+        "id": "A1.2",
+        "text": "The salesperson dismisses Imitator , stating he has genuine clients to assist."
+      },
+      {
+        "id": "A1.3",
+        "text": "Feeling insulted, Imitator smacks the salesperson over the head with her camera."
+      },
+      {
+        "id": "A1.4",
+        "text": "Car Thief demands that the other salesperson hands over the supercar's key fob."
+      },
+      {
+        "id": "A1.5",
+        "text": "The salesperson unlocks his desk and grabs the fob, covertly pressing an alarm button."
+      },
+      {
+        "id": "A1.6",
+        "text": "With the key fob acquired, Car Thief unlocks the car and the team gets in."
+      },
+      {
+        "id": "A1.7",
+        "text": "Before he can start the car, two security guards arrive and block their exit."
+      },
+      {
+        "id": "A1.8",
+        "text": "As one guard tries to get into the car, Car Thief locks the doors."
+      },
+      {
+        "id": "A1.9",
+        "text": "A salesperson uses a spare fob to unlock the car and Car Thief is dragged out."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

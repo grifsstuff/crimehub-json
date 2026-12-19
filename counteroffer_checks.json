@@ -1,0 +1,786 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber",
+      "story": "Robber asks the guard to let him in as the others get ready to pounce.",
+      "roles": [
+        "Robber"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer opens the panel and tries to disable the main alarm system.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker boots up the sales terminal and tries to breach the system using a virus.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker executes a script to freeze the security system and stop the countdown.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock\nRobber",
+      "story": "Picklock readies her lockpicks as Robber identifies a high value case.",
+      "roles": [
+        "Robber",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter\nEngineer",
+      "story": "Looter and Engineer try to calm the woman and use her eye to open the display",
+      "roles": [
+        "Looter",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2572,
+      "y": 110
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "Pleased with their haul, the crew exits the store armed and ready for war.",
+      "notes": "For armors, Flexible Body Armor is always in the first reward pool, whereas Full Combat Armor Set is only available if A3-C1 is passed. Failing A3-C1 but succeeding A3-C2 will replace it with Liquid Body Armor which is worth far less.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 170,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 154,
+          "max": 189
+        },
+        "items": {
+          "Flexible Body Armor": {
+            "id": 334,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 152
+            }
+          },
+          "China Lake": {
+            "id": 1153,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 61
+            }
+          },
+          "Full Combat Armor Set": {
+            "id": 332,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 47
+            }
+          },
+          "Jackhammer": {
+            "id": 223,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 58
+            }
+          },
+          "Stoner 96": {
+            "id": 1157,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 63
+            }
+          },
+          "SIG 552": {
+            "id": 398,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 49
+            }
+          },
+          "Liquid Body Armor": {
+            "id": 333,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 32
+            }
+          },
+          "Type 98 Anti Tank": {
+            "id": 240,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool3": 42
+            }
+          },
+          "Milkor MGL": {
+            "id": 1154,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool3": 45
+            }
+          },
+          "SMAW Launcher": {
+            "id": 1152,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool3": 49
+            }
+          },
+          "PKM": {
+            "id": 1155,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool3": 51
+            }
+          },
+          "Negev NG-5": {
+            "id": 1156,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool3": 44
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber",
+      "story": "Wielding a chair leg, Robber demands to know how to bypass the alarm system.",
+      "roles": [
+        "Robber"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hacker",
+      "story": "Hacker reboots the terminal and opens the system settings to disable the lockdown.",
+      "roles": [
+        "Hacker"
+      ]
+    }
+  },
+  {
+    "id": "B3-C1",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter",
+      "story": "Looter searches through the dark, looking for the store's emergency power switch.",
+      "roles": [
+        "Looter"
+      ]
+    }
+  },
+  {
+    "id": "B4-C1",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock",
+      "story": "Picklock works rapidly to try and unlock one of the cases.",
+      "roles": [
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "B5S",
+    "point": {
+      "x": 1372,
+      "y": 922
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Realizing they're fried, the crew grabs the loot and flees, leaving their teammates to sizzle.",
+      "notes": "The weapons paid out will never be duplicates. It's possible to get the combinations of SIG 552 with Jackhammer, and China Lake with Stoner 96, potentially causing rewards to vary wildly (8 million at worst, 16 million at best, based on city sale prices).",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 122,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 111,
+          "max": 132
+        },
+        "items": {
+          "China Lake": {
+            "id": 1153,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 2,
+              "pool2": 3
+            }
+          },
+          "Stoner 96": {
+            "id": 1157,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 5,
+              "pool2": 6
+            }
+          },
+          "SIG 552": {
+            "id": 398,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 4,
+              "pool2": 1
+            }
+          },
+          "Jackhammer": {
+            "id": 223,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 4,
+              "pool2": 5
+            }
+          }
+        },
+        "itemsType": "multipleRandomNoDuplicates",
+        "hospital": [
+          "Hacker",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Picklock\nRobber",
+      "story": "As Robber pulls the guard back, Picklock tries to wedge the door open.",
+      "roles": [
+        "Robber",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "A7S2",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "Unable to open the store, the team moves out with what they've already acquired.",
+      "notes": "For armors, Flexible Body Armor is always in the first reward pool, whereas Full Combat Armor Set is only available if A3-C1 is passed. Failing A3-C1 but succeeding A3-C2 will replace it with Liquid Body Armor which is worth far less.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 155,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 136,
+          "max": 170
+        },
+        "items": {
+          "Liquid Body Armor": {
+            "id": 333,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 26
+            }
+          },
+          "China Lake": {
+            "id": 1153,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 46
+            }
+          },
+          "Flexible Body Armor": {
+            "id": 334,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 125
+            }
+          },
+          "Stoner 96": {
+            "id": 1157,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 46
+            }
+          },
+          "Full Combat Armor Set": {
+            "id": 332,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 69
+            }
+          },
+          "Jackhammer": {
+            "id": 223,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 42
+            }
+          },
+          "SIG 552": {
+            "id": 398,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 30
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter",
+      "story": "Looter looks around the store for any useful tools that might help.",
+      "roles": [
+        "Looter"
+      ]
+    }
+  },
+  {
+    "id": "A5S",
+    "point": {
+      "x": 1972,
+      "y": 547
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team exits the store quietly, having secured some valuable items at a 100% discount.",
+      "notes": "For armors, Flexible Body Armor is always in the first reward pool, whereas Full Combat Armor Set is only available if A3-C1 is passed. Failing A3-C1 but succeeding A3-C2 will replace it with Liquid Body Armor which is worth far less. Failing A5-C2 will also remove China Lake from the potential rewards.",
+      "outcome": "",
+      "rewards": {
+        "money": 0,
+        "respect": 136,
+        "moneyRange": {
+          "min": 0,
+          "max": 0
+        },
+        "respectRange": {
+          "min": 124,
+          "max": 151
+        },
+        "items": {
+          "Flexible Body Armor": {
+            "id": 334,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 125
+            }
+          },
+          "China Lake": {
+            "id": 1153,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 13
+            }
+          },
+          "Full Combat Armor Set": {
+            "id": 332,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 69
+            }
+          },
+          "Jackhammer": {
+            "id": 223,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 11
+            }
+          },
+          "Stoner 96": {
+            "id": 1157,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 9
+            }
+          },
+          "SIG 552": {
+            "id": 398,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool2": 13
+            }
+          },
+          "Liquid Body Armor": {
+            "id": 333,
+            "quantityMin": 1,
+            "quantityMax": 1,
+            "pools": {
+              "pool1": 26
+            }
+          }
+        },
+        "itemsType": "multipleRandom"
+      }
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer",
+      "story": "Engineer tries to reroute the power and cut supply to the security features.",
+      "roles": [
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5?",
+      "story": "Alerted by the blackout, cops swarm the store and take the crew into custody.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Engineer"
+        ],
+        "jail": [
+          "Robber",
+          "Looter",
+          "Hacker",
+          "Picklock"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C3",
+    "point": {
+      "x": 1700,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber\nLooter",
+      "story": "Abandoning finesse, Robber and Looter try to smash the weapon case open.",
+      "roles": [
+        "Looter",
+        "Robber"
+      ]
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1672,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6?",
+      "story": "Busted with the loot and nowhere left to run, the crew has no choice but to surrender.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Robber",
+          "Looter",
+          "Hacker",
+          "Picklock",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter\nPicklock",
+      "story": "Looter and Picklock push forward as the guard digs in to hold the door.",
+      "roles": [
+        "Looter",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "B3-C2",
+    "point": {
+      "x": 800,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Looter\nEngineer",
+      "story": "Engineer joins Looter to guide him on what to look for.",
+      "roles": [
+        "Looter",
+        "Engineer"
+      ]
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "As they try to flee, Hacker and Engineer are nabbed by the authorities.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Hacker",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4-C2",
+    "point": {
+      "x": 1100,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Engineer\nPicklock",
+      "story": "Engineer steps over to help Picklock bust open the case.",
+      "roles": [
+        "Engineer",
+        "Picklock"
+      ]
+    }
+  },
+  {
+    "id": "B3F",
+    "point": {
+      "x": 772,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Trapped inside the darkened store, the crew are sitting ducks when the T.C.P.D. Shows up.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Robber",
+          "Looter",
+          "Hacker",
+          "Picklock",
+          "Engineer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "Seeing their teammate brutalized, the crew retreats before the cops show up.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Robber"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B4F",
+    "point": {
+      "x": 1072,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The crew exits the weapon store with no guns, no gear, and one less working hand.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Picklock"
+        ]
+      }
+    }
+  }
+]

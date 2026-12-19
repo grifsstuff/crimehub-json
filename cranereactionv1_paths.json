@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Hijack the nuclear waste convoy and escape with the cesium by any means necessary.",
+        "instances": 50
+      },
+      {
+        "id": "A1",
+        "text": "The crew speeds toward the fabrication plant and spills out by the goods entrance.",
+        "instances": 50
+      },
+      {
+        "id": "A1.1",
+        "text": "Engineer makes for the crane as the others confront the security team.",
+        "instances": 50
+      },
+      {
+        "id": "A1.2",
+        "text": "A trio of burly guards approaches to confront the crew.",
+        "instances": 50
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The guards manage to hold off the crew, and the heavy goods door begins to close.",
+        "instances": 21
+      },
+      {
+        "id": "A1.3",
+        "text": "Muscle #1 is pinned by gunfire, so Sniper aims his rifle from a distance.",
+        "instances": 21
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "Sniper clears the way, allowing Muscle #2 to reach the door controls.",
+        "instances": 13
+      },
+      {
+        "id": "A1.4",
+        "text": "Muscle #2 drops the final guard and halts the door's closing sequence.",
+        "instances": 13
+      },
+      {
+        "id": "A2",
+        "text": "With the guards cleared, Sniper and Lookout take up a vantage point across the road.",
+        "instances": 49
+      },
+      {
+        "id": "A2.1",
+        "text": "Bomber sets up the remote detonator while the others keep watch for trouble.",
+        "instances": 49
+      },
+      {
+        "id": "A2.2",
+        "text": "From the top of the crane, Engineer observes the convoy leaving the nuclear plant.",
+        "instances": 49
+      },
+      {
+        "id": "A2.3",
+        "text": "Engineer uses the crane to collect a container and guide it into position.",
+        "instances": 49
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The container drops in the truck's path and it screeches to a halt.",
+        "instances": 36
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The tunnel bomb explodes, collapsing the road and halting the convoy's retreat.",
+        "instances": 32
+      },
+      {
+        "id": "A4",
+        "text": "Finding themselves boxed into a choke point, the convoy's guards take up defensive positions.",
+        "instances": 43
+      },
+      {
+        "id": "A4.1",
+        "text": "Muscle #1 and Muscle #2 provide covering fire to keep the guards occupied.",
+        "instances": 43
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Several guards are downed as the rest flee for cover in a nearby building.",
+        "instances": 25
+      },
+      {
+        "id": "A5",
+        "text": "Sniper fire from Sniper keeps the guards pinned while the others approach the vehicle.",
+        "instances": 40
+      },
+      {
+        "id": "A5.1",
+        "text": "Returning from the crane, Engineer steps forward and scrutinizes the reinforced access door.",
+        "instances": 40
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The shaped charge detonates but fails to breach the reinforced door.",
+        "instances": 21
+      },
+      {
+        "id": "A5.2",
+        "text": "Searching the truck cabin for a solution, Engineer finds a pry bar tucked in the footwell.",
+        "instances": 21
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Weakened by the initial blast, the door finally gives way with a hard clang.",
+        "instances": 16
+      },
+      {
+        "id": "A6",
+        "text": "Engineer and Bomber leap into the truck and locate the lead-shielded cesium cases.",
+        "instances": 35
+      },
+      {
+        "id": "A6.1",
+        "text": "Each cesium canister is packed into its own duffel bag, with Bomber taking two.",
+        "instances": 35
+      },
+      {
+        "id": "A6.2",
+        "text": "As the crew emerges with the nuclear waste, Lookout spots trouble on the way.",
+        "instances": 35
+      },
+      {
+        "id": "A6.3",
+        "text": "Protected by a ballistic shield, the SWAT team takes up an offensive position.",
+        "instances": 35
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "The armed officers are pinned by gunfire as the crew races inside the fabrication plant.",
+        "instances": 22
+      },
+      {
+        "id": "A7",
+        "text": "Muscle #1 and Muscle #2 lay down covering fire, allowing the sniper team to follow.",
+        "instances": 22
+      },
+      {
+        "id": "A7.1",
+        "text": "The crew sprints for cover as the security forces pepper them with gunfire.",
+        "instances": 22
+      },
+      {
+        "id": "A7.1 Cont",
+        "text": "They take up position behind their vehicles, ready to enact their escape plan.",
+        "instances": 22
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The tear gas forces the SWAT team to back off, allowing Muscle #1 to down two of them.",
+        "instances": 12
+      },
+      {
+        "id": "A8",
+        "text": "Seizing the chance, Engineer and Bomber bolt into the fabrication plant.",
+        "instances": 12
+      },
+      {
+        "id": "A8.1",
+        "text": "The others pile into the vehicles and escape before more cops arrive.",
+        "instances": 12
+      },
+      {
+        "id": "A8.2",
+        "text": "The authorities swarm the plant, concerned only about recovering the radioactive material.",
+        "instances": 12
+      },
+      {
+        "id": "A8.2 Cont",
+        "text": "In the fabrication plant basement, Engineer and Bomber reach the water intake pipe.",
+        "instances": 12
+      },
+      {
+        "id": "A8.3",
+        "text": "After loading the cesium, the team board the SDV and start the engine.",
+        "instances": 12
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "Sniper misses the mark and Muscle #2 is forced to retreat.",
+        "instances": 8
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Muscle #1 keeps Muscle #2 covered as she reaches the door just in time.",
+        "instances": 7
+      },
+      {
+        "id": "A2",
+        "text": "With the guards cleared, Sniper and Lookout take up a vantage point across the road.",
+        "instances": 49
+      },
+      {
+        "id": "A2.1",
+        "text": "Bomber sets up the remote detonator while the others keep watch for trouble.",
+        "instances": 49
+      },
+      {
+        "id": "A2.2",
+        "text": "From the top of the crane, Engineer observes the convoy leaving the nuclear plant.",
+        "instances": 49
+      },
+      {
+        "id": "A2.3",
+        "text": "Engineer uses the crane to collect a container and guide it into position.",
+        "instances": 49
+      },
+      {
+        "id": "A1.5",
+        "text": "Muscle #2 blows the guard away and halts the door's closing sequence.",
+        "instances": 7
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The shaped charge blows the rear lock seam and the door shears off.",
+        "instances": 19
+      },
+      {
+        "id": "A6",
+        "text": "Engineer and Bomber leap into the truck and locate the lead-shielded cesium cases.",
+        "instances": 35
+      },
+      {
+        "id": "A6.1",
+        "text": "Each cesium canister is packed into its own duffel bag, with Bomber taking two.",
+        "instances": 35
+      },
+      {
+        "id": "A6.2",
+        "text": "As the crew emerges with the nuclear waste, Lookout spots trouble on the way.",
+        "instances": 35
+      },
+      {
+        "id": "A6.3",
+        "text": "Protected by a ballistic shield, the SWAT team takes up an offensive position.",
+        "instances": 35
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The guards stand their ground, forcing Muscle #1 and Muscle #2 to take cover.",
+        "instances": 18
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Sniper's continued failures allow the guards to press forward.",
+        "instances": 9
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "The duo's aggressive tactics force the guards to retreat into a nearby warehouse.",
+        "instances": 6
+      },
+      {
+        "id": "A5",
+        "text": "Sniper fire from Sniper keeps the guards pinned while the others approach the vehicle.",
+        "instances": 40
+      },
+      {
+        "id": "A5.1",
+        "text": "Returning from the crane, Engineer steps forward and scrutinizes the reinforced access door.",
+        "instances": 40
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The armed officers pepper Sniper's position, forcing him to take cover.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "Attacked from two directions, two members of the SWAT team are downed.",
+        "instances": 7
+      },
+      {
+        "id": "B7",
+        "text": "The whole crew rushes to the fabrication plant, ready to make their exit.",
+        "instances": 14
+      },
+      {
+        "id": "B7.1",
+        "text": "More SWAT sharpshooters move in, disabling the getaway cars with precision shots to the tires.",
+        "instances": 18
+      },
+      {
+        "id": "B7.2",
+        "text": "Unable to hold off the attackers, the team takes refuge inside the fabrication plant.",
+        "instances": 18
+      },
+      {
+        "id": "B7.3",
+        "text": "Engineer and Bomber rush to the basement while the others take up defensive positions.",
+        "instances": 18
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B7-C1P",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1P",
+        "text": "A vicious firefight sees the attackers delayed from entering the plant.",
+        "instances": 12
+      },
+      {
+        "id": "B7.5",
+        "text": "The weight of numbers sees the whole crew cut down but their sacrifice is not in vain.",
+        "instances": 12
+      },
+      {
+        "id": "B7.6",
+        "text": "Downstairs, Engineer and Bomber reach the access hatch for the intake pipe.",
+        "instances": 12
+      },
+      {
+        "id": "B7.7",
+        "text": "Engineer opens the hatch and Bomber climbs down with his duffel bag.",
+        "instances": 12
+      },
+      {
+        "id": "B7.8",
+        "text": "As the SWAT team stream in, Engineer is forced to leave the second bag behind.",
+        "instances": 12
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "Muscle #2 is cut down as the heavy goods door slams shut.",
+        "instances": 1
+      },
+      {
+        "id": "A1.6",
+        "text": "Muscle #1 tries to reach him but is blindsided by a shot from another guard.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The guards are no match for the marksmanship of Muscle #1 and Muscle #2.",
+        "instances": 29
+      },
+      {
+        "id": "A2",
+        "text": "With the guards cleared, Sniper and Lookout take up a vantage point across the road.",
+        "instances": 49
+      },
+      {
+        "id": "A2.1",
+        "text": "Bomber sets up the remote detonator while the others keep watch for trouble.",
+        "instances": 49
+      },
+      {
+        "id": "A2.2",
+        "text": "From the top of the crane, Engineer observes the convoy leaving the nuclear plant.",
+        "instances": 49
+      },
+      {
+        "id": "A2.3",
+        "text": "Engineer uses the crane to collect a container and guide it into position.",
+        "instances": 49
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "The container swings out too early, spooking the driver and causing him to slow.",
+        "instances": 13
+      },
+      {
+        "id": "A2.4",
+        "text": "Engineer retracts the container to make it look like an innocent mistake.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "One of the escort team spots Sniper's sniper glint and orders the convoy to reverse.",
+        "instances": 2
+      },
+      {
+        "id": "A2.5",
+        "text": "Bomber blows the road to try and stop their retreat, but it's too late.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "The clamps resist all attempts to dislodge them, the door remaining stuck fast.",
+        "instances": 5
+      },
+      {
+        "id": "B5",
+        "text": "Bomber raids one of the security vehicles for equipment that might help.",
+        "instances": 5
+      },
+      {
+        "id": "B5.1",
+        "text": "Bomber strips grenades from the SWAT SUV and wires them into a crude breaching charge.",
+        "instances": 5
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "The lock assembly shatters, and the container door bursts open with a clang.",
+        "instances": 4
+      },
+      {
+        "id": "B6",
+        "text": "Engineer and Bomber board the truck and bust open the lead shielded cesium stores.",
+        "instances": 5
+      },
+      {
+        "id": "B6.1",
+        "text": "The cesium canisters are placed into holdalls, with Bomber taking two.",
+        "instances": 5
+      },
+      {
+        "id": "B6.2",
+        "text": "As the crew prepares to leave, Lookout notices a SWAT team approaching.",
+        "instances": 5
+      },
+      {
+        "id": "B6.3",
+        "text": "The armed guards spill out and take up offensive positions, further threatening the crew.",
+        "instances": 5
+      },
+      {
+        "id": "B6.4",
+        "text": "Sniper takes aim as the others flee toward the fabrication plant.",
+        "instances": 5
+      },
+      {
+        "id": "B6.5",
+        "text": "Muscle #1 and Muscle #2 are hit with a flash grenade, blinding them temporarily.",
+        "instances": 5
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "Lookout makes a run for it, but Sniper fails to get off a clean shot.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "Distracted by Lookout's display, two SWAT agents are put down by Sniper.",
+        "instances": 4
+      },
+      {
+        "id": "B7.1",
+        "text": "More SWAT sharpshooters move in, disabling the getaway cars with precision shots to the tires.",
+        "instances": 18
+      },
+      {
+        "id": "B7.2",
+        "text": "Unable to hold off the attackers, the team takes refuge inside the fabrication plant.",
+        "instances": 18
+      },
+      {
+        "id": "B7.3",
+        "text": "Engineer and Bomber rush to the basement while the others take up defensive positions.",
+        "instances": 18
+      },
+      {
+        "id": "B6.7",
+        "text": "Threat averted, the crew reconvenes at the fabrication plant, ready to make their exit.",
+        "instances": 4
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7-C1"
+  },
+  {
+    "id": "B7-C1F",
+    "origin": "B7-C1",
+    "stories": [
+      {
+        "id": "B7-C1F",
+        "text": "Muscle #1 and Muscle #2 are gunned down as attackers flood the facility.",
+        "instances": 6
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B7-C2"
+  },
+  {
+    "id": "B7-C2F",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2F",
+        "text": "Totally surrounded, Sniper and Lookout are disarmed with shots to the upper body.",
+        "instances": 4
+      },
+      {
+        "id": "B7.4",
+        "text": "The SWAT team catch Engineer and Bomber in the basement before they can escape.",
+        "instances": 4
+      },
+      {
+        "id": "B7.4 Cont",
+        "text": "In the firefight, a stray bullet strikes one of the cesium canisters, causing it to split.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B7F"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The SWAT team stops to pull on their masks, but Muscle #1 fails to take advantage.",
+        "instances": 10
+      },
+      {
+        "id": "A7.2",
+        "text": "The crew finds itself trapped by gunfire, unable to move without being shot.",
+        "instances": 10
+      },
+      {
+        "id": "A7.3",
+        "text": "Time running out, Bomber gets ready to run on Muscle #1's mark.",
+        "instances": 10
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "Bomber bolts into the building, gunshots ringing out behind him.",
+        "instances": 4
+      },
+      {
+        "id": "A8.4",
+        "text": "Engineer runs out just as a flashbang is deployed and drops his duffel bag.",
+        "instances": 4
+      },
+      {
+        "id": "A8.5",
+        "text": "One cesium canister short, Engineer and Bomber dash downstairs with remaining bag.",
+        "instances": 4
+      },
+      {
+        "id": "A8.6",
+        "text": "The armed guards show up to reinforce the SWAT team, and the crew makes a break for it.",
+        "instances": 4
+      },
+      {
+        "id": "A8.7",
+        "text": "Tracking the cesium, the authorities ignore the diversion and follow the others into the plant.",
+        "instances": 4
+      },
+      {
+        "id": "A8.7 Cont",
+        "text": "Engineer and Bomber reach the intake pipe and untether the SDV.",
+        "instances": 4
+      },
+      {
+        "id": "A8.8",
+        "text": "The cesium is loaded and they board the submersible in double-quick time.",
+        "instances": 4
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S2"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "Bomber is downed with a shot to the leg, and a holdall is dropped.",
+        "instances": 6
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A7-C3P",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3P",
+        "text": "Engineer grabs the dropped holdall.",
+        "instances": 5
+      },
+      {
+        "id": "A8.9",
+        "text": "Engineer rushes to the basement as the SWAT team moves in.",
+        "instances": 5
+      },
+      {
+        "id": "A8.10",
+        "text": "Sniper and Lookout leap into one vehicle and speed off.",
+        "instances": 5
+      },
+      {
+        "id": "A8.11",
+        "text": "Muscle #1 and Muscle #2 try to follow but are shot to pieces inside the car.",
+        "instances": 5
+      },
+      {
+        "id": "A8.12",
+        "text": "With armed officers hot on his heels, Engineer races through the basement.",
+        "instances": 5
+      },
+      {
+        "id": "A8.13",
+        "text": "Engineer opens the hatch and tosses one duffel bag down.",
+        "instances": 5
+      },
+      {
+        "id": "A8.14",
+        "text": "The SWAT rush in and open fire, forcing Engineer to leave the second bag behind.",
+        "instances": 5
+      },
+      {
+        "id": "A8.15",
+        "text": "Engineer loads the cesium, leaps into the water, and boards the submersible.",
+        "instances": 5
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S3"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Startled by gunfire, the lead driver hits the gas and tries to lead them away.",
+        "instances": 11
+      },
+      {
+        "id": "A3",
+        "text": "Engineer swings the container into position and drops it to block the convoy.",
+        "instances": 11
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The tunnel bomb fails to explode, with the remote detonator incorrectly calibrated.",
+        "instances": 15
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Sniper fails to halt the truck, and the driver reverses it clear of the danger zone.",
+        "instances": 4
+      },
+      {
+        "id": "A3.1",
+        "text": "Two armed guards surprise the crew from behind the shipping container and open fire.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "The truck's retreat is slowed, giving Bomber time to recalibrate and blow the road.",
+        "instances": 11
+      },
+      {
+        "id": "A4",
+        "text": "Finding themselves boxed into a choke point, the convoy's guards take up defensive positions.",
+        "instances": 43
+      },
+      {
+        "id": "A4.1",
+        "text": "Muscle #1 and Muscle #2 provide covering fire to keep the guards occupied.",
+        "instances": 43
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Muscle #1 and Muscle #2 are hit with flash grenades, temporarily blinding them both.",
+        "instances": 6
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "Lookout's bravery sees Sniper gain the upper hand over the SWAT team.",
+        "instances": 7
+      },
+      {
+        "id": "B7",
+        "text": "The whole crew rushes to the fabrication plant, ready to make their exit.",
+        "instances": 14
+      },
+      {
+        "id": "B7.1",
+        "text": "More SWAT sharpshooters move in, disabling the getaway cars with precision shots to the tires.",
+        "instances": 18
+      },
+      {
+        "id": "B7.2",
+        "text": "Unable to hold off the attackers, the team takes refuge inside the fabrication plant.",
+        "instances": 18
+      },
+      {
+        "id": "B7.3",
+        "text": "Engineer and Bomber rush to the basement while the others take up defensive positions.",
+        "instances": 18
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7-C1"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Three guards are cut down as the others rush to hide in a building to the north.",
+        "instances": 9
+      },
+      {
+        "id": "A5",
+        "text": "Sniper fire from Sniper keeps the guards pinned while the others approach the vehicle.",
+        "instances": 40
+      },
+      {
+        "id": "A5.1",
+        "text": "Returning from the crane, Engineer steps forward and scrutinizes the reinforced access door.",
+        "instances": 40
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A7-C3F",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3F",
+        "text": "Engineer takes a direct shot to the head and falls to the ground.",
+        "instances": 1
+      },
+      {
+        "id": "A7.4",
+        "text": "Muscle #1 grabs the cesium while Muscle #2 covers him and dives into the car.",
+        "instances": 1
+      },
+      {
+        "id": "A7.5",
+        "text": "The crew panics and abandons their underwater exit plan, attempting to escape by road instead.",
+        "instances": 1
+      },
+      {
+        "id": "A7.6",
+        "text": "A police roadblock cuts them off and SWAT snipers blow out their tires, curtailing their escape.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7F"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "The guards nail Muscle #1 and Muscle #2 in quick succession.",
+        "instances": 3
+      },
+      {
+        "id": "A4.2",
+        "text": "One guard takes out Sniper before she can find cover.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "The explosion fails to detonate, the truck door remaining firmly fixed shut.",
+        "instances": 1
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "After fixing a wiring issue, the grenades finally detonate, blowing the door wide open.",
+        "instances": 1
+      },
+      {
+        "id": "B6",
+        "text": "Engineer and Bomber board the truck and bust open the lead shielded cesium stores.",
+        "instances": 5
+      },
+      {
+        "id": "B6.1",
+        "text": "The cesium canisters are placed into holdalls, with Bomber taking two.",
+        "instances": 5
+      },
+      {
+        "id": "B6.2",
+        "text": "As the crew prepares to leave, Lookout notices a SWAT team approaching.",
+        "instances": 5
+      },
+      {
+        "id": "B6.3",
+        "text": "The armed guards spill out and take up offensive positions, further threatening the crew.",
+        "instances": 5
+      },
+      {
+        "id": "B6.4",
+        "text": "Sniper takes aim as the others flee toward the fabrication plant.",
+        "instances": 5
+      },
+      {
+        "id": "B6.5",
+        "text": "Muscle #1 and Muscle #2 are hit with a flash grenade, blinding them temporarily.",
+        "instances": 5
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B7-C2P",
+    "origin": "B7-C2",
+    "stories": [
+      {
+        "id": "B7-C2P",
+        "text": "Against the odds, Sniper and Lookout manage to keep the attackers at bay.",
+        "instances": 2
+      },
+      {
+        "id": "B7.9",
+        "text": "The pair are eventually taken out, but their actions buy the others some valuable time.",
+        "instances": 2
+      },
+      {
+        "id": "B7.10",
+        "text": "In the basement, Bomber sets his duffel bag down and opens the intake hatch.",
+        "instances": 2
+      },
+      {
+        "id": "B7.11",
+        "text": "As Engineer climbs in, Bomber is shot in the shoulder, falling into the pipe.",
+        "instances": 2
+      },
+      {
+        "id": "B7.12",
+        "text": "Bomber bravely holds the hatch shut, telling Engineer to go without him.",
+        "instances": 2
+      },
+      {
+        "id": "B7.13",
+        "text": "Engineer loads the cesium, boards the SDV, and escapes just as the SWAT team descends.",
+        "instances": 2
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B7S2"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "The bomb finally goes off, the force of the explosion taking everyone by surprise."
+      },
+      {
+        "id": "B5.2",
+        "text": "When Engineer and Bomber enter the truck, they realize a grave mistake has been made."
+      },
+      {
+        "id": "B5.3",
+        "text": "The explosion has ruptured the cesium stores, unleashing a wave of deadly radiation."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5F"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Lookout is cut down quickly with a targeted shot to the leg."
+      },
+      {
+        "id": "B6.6",
+        "text": "The SWAT team breaches the building and Sniper surrenders."
+      },
+      {
+        "id": "B6.6 Cont",
+        "text": "The others flee toward their vehicles but are intercepted by another SWAT team."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6F"
+  }
+]

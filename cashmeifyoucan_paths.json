@@ -1,0 +1,667 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "The crew drives the stolen cash delivery van into the bank's loading area."
+      },
+      {
+        "id": "A1",
+        "text": "Empty cash boxes in hand, they exit the vehicle and enter the bank from the rear."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "The security officer stops him and demands to see some ID."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The guard allows the crew to enter the bank."
+      },
+      {
+        "id": "A2",
+        "text": "Thief #1 and Thief #2 head to the ATMs."
+      },
+      {
+        "id": "A2.1",
+        "text": "Outside the bank, Lookout observes the entrance discreetly from a nearby cafe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The ATM opens on the first try but there's no cash inside."
+      },
+      {
+        "id": "A3",
+        "text": "Thief #2 punches the ATM in frustration."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The attempt by Thief #1 is also unsuccessful."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "Thief #1 manages to unlock and open the ATM."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The key doesn't work and Thief #2 fails to open the ATM."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Thief #1's failure earns a disapproving stare from Thief #2."
+      },
+      {
+        "id": "A9",
+        "text": "Lookout calls the crew to inform them of the manager's arrival."
+      },
+      {
+        "id": "A9.1",
+        "text": "Keeping watch, Lookout follows the manager into the building."
+      },
+      {
+        "id": "A9.2",
+        "text": "The manager announces a delivery van is missing and declares a lockdown."
+      },
+      {
+        "id": "B1",
+        "text": "Lookout tackles the manager and shouts to warn his teammates."
+      },
+      {
+        "id": "B1.1",
+        "text": "Hearing the commotion, the crew grabs the cash boxes and rushes to the van."
+      },
+      {
+        "id": "B1.2",
+        "text": "The guard arrives to intercept the team, having been alerted by the receptionist."
+      }
+    ],
+    "output": "bottom",
+    "input": "left",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1F",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1F",
+        "text": "Thief #1 and Thief #2 fail to break through the door."
+      },
+      {
+        "id": "B1.3",
+        "text": "The security guard initiates a lockdown procedure."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1F"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Thief 2 fails to unlock the ATM—a certain technique is required."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "The ATM yields to the key, but there's no cash inside."
+      },
+      {
+        "id": "A3",
+        "text": "Thief #2 punches the ATM in frustration."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The ATM opens, bursting with cash. Thief 2 snatches it up."
+      },
+      {
+        "id": "A5",
+        "text": "Lookout sees the manager approaching and calls the team to warn them."
+      },
+      {
+        "id": "A5.1",
+        "text": "Lookout trails the manager inside and ponders how to distract her."
+      },
+      {
+        "id": "A5.2",
+        "text": "Lookout overhears the manager discussing a missing security van."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The manager comforts Lookout as he sobs, buying the team some time."
+      },
+      {
+        "id": "A6",
+        "text": "Thief 2 works on the final ATM, but the lock is stiff and the key jams."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "On the second attempt, Thief 2 unlocks the last ATM."
+      },
+      {
+        "id": "A6.1",
+        "text": "Thief 1 helps bag the cash while Lookout occupies the manager."
+      },
+      {
+        "id": "A7",
+        "text": "Having emptied the final ATM, the crew packs up and returns to the van."
+      },
+      {
+        "id": "A7.1",
+        "text": "The guard raises the barrier and allows the crew to exit."
+      },
+      {
+        "id": "A7.2",
+        "text": "After making his excuses, Lookout meets the vehicle by the cafe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7S"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Thief 1 also fails, kicking the ATM in anger."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C3"
+  },
+  {
+    "id": "A2-C3P",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3P",
+        "text": "Thief 2 finally unlocks the ATM. Sadly, there's no cash inside."
+      },
+      {
+        "id": "A3",
+        "text": "Thief #2 punches the ATM in frustration."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The ATM opens up, revealing trays of crisp bills, which the crew empties into a cash box."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The manager brushes off Lookout and continues toward the ATMs."
+      },
+      {
+        "id": "B1",
+        "text": "Lookout tackles the manager and shouts to warn his teammates."
+      },
+      {
+        "id": "B1.1",
+        "text": "Hearing the commotion, the crew grabs the cash boxes and rushes to the van."
+      },
+      {
+        "id": "B1.2",
+        "text": "The guard arrives to intercept the team, having been alerted by the receptionist."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B1-C1"
+  },
+  {
+    "id": "B1-C1P",
+    "origin": "B1-C1",
+    "stories": [
+      {
+        "id": "B1-C1P",
+        "text": "The door gives way, allowing Thief 1 and Thief 2 to flee."
+      },
+      {
+        "id": "B2",
+        "text": "Hearing the team escape, Lookout hurries to retrieve the van."
+      },
+      {
+        "id": "B2.1",
+        "text": "Lookout arrives at the gate but it won't open without the guard."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B2-C1"
+  },
+  {
+    "id": "B2-C1P",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1P",
+        "text": "The van crashes through the gate just in time to escape the guard."
+      },
+      {
+        "id": "B3",
+        "text": "Lookout speeds toward the crew and meets them at the rendezvous point."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "B3S"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The guard snatches Thief 1's ID badge and scrutinizes it carefully."
+      },
+      {
+        "id": "A1.1",
+        "text": "The guard asks why Thief 1 looks so different to his photograph."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "The guard laughs and allows them to enter the bank."
+      },
+      {
+        "id": "A2",
+        "text": "Thief #1 and Thief #2 head to the ATMs."
+      },
+      {
+        "id": "A2.1",
+        "text": "Outside the bank, Lookout observes the entrance discreetly from a nearby cafe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "B2-C1F",
+    "origin": "B2-C1",
+    "stories": [
+      {
+        "id": "B2-C1F",
+        "text": "The van drifts and crashes into the barrier, which becomes lodged in the front fender."
+      },
+      {
+        "id": "B2.3",
+        "text": "Lookout reverses the van and runs over the guard, crushing his legs."
+      },
+      {
+        "id": "B2.4",
+        "text": "Hearing screams, the team runs to investigate. Lookout freezes in shock."
+      },
+      {
+        "id": "B2.5",
+        "text": "Nearby officers arrive at the scene of the accident."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "B2F"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "The security officer grunts, picks his nose, then waves the team through."
+      },
+      {
+        "id": "A2",
+        "text": "Thief #1 and Thief #2 head to the ATMs."
+      },
+      {
+        "id": "A2.1",
+        "text": "Outside the bank, Lookout observes the entrance discreetly from a nearby cafe."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Thief 1 unlocks the ATM and packs the money into the case."
+      },
+      {
+        "id": "A4.1",
+        "text": "Thief 2 calls Lookout to let him know there's been a delay."
+      },
+      {
+        "id": "A4.2",
+        "text": "Lookout is told to sneak down the side, access the van, and start the engine."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4S"
+  },
+  {
+    "id": "A2-C3F",
+    "origin": "A2-C3",
+    "stories": [
+      {
+        "id": "A2-C3F",
+        "text": "The key snaps in the lock and Thief 1 slaps Thief 2."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "Thief 1 fails to unlock the ATM."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "Thief 1 reluctantly agrees to abandon the main set of ATMs."
+      },
+      {
+        "id": "C1",
+        "text": "Thief 1 and Thief 2 smile at the receptionist as they pass."
+      },
+      {
+        "id": "C1.1",
+        "text": "Seeing no sign of the crew, Lookout enters the bank, assuming the worst."
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "C1-C1"
+  },
+  {
+    "id": "C1-C1F",
+    "origin": "C1-C1",
+    "stories": [
+      {
+        "id": "C1-C1F",
+        "text": "Again, the key fails. Thief 1 starts to wonder if this is a setup."
+      },
+      {
+        "id": "C1.2",
+        "text": "Lookout rushes past the receptionist, ignoring her protests."
+      },
+      {
+        "id": "C1.3",
+        "text": "An argument between Lookout and Thief 1 alerts the bank's staff."
+      },
+      {
+        "id": "C1.4",
+        "text": "Lookout runs to the security van and immediately starts the engine."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "C1F"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Unable to open the ATM, Thief 2 kicks it and says it's time to go."
+      },
+      {
+        "id": "A8",
+        "text": "Thief 1 and Thief 2 close the cash boxes and return to the van."
+      },
+      {
+        "id": "A8.1",
+        "text": "The guard raises the barrier and allows the van to exit."
+      },
+      {
+        "id": "A8.2",
+        "text": "Lookout excuses herself and rendezvous with the team by the cafe."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S"
+  },
+  {
+    "id": "C1-C1P",
+    "origin": "C1-C1",
+    "stories": [
+      {
+        "id": "C1-C1P",
+        "text": "The ATM yields to Thief 1, opening to reveal a large cache of cash."
+      },
+      {
+        "id": "C2",
+        "text": "The cash boxes are filled and the crew makes its way out of the bank."
+      },
+      {
+        "id": "C2.1",
+        "text": "Time running out, Lookout rushes to the van and starts the engine."
+      }
+    ],
+    "output": "right",
+    "input": "top",
+    "color": "#00FF00",
+    "target": "C2S"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "Thief 1 rejects this suggestion and insists on trying again."
+      },
+      {
+        "id": "A3.2",
+        "text": "Lookout spots the manager approaching and calls Thief 1."
+      },
+      {
+        "id": "A3.3",
+        "text": "Thief 1 ignores the call and focuses on breaking into the ATM."
+      },
+      {
+        "id": "A3.4",
+        "text": "Lookout isn't sure what to do, so he calls Thief 1 again."
+      },
+      {
+        "id": "A3.5",
+        "text": "The bank manager walks in on the ATMs being robbed and locks down the building."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3F",
+        "text": "The guard doesn't buy it, so THIEF 1 hits him in the head with a cash box."
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1F"
+  }
+]

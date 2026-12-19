@@ -1,0 +1,716 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Presenting the poker chips, Hustler tries to hustle the guard into letting them in.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tries to exit the stall quietly and dispatch the guard.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1",
+      "story": "Robber #1 pokes the gun through the bars and tells the cashier to open up.",
+      "roles": [
+        "Robber1"
+      ]
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1100,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 2",
+      "story": "Robber #2 demands that the gamblers hand over their wallets.",
+      "roles": [
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1100,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 2",
+      "story": "Robber #2 tries to intimidate the meanest-looking person in the room.",
+      "roles": [
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler\nMuscle",
+      "story": "Hustler tries to run a rigged game in Muscle's favor.",
+      "roles": [
+        "Hustler",
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle eyeballs the poker player to persuade him to back off.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "Robber #1 and Robber #2 open fire on the armed guards.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tries to strangle the guard before he can scream out for help.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "C2-C1",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "A guard stops the crew, forcing Muscle to get physical.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "C3-C1",
+    "point": {
+      "x": 500,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler tries to run a rigged poker game in Franky's favor.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "C4-C1",
+    "point": {
+      "x": 800,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle threatens the man, ordering him to let go of Franky.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "C4-C2",
+    "point": {
+      "x": 800,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tells both men to shut their mouths or meet him outside.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "C5-C1",
+    "point": {
+      "x": 1100,
+      "y": 1200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "Robber #1 and Robber #2 grab a couple of steak knives and start demanding valuables.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "C5-C2",
+    "point": {
+      "x": 1100,
+      "y": 1400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Overhearing the commotion, Muscle steps in to aid the robbery.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle offers to take their dispute outside and settle it properly.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "A3-C2",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1",
+      "story": "Robber #1 assures him his life will be spared if he lets them inside.",
+      "roles": [
+        "Robber1"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler tries to turn the tide, orchestrating some believable losses.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "C2-C2",
+    "point": {
+      "x": 200,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle",
+      "story": "Muscle tries to break free of the hold and subdue the guard.",
+      "roles": [
+        "Muscle"
+      ]
+    }
+  },
+  {
+    "id": "B6-C1",
+    "point": {
+      "x": 1550,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "After taking cover, Robber #1 and Robber #2 try to shoot their way out.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "B7-C1",
+    "point": {
+      "x": 1850,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "Standing by the door, Robber #1 and Robber #2 get ready to ambush anyone following them.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "B7-C2",
+    "point": {
+      "x": 1850,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "Robber #1 tries to fend the guard off so Robber #2 can get a clean shot.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C3",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 2\nRobber 1",
+      "story": "Robber #2 helps Robber #1 by suggesting the cashier pass cash through the bars instead.",
+      "roles": [
+        "Robber2",
+        "Robber1"
+      ]
+    }
+  },
+  {
+    "id": "B6-C2",
+    "point": {
+      "x": 1550,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Robber 1\nRobber 2",
+      "story": "Robber #1 runs into the open, hoping to draw the guards out for Robber #2.",
+      "roles": [
+        "Robber1",
+        "Robber2"
+      ]
+    }
+  },
+  {
+    "id": "C3-C2",
+    "point": {
+      "x": 500,
+      "y": 1000
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Hustler",
+      "story": "Hustler deals strong openers around the table to regain their trust.",
+      "roles": [
+        "Hustler"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2300,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "A stunning score is secured thanks to a blend of brute force and deception.",
+      "outcome": "",
+      "rewards": {
+        "money": 8894000,
+        "respect": 105,
+        "moneyRange": {
+          "min": 8419000,
+          "max": 9284000
+        },
+        "respectRange": {
+          "min": 95,
+          "max": 116
+        }
+      }
+    }
+  },
+  {
+    "id": "A8S2",
+    "point": {
+      "x": 1972,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The team leaves Franky behind and drives off with a healthy payout.",
+      "outcome": "",
+      "rewards": {
+        "money": 7922000,
+        "respect": 93,
+        "moneyRange": {
+          "min": 7577000,
+          "max": 8266000
+        },
+        "respectRange": {
+          "min": 85,
+          "max": 104
+        },
+        "hospital": [
+          "Robber1",
+          "Robber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C6S",
+    "point": {
+      "x": 1400,
+      "y": 1397
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "The team drives off in a hurry, shots peppering their vehicle as they escape with the loot.",
+      "outcome": "",
+      "rewards": {
+        "money": 6955000,
+        "respect": 71,
+        "moneyRange": {
+          "min": 6482000,
+          "max": 7332000
+        },
+        "respectRange": {
+          "min": 66,
+          "max": 81
+        }
+      }
+    }
+  },
+  {
+    "id": "B8S",
+    "point": {
+      "x": 2150,
+      "y": 972
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "Half of the team escapes with a solid payout, the others left to a grisly fate.",
+      "outcome": "",
+      "rewards": {
+        "money": 6113000,
+        "respect": 85,
+        "moneyRange": {
+          "min": 4746000,
+          "max": 6448000
+        },
+        "respectRange": {
+          "min": 76,
+          "max": 93
+        },
+        "hospital": [
+          "Hustler",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C4F",
+    "point": {
+      "x": 772,
+      "y": 1400
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "Robber #1 and Robber #2 hear the screams and flee the restaurant to save themselves.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C2F",
+    "point": {
+      "x": 172,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "The crew abandons the robbery, leaving Muscle at the mercy of her captors.",
+      "outcome": "",
+      "rewards": {
+        "jail": [
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1072,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Hearing the gunshots, Hustler and Muscle flee, knowing that trouble is on the way.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Robber1",
+          "Robber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C3F",
+    "point": {
+      "x": 472,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "Hearing the screams, Robber #1 and Robber #2 make a swift exit from the restaurant.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The whole crew is beaten violently, with Franky executed out back for his role in the scheme.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Muscle",
+          "Robber1",
+          "Robber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A3F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "With the alarm raised, Muscle is dragged outside as the crew flees with empty pockets.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Muscle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "C5F",
+    "point": {
+      "x": 1072,
+      "y": 1600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #7",
+      "story": "The team is brutally beaten by the guards, pain their sole reward for a botched robbery.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Muscle",
+          "Robber1",
+          "Robber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B7F",
+    "point": {
+      "x": 1822,
+      "y": 1200
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #9",
+      "story": "Both crewmates are left bleeding, their attempt to rip off the Chinese blown apart.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Muscle",
+          "Robber1",
+          "Robber2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B6F",
+    "point": {
+      "x": 1522,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #8",
+      "story": "With the whole team severely injured, the assault on the Chinese gambling den ends in defeat.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Hustler",
+          "Muscle",
+          "Robber1",
+          "Robber2"
+        ]
+      }
+    }
+  }
+]

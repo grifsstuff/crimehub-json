@@ -1,0 +1,997 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Breach the facility, weaken the satellite's supports, and collapse the dish structure."
+      },
+      {
+        "id": "A1",
+        "text": "The team emerges from the forest, sticking to the edge of the cliff."
+      },
+      {
+        "id": "A1.1",
+        "text": "They take up position behind a ridge as Engineer creeps over."
+      },
+      {
+        "id": "A1.2",
+        "text": "Engineer spots a motion-sensor floodlight covering their proposed entry point."
+      },
+      {
+        "id": "A1.3",
+        "text": "Edging along the narrow ledge, Engineer reaches the service junction box."
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Reaching through, Engineer pulls open the panel and cuts power to a section of floodlights."
+      },
+      {
+        "id": "A2",
+        "text": "Engineer sidesteps back along the narrow ridge and gestures for the others to approach."
+      },
+      {
+        "id": "A2.1",
+        "text": "Muscle cuts open the fence with the bolt cutters and pulls a section to one side."
+      },
+      {
+        "id": "A2.2",
+        "text": "One by one, the team enters the facility, hiding behind a nearby utility cabin."
+      },
+      {
+        "id": "A2.3",
+        "text": "Assassin eyes the kennels, creeping over carefully to avoid any sensors still active."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Engineer cuts a wire, but the indicator light on the sensor continues to blink."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "A jolt of electricity causes Engineer to slip down, his fall broken by a branch."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "With a snip, the indicator light goes dead as multiple sensor lights are rendered inactive."
+      },
+      {
+        "id": "A2",
+        "text": "Engineer sidesteps back along the narrow ridge and gestures for the others to approach."
+      },
+      {
+        "id": "A2.1",
+        "text": "Muscle cuts open the fence with the bolt cutters and pulls a section to one side."
+      },
+      {
+        "id": "A2.2",
+        "text": "One by one, the team enters the facility, hiding behind a nearby utility cabin."
+      },
+      {
+        "id": "A2.3",
+        "text": "Assassin eyes the kennels, creeping over carefully to avoid any sensors still active."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Assassin strays too close to an active sensor, forcing him to back off."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "A small measure of ipecac is dispensed into the water bowls."
+      },
+      {
+        "id": "A3",
+        "text": "Assassin escapes the kennels just as the patrol returns."
+      },
+      {
+        "id": "A3.1",
+        "text": "The dogs lap greedily from the water bowls and immediately start puking their guts out."
+      },
+      {
+        "id": "A3.2",
+        "text": "With the patrol halted, the team sneaks eastward to the first support strut."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The thermite cuts through the steel cleanly, the strut buckling without collapsing."
+      },
+      {
+        "id": "A4",
+        "text": "The noise draws over one of the guards, forcing the team into hiding."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "The charge won’t stick to the strut’s load point, forcing Saboteur #1 to reassess."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "The thermite burns fast and true, eating through the steel to compromise the strut."
+      },
+      {
+        "id": "A4",
+        "text": "The noise draws over one of the guards, forcing the team into hiding."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The thermite burns out cleanly but the strut holds, its surface tarnished by the heat."
+      },
+      {
+        "id": "B3",
+        "text": "Saboteur #2 curses Saboteur #1 for wasting thermite and offers up his own supply."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B3-C1"
+  },
+  {
+    "id": "B3-C1P",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1P",
+        "text": "The compound burns through the strut, the steel groaning as the load shifts."
+      },
+      {
+        "id": "B4",
+        "text": "Having used all their thermite, the team scouts the facility for alternative options."
+      },
+      {
+        "id": "B4.1",
+        "text": "They are stopped in their tracks by the presence of a lone guard patrolling nearby."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "top",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B3-C1F",
+    "origin": "B3-C1",
+    "stories": [
+      {
+        "id": "B3-C1F",
+        "text": "Saboteur #2 aborts just before ignition, having noticed the charge has dislodged."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "left",
+    "input": "top",
+    "target": "B3-C2"
+  },
+  {
+    "id": "B4-C1P",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1P",
+        "text": "Assassin distracts the guard and Muscle caves her face in with the bolt cutters."
+      },
+      {
+        "id": "B5",
+        "text": "The guard's body is dragged away and hidden discreetly."
+      },
+      {
+        "id": "B5.1",
+        "text": "Engineer investigates a service building and finds a hydraulic bolt extractor."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B5-C1"
+  },
+  {
+    "id": "B4-C1F",
+    "origin": "B4-C1",
+    "stories": [
+      {
+        "id": "B4-C1F",
+        "text": "The guard spots the pair coming and boots Assassin in the gut, temporarily winding him."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4-C2"
+  },
+  {
+    "id": "B4-C2F",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2F",
+        "text": "The guard manages to disarm Muscle and knock him out with his own bolt cutters."
+      },
+      {
+        "id": "B4.2",
+        "text": "Saboteur #1 and Saboteur #2 run over to help but it's too late, as more guards arrive."
+      },
+      {
+        "id": "B4.3",
+        "text": "Saboteur #1 and Saboteur #2 are taken out with rapid shots to the head."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B4F"
+  },
+  {
+    "id": "B4-C2P",
+    "origin": "B4-C2",
+    "stories": [
+      {
+        "id": "B4-C2P",
+        "text": "Muscle jabs the guard's throat with the bolt cutters, choking her out."
+      },
+      {
+        "id": "B5",
+        "text": "The guard's body is dragged away and hidden discreetly."
+      },
+      {
+        "id": "B5.1",
+        "text": "Engineer investigates a service building and finds a hydraulic bolt extractor."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B5-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "The guard’s life is snuffed out with a swift neck snap."
+      },
+      {
+        "id": "A5",
+        "text": "Muscle helps Assassin drag the body out of sight."
+      },
+      {
+        "id": "A5.1",
+        "text": "The team creeps over to the second support strut, sticking to the shadows."
+      },
+      {
+        "id": "A5.2",
+        "text": "Engineer’s observations suggest this strut must be cut at a higher point."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "Muscle grabs the guard from behind but fails to make a killing move."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "The guard evades Assassin's grasp and screams out for help."
+      },
+      {
+        "id": "A4.1",
+        "text": "With the alarm raised, the entire facility's security team descends upon the crew."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A4F"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Assassin smothers the guard's cries and Muscle strikes him hard in the throat."
+      },
+      {
+        "id": "A5",
+        "text": "Muscle helps Assassin drag the body out of sight."
+      },
+      {
+        "id": "A5.1",
+        "text": "The team creeps over to the second support strut, sticking to the shadows."
+      },
+      {
+        "id": "A5.2",
+        "text": "Engineer’s observations suggest this strut must be cut at a higher point."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "The strut glows red hot as the thermite eats through the steel in no time."
+      },
+      {
+        "id": "A6",
+        "text": "A deep groan rolls through the structure as the strut bends under the redistributed load."
+      },
+      {
+        "id": "A6.1",
+        "text": "With the supports weakened, the team heads to the control room to complete the mission."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The thermite burns the outer layer of the strut but fails to penetrate the structure."
+      },
+      {
+        "id": "A5.3",
+        "text": "Saboteur #1 mocks Saboteur #2's attempt and slaps him in the face."
+      },
+      {
+        "id": "A5.4",
+        "text": "Out of thermite, the crew looks around for another way to damage the strut."
+      },
+      {
+        "id": "B5.1",
+        "text": "Engineer investigates a service building and finds a hydraulic bolt extractor."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "The nerds fight back valiantly, dogpiling Muscle and almost overwhelming him."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "One technician refuses to back down, so Muscle batters her head in with the tool."
+      },
+      {
+        "id": "A7",
+        "text": "The others back down and the team kettles them into a supply closet."
+      },
+      {
+        "id": "A7.1",
+        "text": "With the room cleared, Engineer approaches the antenna control console."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "As the antenna turns east, the damaged struts fail, and the whole dish collapses."
+      },
+      {
+        "id": "A8",
+        "text": "The team spills out of the control room and makes a break for the south-east fenceline."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "Engineer inadvertently moves the satellite upward, leaving the structure intact."
+      },
+      {
+        "id": "A7.2",
+        "text": "Saboteur #1 notices a team of guards approaching the control room."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "Assassin dispenses a small amount of ipecac into both dogs' water bowls."
+      },
+      {
+        "id": "A3",
+        "text": "Assassin escapes the kennels just as the patrol returns."
+      },
+      {
+        "id": "A3.1",
+        "text": "The dogs lap greedily from the water bowls and immediately start puking their guts out."
+      },
+      {
+        "id": "A3.2",
+        "text": "With the patrol halted, the team sneaks eastward to the first support strut."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "Assassin pours too much ipecac into one bowl and tries to balance it out."
+      },
+      {
+        "id": "A2.4",
+        "text": "As Assassin clumsily decants one bowl's contents into another, the patrol approaches."
+      },
+      {
+        "id": "A2.5",
+        "text": "The dogs catch Assassin and rip him to shreds as the guards watch on."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A2F"
+  },
+  {
+    "id": "B5-C1P",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1P",
+        "text": "With the fasteners gone, the strut settles into a dangerous misalignment."
+      },
+      {
+        "id": "B6",
+        "text": "The team moves on toward the control cabin to complete the final stage of the mission."
+      },
+      {
+        "id": "B6.1",
+        "text": "A patrol is encountered by the cabin, forcing them to retreat."
+      },
+      {
+        "id": "B6.2",
+        "text": "Muscle finds a telehandler and jumps aboard, determined to complete the mission."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C1F",
+    "origin": "B5-C1",
+    "stories": [
+      {
+        "id": "B5-C1F",
+        "text": "Two bolts are removed but the strut remains fixed firmly to the ground."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C2"
+  },
+  {
+    "id": "B6-C1P",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1P",
+        "text": "The strut buckles on impact and the satellite dish supports begin to crumple."
+      },
+      {
+        "id": "B7",
+        "text": "Muscle tries to reverse but is crushed by the collapsing structure."
+      },
+      {
+        "id": "B7.1",
+        "text": "The others use the spectacle to cover their escape as the guards watch on in awe."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7S"
+  },
+  {
+    "id": "B6-C1F",
+    "origin": "B6-C1",
+    "stories": [
+      {
+        "id": "B6-C1F",
+        "text": "Muscle smashes into the strut but it remains intact."
+      },
+      {
+        "id": "B6.3",
+        "text": "Security swarms the vehicle and drags Muscle from the telehandler."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C2"
+  },
+  {
+    "id": "B6-C2F",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2F",
+        "text": "Assassin, Muscle, and Saboteur #2 are brutalized, prompting the others to retreat."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6F"
+  },
+  {
+    "id": "B6-C2P",
+    "origin": "B6-C2",
+    "stories": [
+      {
+        "id": "B6-C2P",
+        "text": "A vicious fight erupts, occupying security while Engineer boards the telehandler."
+      },
+      {
+        "id": "B7.2",
+        "text": "While the others brawl, Engineer rams the vehicle hard into the strut."
+      },
+      {
+        "id": "B7.3",
+        "text": "The satellite sags instantly, prompting everyone to scatter."
+      },
+      {
+        "id": "B7.4",
+        "text": "Engineer and Saboteur #1 are caught in the wreckage as the structure collapses."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B7S2"
+  },
+  {
+    "id": "B5-C2P",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2P",
+        "text": "The bolts come free and the strut slips, its integrity visibly compromised."
+      },
+      {
+        "id": "B6",
+        "text": "The team moves on toward the control cabin to complete the final stage of the mission."
+      },
+      {
+        "id": "B6.1",
+        "text": "A patrol is encountered by the cabin, forcing them to retreat."
+      },
+      {
+        "id": "B6.2",
+        "text": "Muscle finds a telehandler and jumps aboard, determined to complete the mission."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B5-C2F",
+    "origin": "B5-C2",
+    "stories": [
+      {
+        "id": "B5-C2F",
+        "text": "One bolt is removed but Saboteur #2 binds the extractor on a jammed head."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5-C3"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "Assassin grabs a technician, snatches a pencil, and smashes it hard into her nostril."
+      },
+      {
+        "id": "A7",
+        "text": "The others back down and the team kettles them into a supply closet."
+      },
+      {
+        "id": "A7.1",
+        "text": "With the room cleared, Engineer approaches the antenna control console."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Summoning immense courage, the technicians hold off the attackers, forcing them outside."
+      },
+      {
+        "id": "A6.2",
+        "text": "With the alarm raised, the team has to think on their feet."
+      },
+      {
+        "id": "B6.2",
+        "text": "Muscle finds a telehandler and jumps aboard, determined to complete the mission."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B6-C1"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "Assassin and Muscle are overwhelmed, and the guards rush the room."
+      },
+      {
+        "id": "A7.3",
+        "text": "Saboteur #1 and Saboteur #2 barricade the control room door, buying more time."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7-C3"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "Engineer moves the antenna eastward, causing the dish to shear free of the struts."
+      },
+      {
+        "id": "A8.1",
+        "text": "Assassin and Muscle keep the guards occupied while the others escape."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S2"
+  },
+  {
+    "id": "A7-C3P",
+    "origin": "A7-C3",
+    "stories": [
+      {
+        "id": "A7-C3P",
+        "text": "Engineer moves the dish eastward and the whole structure collapses."
+      },
+      {
+        "id": "A8.2",
+        "text": "The guards burst through and apprehend the whole team, but they are too late."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A8S3"
+  },
+  {
+    "id": "B5-C3F",
+    "origin": "B5-C3",
+    "stories": [
+      {
+        "id": "B5-C3F",
+        "text": "The extractor remains stuck, and the team is caught arguing by the approaching patrol."
+      },
+      {
+        "id": "B5.2",
+        "text": "As the guards give chase, the team is driven toward the fence."
+      },
+      {
+        "id": "B5.3",
+        "text": "The motion sensor light flicks on and illuminates the crew, revealing their position."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B5F"
+  },
+  {
+    "id": "B5-C3P",
+    "origin": "B5-C3",
+    "stories": [
+      {
+        "id": "B5-C3P",
+        "text": "The last bolt is sheared and removed, causing the strut to buckle, the dish ready to collapse."
+      },
+      {
+        "id": "B6",
+        "text": "The team moves on toward the control cabin to complete the final stage of the mission."
+      },
+      {
+        "id": "B6.1",
+        "text": "A patrol is encountered by the cabin, forcing them to retreat."
+      },
+      {
+        "id": "B6.2",
+        "text": "Muscle finds a telehandler and jumps aboard, determined to complete the mission."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B6-C1"
+  },
+  {
+    "id": "B3-C2P",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2P",
+        "text": "The thermite slices through the steel strut in no time, much to the team's delight."
+      },
+      {
+        "id": "B4",
+        "text": "Having used all their thermite, the team scouts the facility for alternative options."
+      },
+      {
+        "id": "B4.1",
+        "text": "They are stopped in their tracks by the presence of a lone guard patrolling nearby."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "B4-C1"
+  },
+  {
+    "id": "B3-C2F",
+    "origin": "B3-C2",
+    "stories": [
+      {
+        "id": "B3-C2F",
+        "text": "Yet again, the attempt fails, the steel strut remaining strong as ever."
+      },
+      {
+        "id": "B3.1",
+        "text": "One of the guards is drawn over by the noise and catches the team loitering by the strut."
+      },
+      {
+        "id": "B3.2",
+        "text": "The guard opens fire, wounding Saboteur #1 as the crew rushes toward the fence."
+      },
+      {
+        "id": "B3.3",
+        "text": "Assassin and Saboteur #2 are cut down by the second guard as he intercepts them."
+      }
+    ],
+    "color": "#FF0000",
+    "output": "bottom",
+    "input": "top",
+    "target": "B3F"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "Saboteur #1 drags Engineer up, allowing him to finally deactivate the motion sensors."
+      },
+      {
+        "id": "A1.5",
+        "text": "Grabbing onto the fence, the pair edge back across the ridge and gesture to the others."
+      },
+      {
+        "id": "A2.1",
+        "text": "Muscle cuts open the fence with the bolt cutters and pulls a section to one side."
+      },
+      {
+        "id": "A2.2",
+        "text": "One by one, the team enters the facility, hiding behind a nearby utility cabin."
+      },
+      {
+        "id": "A2.3",
+        "text": "Assassin eyes the kennels, creeping over carefully to avoid any sensors still active."
+      }
+    ],
+    "color": "#00FF00",
+    "output": "right",
+    "input": "left",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A1-C3X",
+    "origin": "A1-C3",
+    "stories": [],
+    "color": "#FFFFFF",
+    "output": "bottom",
+    "input": "top",
+    "target": "A1X"
+  },
+  {
+    "id": "A7-C3X",
+    "origin": "A7-C3",
+    "stories": [],
+    "color": "#FFFFFF",
+    "output": "bottom",
+    "input": "top",
+    "target": "A7X"
+  }
+]

@@ -1,0 +1,508 @@
+[
+  {
+    "id": "A0",
+    "point": {
+      "x": 10,
+      "y": 197
+    },
+    "type": "start"
+  },
+  {
+    "id": "A1-C1",
+    "point": {
+      "x": 200,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer tries to convince the bouncer that they're all respectable citizens.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A1-C2",
+    "point": {
+      "x": 200,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle 1 tries to convince the bouncer it was a joke, apologizing profusely.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A1-C3",
+    "point": {
+      "x": 200,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 flashes a money clip, saying they're ready to throw down serious cash.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A2-C1",
+    "point": {
+      "x": 500,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle 1 orders a Bee's Knees and casually asks if Honey is working tonight.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A2-C2",
+    "point": {
+      "x": 500,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer quips that everyone needs a little sweetness in their lives.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A2-C3",
+    "point": {
+      "x": 500,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 declares the team should leave and find a more welcoming establishment.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A3-C1",
+    "point": {
+      "x": 800,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer pulls out a wad of notes, trying to tempt her over.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "B1-C1",
+    "point": {
+      "x": 800,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 declares that Honey's blackmailing days are over, urging her to confess.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B2-C1",
+    "point": {
+      "x": 1100,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle 1 and Muscle 2 try to defeat the guards before any more arrive.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B2-C2",
+    "point": {
+      "x": 1100,
+      "y": 800
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Risking his life, Muscle 2 charges at the guard and leaps on him.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B2S",
+    "point": {
+      "x": 1372,
+      "y": 772
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #4",
+      "story": "The team escapes from the scene without incurring further injuries.",
+      "outcome": "",
+      "rewards": {
+        "money": 7411710,
+        "respect": 72,
+        "moneyRange": {
+          "min": 6752000,
+          "max": 8094000
+        },
+        "respectRange": {
+          "min": 65,
+          "max": 79
+        },
+        "hospital": [
+          "Enforcer"
+        ]
+      }
+    }
+  },
+  {
+    "id": "B1-C2",
+    "point": {
+      "x": 800,
+      "y": 600
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Tired of the games, Muscle 2 points a gun at Honey, demanding the truth.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "B2F",
+    "point": {
+      "x": 1072,
+      "y": 1000
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #4",
+      "story": "The club boss gives Enforcer a severe beating, putting an end to the mission.",
+      "outcome": "",
+      "rewards": {
+        "hospital": [
+          "Enforcer",
+          "Muscle1",
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A4-C1",
+    "point": {
+      "x": 1400,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer",
+      "story": "Enforcer threatens the man and demands that he leave the room.",
+      "roles": [
+        "Enforcer"
+      ]
+    }
+  },
+  {
+    "id": "A4-C2",
+    "point": {
+      "x": 1400,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle 1 says Honey is best avoided as Muscle 2 cites “health issues.”",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A5-C2",
+    "point": {
+      "x": 1700,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1",
+      "story": "Muscle 1 threatens to cut Honey's pretty face if she fails to comply.",
+      "roles": [
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A6-C2",
+    "point": {
+      "x": 2000,
+      "y": 400
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 tries to shove his thumbs into the strongman's eyes.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A6S",
+    "point": {
+      "x": 1972,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #3",
+      "story": "With its objective secured, the team rescues Muscle 2 and leaves.",
+      "outcome": "",
+      "rewards": {
+        "money": 9461986,
+        "respect": 82,
+        "moneyRange": {
+          "min": 8780000,
+          "max": 10120000
+        },
+        "respectRange": {
+          "min": 74,
+          "max": 90
+        },
+        "hospital": [
+          "Muscle2"
+        ]
+      }
+    }
+  },
+  {
+    "id": "A5-C1",
+    "point": {
+      "x": 1700,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 2",
+      "story": "Muscle 2 comforts Honey, insisting they can protect her from repercussions.",
+      "roles": [
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A6-C1",
+    "point": {
+      "x": 2000,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Muscle 1\nMuscle 2",
+      "story": "Muscle 1 and Muscle 2 rush to overwhelm the man before he can react.",
+      "roles": [
+        "Muscle1",
+        "Muscle2"
+      ]
+    }
+  },
+  {
+    "id": "A7-C1",
+    "point": {
+      "x": 2300,
+      "y": 200
+    },
+    "type": "check",
+    "data": {
+      "color": "",
+      "text": "Enforcer\nMuscle 1",
+      "story": "Enforcer and Muscle 1 rush outside, ready to fight any guards who follow.",
+      "roles": [
+        "Enforcer",
+        "Muscle1"
+      ]
+    }
+  },
+  {
+    "id": "A8S",
+    "point": {
+      "x": 2600,
+      "y": 197
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #1",
+      "story": "With the evidence in hand, the boss is knocked out and the team slips away.",
+      "outcome": "",
+      "rewards": {
+        "money": 12821359,
+        "respect": 103,
+        "moneyRange": {
+          "min": 12151000,
+          "max": 13500000
+        },
+        "respectRange": {
+          "min": 93,
+          "max": 113
+        }
+      }
+    }
+  },
+  {
+    "id": "A5F",
+    "point": {
+      "x": 1672,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #6",
+      "story": "Exposed and overpowered, the team is thrown out, leaving the blackmail evidence behind.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A7S",
+    "point": {
+      "x": 2272,
+      "y": 400
+    },
+    "type": "ending",
+    "data": {
+      "color": "green",
+      "text": "Good End #2",
+      "story": "The handoff occurs and the team leaves, unaware the mission is only partially complete.",
+      "outcome": "",
+      "rewards": {
+        "money": 10803108,
+        "respect": 93,
+        "moneyRange": {
+          "min": 10130000,
+          "max": 11472000
+        },
+        "respectRange": {
+          "min": 83,
+          "max": 102
+        }
+      }
+    }
+  },
+  {
+    "id": "B1F",
+    "point": {
+      "x": 772,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #3",
+      "story": "The team's plan falls apart as they are thrown out of the club for harassment.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A4F",
+    "point": {
+      "x": 1372,
+      "y": 600
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #5",
+      "story": "The team is forced to fight its way out, abandoning its mission entirely.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A2F",
+    "point": {
+      "x": 472,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #2",
+      "story": "The bouncers close in, interrogate the team, and throw them off the premises.",
+      "outcome": "",
+      "rewards": {}
+    }
+  },
+  {
+    "id": "A1F",
+    "point": {
+      "x": 172,
+      "y": 800
+    },
+    "type": "ending",
+    "data": {
+      "color": "red",
+      "text": "Bad End #1",
+      "story": "When more doormen show up, the message is received and the gang gives up.",
+      "outcome": "",
+      "rewards": {}
+    }
+  }
+]

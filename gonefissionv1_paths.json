@@ -1,0 +1,970 @@
+[
+  {
+    "id": "Prelude",
+    "origin": "A0",
+    "stories": [
+      {
+        "id": "Prelude",
+        "text": "Use a stolen boat to infiltrate the fabrication plant and prepare for the convoy heist.",
+        "instances": 93
+      },
+      {
+        "id": "A1",
+        "text": "Hijacker, Engineer and Bomber drift into the docks like they belong there.",
+        "instances": 93
+      },
+      {
+        "id": "A1.1",
+        "text": "Moored ahead, the research vessel bustles with activity as her crew prepares for departure.",
+        "instances": 93
+      },
+      {
+        "id": "A1.2",
+        "text": "After a quick scan of the boat, Hijacker confirms there are only three people on board.",
+        "instances": 93
+      }
+    ],
+    "color": "#FFF",
+    "input": "left",
+    "target": "A1-C1"
+  },
+  {
+    "id": "A1-C1P",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1P",
+        "text": "Hijacker storms the bridge, drops the captain with a punch, and takes the helm.",
+        "instances": 49
+      },
+      {
+        "id": "A2",
+        "text": "Engineer and Bomber block the gangway and threaten the crew to back down.",
+        "instances": 49
+      },
+      {
+        "id": "A2.1",
+        "text": "The captain and her crew are taken to the ship's bow, their hands bound behind their backs.",
+        "instances": 49
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A2-C1P",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1P",
+        "text": "The vessel clears the port and glides smoothly into the bay.",
+        "instances": 67
+      },
+      {
+        "id": "A2.5",
+        "text": "As the ship passes over deep water, the hostages are thrown overboard.",
+        "instances": 90
+      },
+      {
+        "id": "A3",
+        "text": "Hijacker cuts the engines when the fabrication facility comes into view.",
+        "instances": 90
+      },
+      {
+        "id": "A3.1",
+        "text": "Engineer and Bomber head below deck and strap themselves into the submersible.",
+        "instances": 90
+      },
+      {
+        "id": "A3.2",
+        "text": "With the breathing apparatus in place, the engine starts and they launch smoothly into the sea.",
+        "instances": 90
+      },
+      {
+        "id": "A3.3",
+        "text": "Cruising silently beneath the waves, they ease to a stop by the facility's outflow pipe.",
+        "instances": 90
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A3-C1P",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1P",
+        "text": "The charge burns steadily, weakening the grate and allowing it to fall clear.",
+        "instances": 52
+      },
+      {
+        "id": "A4",
+        "text": "Inching forward, the SDV is maneuvered through the flooded pipe.",
+        "instances": 88
+      },
+      {
+        "id": "A4.1",
+        "text": "Emerging beneath the plant, the team disembarks and tethers the SDV to the maintenance platform.",
+        "instances": 88
+      },
+      {
+        "id": "A4.3",
+        "text": "As expected, the outflow pipe's access hatch can only be opened from above.",
+        "instances": 88
+      },
+      {
+        "id": "A4.4",
+        "text": "Pickpocket and Imitator arrive on scene, pulling into the fabrication plant's parking lot.",
+        "instances": 88
+      },
+      {
+        "id": "A4.5",
+        "text": "As they approach the goods entrance, the guard demands to see some identification.",
+        "instances": 88
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1P",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1P",
+        "text": "Imitator's assuredness convinces the guard to let them through.",
+        "instances": 54
+      },
+      {
+        "id": "A5",
+        "text": "Heads down, the pair try to blend in as they make their way through the facility.",
+        "instances": 54
+      },
+      {
+        "id": "A5.1",
+        "text": "On the lookout for a security radio, Pickpocket spots a guard heading to the bathroom.",
+        "instances": 85
+      },
+      {
+        "id": "A5.2",
+        "text": "Imitator rushes over to intercept her, pretending to be a concerned employee.",
+        "instances": 85
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A5-C1P",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1P",
+        "text": "Imitator makes small talk as Pickpocket slides the radio from its holster.",
+        "instances": 47
+      },
+      {
+        "id": "A6",
+        "text": "The pair heads to the stairwell and Pickpocket hands the radio to Imitator.",
+        "instances": 76
+      },
+      {
+        "id": "A6.1",
+        "text": "Imitator reports an intruder in the parking lot, drawing most of the security team outside.",
+        "instances": 76
+      },
+      {
+        "id": "A6.2",
+        "text": "With the utility level clear, they head downstairs to the pump room.",
+        "instances": 76
+      },
+      {
+        "id": "A6.3",
+        "text": "Imitator keeps watch while Pickpocket turns the handwheel to open the hatch.",
+        "instances": 76
+      },
+      {
+        "id": "A6.4",
+        "text": "Engineer and Bomber emerge from the pipe, confirming the SDV is in place.",
+        "instances": 76
+      },
+      {
+        "id": "A6.5",
+        "text": "The team moves to the service tunnel to execute the next step of the plan.",
+        "instances": 76
+      },
+      {
+        "id": "A6.6",
+        "text": "As his teammates stand guard, Bomber prepares the plastic explosives.",
+        "instances": 76
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1P",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1P",
+        "text": "Bomber hides the bomb inside a hollow section of cable trunking.",
+        "instances": 43
+      },
+      {
+        "id": "A7",
+        "text": "Pickpocket is invited to try and locate the bomb, but she cannot.",
+        "instances": 63
+      },
+      {
+        "id": "A7.1",
+        "text": "Satisfied with the placement, the crew heads upstairs to make one final observation.",
+        "instances": 72
+      },
+      {
+        "id": "A7.2",
+        "text": "Pickpocket and Bomber return to the car while the others approach the crane.",
+        "instances": 72
+      },
+      {
+        "id": "A7.3",
+        "text": "As they near the ladder, a yard tech calls out, demanding to know who they are.",
+        "instances": 72
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A7-C1F",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1F",
+        "text": "The yard tech refuses to budge and presses Imitator for more details.",
+        "instances": 33
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A7-C2"
+  },
+  {
+    "id": "A7-C2P",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2P",
+        "text": "The tech buys Engineer's story but still won't allow him to access the crane.",
+        "instances": 24
+      },
+      {
+        "id": "A8.4",
+        "text": "After some negotiation, he reluctantly permits the team to inspect the area from the ground.",
+        "instances": 24
+      },
+      {
+        "id": "A8.5",
+        "text": "Imitator starts photographing parts of the facility to plan their heist.",
+        "instances": 24
+      },
+      {
+        "id": "A8.6",
+        "text": "Viewing the road, Engineer identifies the best place to intercept the truck.",
+        "instances": 24
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S2"
+  },
+  {
+    "id": "A2-C1F",
+    "origin": "A2-C1",
+    "stories": [
+      {
+        "id": "A2-C1F",
+        "text": "Hijacker's poor handling scrapes the ship against the dock, drawing attention.",
+        "instances": 26
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2-C2"
+  },
+  {
+    "id": "A2-C2P",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2P",
+        "text": "With Engineer's help, the ship's course is corrected and they sail into the bay.",
+        "instances": 23
+      },
+      {
+        "id": "A2.5",
+        "text": "As the ship passes over deep water, the hostages are thrown overboard.",
+        "instances": 90
+      },
+      {
+        "id": "A3",
+        "text": "Hijacker cuts the engines when the fabrication facility comes into view.",
+        "instances": 90
+      },
+      {
+        "id": "A3.1",
+        "text": "Engineer and Bomber head below deck and strap themselves into the submersible.",
+        "instances": 90
+      },
+      {
+        "id": "A3.2",
+        "text": "With the breathing apparatus in place, the engine starts and they launch smoothly into the sea.",
+        "instances": 90
+      },
+      {
+        "id": "A3.3",
+        "text": "Cruising silently beneath the waves, they ease to a stop by the facility's outflow pipe.",
+        "instances": 90
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A3-C1"
+  },
+  {
+    "id": "A5-C1F",
+    "origin": "A5-C1",
+    "stories": [
+      {
+        "id": "A5-C1F",
+        "text": "The guard catches Pickpocket trailing her, forcing him to back off.",
+        "instances": 38
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5-C2"
+  },
+  {
+    "id": "A5-C2P",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2P",
+        "text": "Engaged in conversation, the guard is oblivious as Pickpocket steals her radio.",
+        "instances": 29
+      },
+      {
+        "id": "A6",
+        "text": "The pair heads to the stairwell and Pickpocket hands the radio to Imitator.",
+        "instances": 76
+      },
+      {
+        "id": "A6.1",
+        "text": "Imitator reports an intruder in the parking lot, drawing most of the security team outside.",
+        "instances": 76
+      },
+      {
+        "id": "A6.2",
+        "text": "With the utility level clear, they head downstairs to the pump room.",
+        "instances": 76
+      },
+      {
+        "id": "A6.3",
+        "text": "Imitator keeps watch while Pickpocket turns the handwheel to open the hatch.",
+        "instances": 76
+      },
+      {
+        "id": "A6.4",
+        "text": "Engineer and Bomber emerge from the pipe, confirming the SDV is in place.",
+        "instances": 76
+      },
+      {
+        "id": "A6.5",
+        "text": "The team moves to the service tunnel to execute the next step of the plan.",
+        "instances": 76
+      },
+      {
+        "id": "A6.6",
+        "text": "As his teammates stand guard, Bomber prepares the plastic explosives.",
+        "instances": 76
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A6-C1"
+  },
+  {
+    "id": "A6-C1F",
+    "origin": "A6-C1",
+    "stories": [
+      {
+        "id": "A6-C1F",
+        "text": "Bomber botches the bomb placement, with the wiring clearly visible.",
+        "instances": 33
+      },
+      {
+        "id": "A6.7",
+        "text": "When Pickpocket is asked to find the bomb, he spots it almost instantly.",
+        "instances": 33
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C2"
+  },
+  {
+    "id": "A6-C2P",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2P",
+        "text": "The bomb is neatly placed in the cavity behind a junction box.",
+        "instances": 20
+      },
+      {
+        "id": "A7",
+        "text": "Pickpocket is invited to try and locate the bomb, but she cannot.",
+        "instances": 63
+      },
+      {
+        "id": "A7.1",
+        "text": "Satisfied with the placement, the crew heads upstairs to make one final observation.",
+        "instances": 72
+      },
+      {
+        "id": "A7.2",
+        "text": "Pickpocket and Bomber return to the car while the others approach the crane.",
+        "instances": 72
+      },
+      {
+        "id": "A7.3",
+        "text": "As they near the ladder, a yard tech calls out, demanding to know who they are.",
+        "instances": 72
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A1-C1F",
+    "origin": "A1-C1",
+    "stories": [
+      {
+        "id": "A1-C1F",
+        "text": "Hijacker rushes aboard, but the captain resists and slams her to the deck.",
+        "instances": 44
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C2"
+  },
+  {
+    "id": "A1-C2P",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2P",
+        "text": "The threat of being blown to smithereens forces the crew to stand down.",
+        "instances": 28
+      },
+      {
+        "id": "A2.2",
+        "text": "The captain releases Hijacker, allowing her to take the helm.",
+        "instances": 28
+      },
+      {
+        "id": "A2.4",
+        "text": "The captain and her crew are taken to the ship's bow, their hands bound behind their backs.",
+        "instances": 44
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A3-C1F",
+    "origin": "A3-C1",
+    "stories": [
+      {
+        "id": "A3-C1F",
+        "text": "Right before ignition, Bomber intervenes, having noticed the charge has come loose.",
+        "instances": 38
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C2"
+  },
+  {
+    "id": "A3-C2P",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2P",
+        "text": "The thermite burns through the metal with ease, and Engineer pulls the grate away.",
+        "instances": 25
+      },
+      {
+        "id": "A4",
+        "text": "Inching forward, the SDV is maneuvered through the flooded pipe.",
+        "instances": 88
+      },
+      {
+        "id": "A4.1",
+        "text": "Emerging beneath the plant, the team disembarks and tethers the SDV to the maintenance platform.",
+        "instances": 88
+      },
+      {
+        "id": "A4.3",
+        "text": "As expected, the outflow pipe's access hatch can only be opened from above.",
+        "instances": 88
+      },
+      {
+        "id": "A4.4",
+        "text": "Pickpocket and Imitator arrive on scene, pulling into the fabrication plant's parking lot.",
+        "instances": 88
+      },
+      {
+        "id": "A4.5",
+        "text": "As they approach the goods entrance, the guard demands to see some identification.",
+        "instances": 88
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A4-C1F",
+    "origin": "A4-C1",
+    "stories": [
+      {
+        "id": "A4-C1F",
+        "text": "The guard notices Imitator's nervous tone and makes him wait while he calls someone.",
+        "instances": 34
+      },
+      {
+        "id": "A4.6",
+        "text": "Scared of being rumbled, they head off to find an alternative way in.",
+        "instances": 34
+      },
+      {
+        "id": "A4.7",
+        "text": "Imitator finds a side entrance that requires a keycard to unlock.",
+        "instances": 34
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C2"
+  },
+  {
+    "id": "A4-C2P",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2P",
+        "text": "Pickpocket makes some chit-chat and casually lifts an entry card.",
+        "instances": 24
+      },
+      {
+        "id": "A5.1",
+        "text": "On the lookout for a security radio, Pickpocket spots a guard heading to the bathroom.",
+        "instances": 85
+      },
+      {
+        "id": "A5.2",
+        "text": "Imitator rushes over to intercept her, pretending to be a concerned employee.",
+        "instances": 85
+      },
+      {
+        "id": "A4.9",
+        "text": "Pickpocket returns to Imitator and they slip inside the fabrication facility.",
+        "instances": 24
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A7-C2F",
+    "origin": "A7-C2",
+    "stories": [
+      {
+        "id": "A7-C2F",
+        "text": "The tech frowns as Engineer contradicts his own story multiple times.",
+        "instances": 9
+      },
+      {
+        "id": "A8.7",
+        "text": "When the tech radios his supervisor, the team decides to bolt.",
+        "instances": 9
+      },
+      {
+        "id": "A8.8",
+        "text": "Imitator pulls out his camera and takes a few quick shots of the crane.",
+        "instances": 9
+      },
+      {
+        "id": "A8.9",
+        "text": "When the tech complains, Engineer shoves him away as the pair rushes to escape.",
+        "instances": 9
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A8S3"
+  },
+  {
+    "id": "A2-C2F",
+    "origin": "A2-C2",
+    "stories": [
+      {
+        "id": "A2-C2F",
+        "text": "A hard turn drives the stern into the dock, wrecking the ship's propeller.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A2F"
+  },
+  {
+    "id": "A3-C2F",
+    "origin": "A3-C2",
+    "stories": [
+      {
+        "id": "A3-C2F",
+        "text": "The burn falters midway, leaving a large portion of the grate intact.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3-C3"
+  },
+  {
+    "id": "A3-C3F",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3F",
+        "text": "The SDV’s nose crumples on impact, the grate holding firm against the blow.",
+        "instances": 2
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A3F"
+  },
+  {
+    "id": "A1-C2F",
+    "origin": "A1-C2",
+    "stories": [
+      {
+        "id": "A1-C2F",
+        "text": "The captain dismisses the threat and keeps Hijacker pinned, refusing to back down.",
+        "instances": 16
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1-C3"
+  },
+  {
+    "id": "A1-C3P",
+    "origin": "A1-C3",
+    "stories": [
+      {
+        "id": "A1-C3P",
+        "text": "While she's distracted, Hijacker slams a punch into the captain’s gut, taking her down hard.",
+        "instances": 16
+      },
+      {
+        "id": "A2.4",
+        "text": "The captain and her crew are taken to the ship's bow, their hands bound behind their backs.",
+        "instances": 44
+      },
+      {
+        "id": "A2.3",
+        "text": "With the captain subdued, the team finally gains the upper hand and commandeers the vessel.",
+        "instances": 16
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A2-C1"
+  },
+  {
+    "id": "A7-C1P",
+    "origin": "A7-C1",
+    "stories": [
+      {
+        "id": "A7-C1P",
+        "text": "The yard tech grants them permission to access the crane's cabin.",
+        "instances": 39
+      },
+      {
+        "id": "A8",
+        "text": "Imitator and Engineer scale the ladder, reaching the operator's cabin.",
+        "instances": 39
+      },
+      {
+        "id": "A8.1",
+        "text": "Engineer directs Imitator to take photos of the passing convoy with the camera.",
+        "instances": 39
+      },
+      {
+        "id": "A8.2",
+        "text": "The choke point is documented, as is a potential sniper's nest.",
+        "instances": 39
+      },
+      {
+        "id": "A8.3",
+        "text": "Having taken all the images they need, the duo descends the ladder to leave.",
+        "instances": 39
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A8S"
+  },
+  {
+    "id": "A3-C3P",
+    "origin": "A3-C3",
+    "stories": [
+      {
+        "id": "A3-C3P",
+        "text": "The grate buckles from the impact, the SDV passing through with a crunch.",
+        "instances": 11
+      },
+      {
+        "id": "A4",
+        "text": "Inching forward, the SDV is maneuvered through the flooded pipe.",
+        "instances": 88
+      },
+      {
+        "id": "A4.1",
+        "text": "Emerging beneath the plant, the team disembarks and tethers the SDV to the maintenance platform.",
+        "instances": 88
+      },
+      {
+        "id": "A4.3",
+        "text": "As expected, the outflow pipe's access hatch can only be opened from above.",
+        "instances": 88
+      },
+      {
+        "id": "A4.4",
+        "text": "Pickpocket and Imitator arrive on scene, pulling into the fabrication plant's parking lot.",
+        "instances": 88
+      },
+      {
+        "id": "A4.5",
+        "text": "As they approach the goods entrance, the guard demands to see some identification.",
+        "instances": 88
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A4-C1"
+  },
+  {
+    "id": "A5-C2F",
+    "origin": "A5-C2",
+    "stories": [
+      {
+        "id": "A5-C2F",
+        "text": "Imitator fails to keep the guard's attention and she spots Pickpocket coming.",
+        "instances": 9
+      },
+      {
+        "id": "A5.3",
+        "text": "Pickpocket shoves her away and a three-way brawl kicks off.",
+        "instances": 9
+      },
+      {
+        "id": "A5.4",
+        "text": "Several workers are drawn in by the fracas, with Imitator taking a kick to the head.",
+        "instances": 9
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A5F"
+  },
+  {
+    "id": "A6-C2F",
+    "origin": "A6-C2",
+    "stories": [
+      {
+        "id": "A6-C2F",
+        "text": "Yet again, Pickpocket uncovers the bomb in no time, pissing Bomber off.",
+        "instances": 13
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6-C3"
+  },
+  {
+    "id": "A6-C3P",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3P",
+        "text": "The plastic explosives are carved and forced into a nook in the support column.",
+        "instances": 9
+      },
+      {
+        "id": "A7.1",
+        "text": "Satisfied with the placement, the crew heads upstairs to make one final observation.",
+        "instances": 72
+      },
+      {
+        "id": "A7.2",
+        "text": "Pickpocket and Bomber return to the car while the others approach the crane.",
+        "instances": 72
+      },
+      {
+        "id": "A7.3",
+        "text": "As they near the ladder, a yard tech calls out, demanding to know who they are.",
+        "instances": 72
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A7-C1"
+  },
+  {
+    "id": "A6-C3F",
+    "origin": "A6-C3",
+    "stories": [
+      {
+        "id": "A6-C3F",
+        "text": "A slip of the hand causes Pickpocket to cut through a wire, detonating the C4.",
+        "instances": 4
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A6F"
+  },
+  {
+    "id": "A4-C2F",
+    "origin": "A4-C2",
+    "stories": [
+      {
+        "id": "A4-C2F",
+        "text": "Pickpocket is caught in the act and surrounded, with one worker brandishing a wrench.",
+        "instances": 10
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4-C3"
+  },
+  {
+    "id": "A4-C3P",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3P",
+        "text": "Identifying as a security officer, Imitator convinces the workers this was a test.",
+        "instances": 7
+      },
+      {
+        "id": "A5.1",
+        "text": "On the lookout for a security radio, Pickpocket spots a guard heading to the bathroom.",
+        "instances": 85
+      },
+      {
+        "id": "A5.2",
+        "text": "Imitator rushes over to intercept her, pretending to be a concerned employee.",
+        "instances": 85
+      },
+      {
+        "id": "A4.10",
+        "text": "With tensions eased, Imitator tricks the workers into letting them inside.",
+        "instances": 7
+      }
+    ],
+    "output": "right",
+    "input": "left",
+    "color": "#00FF00",
+    "target": "A5-C1"
+  },
+  {
+    "id": "A4-C3F",
+    "origin": "A4-C3",
+    "stories": [
+      {
+        "id": "A4-C3F",
+        "text": "Imitator's attempt fails, the workers unconvinced by his bullshit.",
+        "instances": 3
+      },
+      {
+        "id": "A4.8",
+        "text": "Instead of calling the cops, the workers have some fun, beating the pair half to death.",
+        "instances": 3
+      }
+    ],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A4F"
+  },
+  {
+    "id": "A1-C3F",
+    "origin": "A1-C3",
+    "stories": [],
+    "output": "bottom",
+    "input": "top",
+    "color": "#FF0000",
+    "target": "A1X"
+  }
+]
